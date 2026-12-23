@@ -175,7 +175,7 @@ function uxTrailBar(){
 function uxToggleTrail(){ UX.trailOn=!UX.trailOn; localStorage_set('sh-trail',UX.trailOn?'1':'0'); uxSetBtn('[data-act=uxtrail]',UX.trailOn); if (UI.game){ UX.trHide=null; renderMap(); uxTrailBar(); } }
 
 // =============== 4. doble toque: zoom de cartas y desglose de ubicaciones ===============
-function uxZoomSrc(src){ const el=$('#cardzoom'); el.querySelector('img').src=src; el.hidden=false; UX.zoomT=Date.now(); }
+function uxZoomSrc(src,tok){ const el=$('#cardzoom'); const im=el.querySelector('img'); im.src=src; im.style.boxShadow=tok?'none':''; im.style.filter=tok?'drop-shadow(0 18px 28px #000c)':''; im.style.borderRadius=tok?'0':''; el.hidden=false; UX.zoomT=Date.now(); }
 document.addEventListener('pointerup',e=>{
   const c=e.target.closest&&e.target.closest('.mc,.objc,.gcard,.cimg,.lastcard'); if (!c) return; const im=c.tagName==='IMG'?c:c.querySelector('img'); if (!im||!im.src) return;
   const key=im.src, now=Date.now();
@@ -294,7 +294,7 @@ const UX_HOLD_MS=420;
 const UX_GENERIC_ICON=new Set(['G','O','T','M','S','V','hg','wood','comp']);   // cubos, figuras y fichas sueltas: se amplía el desglose de la ubicación
 function uxHoldShow(src, zone){
   try{ if (navigator.vibrate) navigator.vibrate(12); }catch(e){}
-  if (src){ uxZoomSrc(src); return true; }
+  if (src){ uxZoomSrc(src,true); return true; }
   if (zone){ uxBreakdown(zone); return true; }
   return false;
 }

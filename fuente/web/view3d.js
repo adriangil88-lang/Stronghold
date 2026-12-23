@@ -82,15 +82,15 @@ function v3Init(){
   V3.canvas=cv; V3.labelBox=lab;
   try { V3.renderer=new THREE.WebGLRenderer({canvas:cv, antialias:true, powerPreference:'high-performance'}); }
   catch(e){ toast('Este dispositivo no admite WebGL: se mantiene la vista 2D.'); V3.failed=true; return; }
-  const R=V3.renderer; R.outputEncoding=THREE.sRGBEncoding; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.05;
+  const R=V3.renderer; R.outputEncoding=THREE.sRGBEncoding; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=0.8;
   R.shadowMap.type=THREE.PCFSoftShadowMap;
   V3.scene=new THREE.Scene(); V3.scene.background=new THREE.Color(0x1b1d20); V3.scene.fog=new THREE.Fog(0x1b1d20,180,320);
   V3.camera=new THREE.PerspectiveCamera(38,1,0.5,600);
-  V3.hemi=new THREE.HemisphereLight(0xfff4e0,0x3a3026,0.75); V3.scene.add(V3.hemi);
-  const sun=new THREE.DirectionalLight(0xfff1d6,1.25); sun.position.set(-38,70,46); sun.target.position.set(0,0,0);
+  V3.hemi=new THREE.HemisphereLight(0xfff4e0,0x3a3026,0.5); V3.scene.add(V3.hemi);
+  const sun=new THREE.DirectionalLight(0xfff1d6,0.95); sun.position.set(-38,70,46); sun.target.position.set(0,0,0);
   sun.shadow.camera.left=-48; sun.shadow.camera.right=48; sun.shadow.camera.top=34; sun.shadow.camera.bottom=-34; sun.shadow.camera.near=10; sun.shadow.camera.far=170; sun.shadow.bias=-0.0004; sun.shadow.normalBias=0.02;
   V3.scene.add(sun); V3.scene.add(sun.target); V3.sun=sun;
-  const fill=new THREE.DirectionalLight(0xc8d8ff,0.35); fill.position.set(40,35,-40); V3.scene.add(fill);
+  const fill=new THREE.DirectionalLight(0xc8d8ff,0.22); fill.position.set(40,35,-40); V3.scene.add(fill);
   V3.static=new THREE.Group(); V3.scene.add(V3.static);
   V3.dyn=new THREE.Group(); V3.scene.add(V3.dyn);
   V3.hl=new THREE.Group(); V3.scene.add(V3.hl);
@@ -361,14 +361,39 @@ function v3Controls(){
       case '+': case '=': c.dist/=1.12; break; case '-': c.dist*=1.12; break; default: used=false; }
     if (used){ e.preventDefault(); V3.anim=null; v3ApplyCam(); } });
 }
+// ficha o carta ampliada con la MISMA renderización que la vista 3D: se vuelve a dibujar la propia malla (mismos modelos, texturas, luces y tono) de cerca
+function v3Closeup(obj){
+  let R2=null;
+  try{
+    const N=720; const cv=document.createElement('canvas'); cv.width=cv.height=N;
+    R2=new THREE.WebGLRenderer({canvas:cv, antialias:true, alpha:true, preserveDrawingBuffer:true});
+    R2.setSize(N,N,false); R2.setPixelRatio(1); const R=V3.renderer;
+    R2.outputEncoding=R.outputEncoding; R2.toneMapping=R.toneMapping; R2.toneMappingExposure=R.toneMappingExposure; R2.setClearColor(0x000000,0);
+    const sc=new THREE.Scene();
+    const hemi=V3.hemi.clone(); sc.add(hemi);
+    const sun=new THREE.DirectionalLight(V3.sun.color.getHex(),V3.sun.intensity); sun.position.set(-38,70,46); sc.add(sun);
+    const fill=new THREE.DirectionalLight(0xc8d8ff,0.22); fill.position.set(40,35,-40); sc.add(fill);
+    const c=obj.clone(true); c.position.set(0,0,0); c.rotation.set(0,0,0); c.updateMatrixWorld(true); sc.add(c);
+    const bb=new THREE.Box3().setFromObject(c); const ctr=bb.getCenter(new THREE.Vector3()); const sz=bb.getSize(new THREE.Vector3());
+    const flat=sz.y<0.35*Math.max(sz.x,sz.z);          // cartas y losetas: de frente; figuras y máquinas: en perspectiva
+    const rad=bb.getBoundingSphere(new THREE.Sphere()).radius;
+    const cam=new THREE.PerspectiveCamera(30,1,0.05,400); const d=rad/Math.sin(THREE.MathUtils.degToRad(15))*1.08;
+    const ph=flat?1.45:0.95, th=0.55;
+    cam.position.set(ctr.x+d*Math.sin(ph)*Math.sin(th)*(flat?0.05:1), ctr.y+d*Math.cos(ph), ctr.z+d*Math.sin(ph)*Math.cos(th)*(flat?0.05:1)+ (flat?0.001:0)); cam.lookAt(ctr);
+    if (flat){ cam.position.set(ctr.x, ctr.y+d, ctr.z+0.001); cam.lookAt(ctr); }
+    R2.render(sc,cam); const url=cv.toDataURL('image/png');
+    return url;
+  }catch(e){ return null; }
+  finally{ try{ if (R2){ R2.dispose(); R2.forceContextLoss(); } }catch(_){} }
+}
 function v3Hold(cx,cy){
   const r=V3.canvas.getBoundingClientRect(); const ndc=new THREE.Vector2(((cx-r.left)/r.width)*2-1, -((cy-r.top)/r.height)*2+1);
   V3_RAY.setFromCamera(ndc,V3.camera);
   const hits=V3_RAY.intersectObjects(V3.dyn.children,true); let src=null;
-  for (const h of hits){ let o=h.object;
-    if (o.userData.card){ src=ASSETS['card_'+o.userData.card]; break; }
-    while (o && !o.userData.pname) o=o.parent;
-    if (o){ const sp=V3_SPEC[o.userData.pname]; if (sp && sp.tex && A3D.tex['t_'+sp.tex]) { src=A3D.tex['t_'+sp.tex]; break; } if (sp && sp.hero){ src=ASSETS[o.userData.pname]; break; } if (sp && sp.rit && A3D.tex['t_'+o.userData.pname+'1']){ src=A3D.tex['t_'+o.userData.pname+'1']; break; } } }
+  for (const h of hits){ let o=h.object; while (o && o.parent!==V3.dyn) o=o.parent; if (!o) continue;
+    src=v3Closeup(o); if (src) break;
+    // plan B: la textura plana
+    let q=h.object; if (q.userData.card){ src=ASSETS['card_'+q.userData.card]; break; } }
   let z=null; const p=new THREE.Vector3();
   if (V3_RAY.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0,1,0),-0.05),p)) z=v3ZoneAt(p.x/V3S+2063,p.z/V3S+1400);
   uxHoldShow(src,z);
