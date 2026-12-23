@@ -1,0 +1,1 @@
+{"when":"2026-12-14T18:52:57.979Z","seconds":468.05,"stats":{"games":4000,"steps":1114935,"crash":0,"fuzz":132882,"fuzzRej":96941,"fuzzAcc":35941,"win":{"D":801,"I":3199},"turns":21204,"aiRej":{},"cov":{"str":41114,"breach":3199}},"sites":{},"violations":[]}

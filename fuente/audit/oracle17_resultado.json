@@ -1,0 +1,452 @@
+[
+ {
+  "line": 76,
+  "idx": 88,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "function trainCount(G,t){ return t==='saboteur'? Object.values(G.sab).reduce((a,b)=>a+b,0) : RAMPART_IDS.filter(r=>G.areas[r].train.includes",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 76,
+  "idx": 34,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "function trainCount(G,t){ return t==='saboteur'? Object.values(G.sab).reduce((a,b)=>a+b,0) : RAMPART_IDS.filter(r=>G.areas[r].train.includes",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 78,
+  "idx": 109,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "if (m.type==='trebuchet') return objActive(G,'piedra')? WALL_IDS.slice() : WALL_IDS.filter(w=>WALLS[w].side===AREAS[m.loc].side);",
+  "status": "MATADO",
+  "by": "oráculo 10"
+ },
+ {
+  "line": 138,
+  "idx": 95,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "for (const l of [from,to]) if (WALLS[l]) { const r=ritualAt(G,'gale',l); if (r && r.revealed && r.target) c++; }",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 141,
+  "idx": 92,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "function hiddenGale(G,from,to){ return [from,to].filter(l=>WALLS[l] && ritualAt(G,'gale',l) && !ritualAt(G,'gale',l).revealed); }",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 141,
+  "idx": 95,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "function hiddenGale(G,from,to){ return [from,to].filter(l=>WALLS[l] && ritualAt(G,'gale',l) && !ritualAt(G,'gale',l).revealed); }",
+  "status": "MATADO",
+  "by": "scenarios10"
+ },
+ {
+  "line": 166,
+  "idx": 50,
+  "len": 2,
+  "from": "||",
+  "to": "&&",
+  "ctx": "G.dsup[t]+=n; G.specterQueue = (G.specterQueue||[]); G.specterQueue.push({t:{M:'G',S:'O',V:'T'}[t], n});",
+  "status": "MATADO",
+  "by": "oráculo 16"
+ },
+ {
+  "line": 215,
+  "idx": 88,
+  "len": 1,
+  "from": "4",
+  "to": "5",
+  "ctx": "const PRESET_CARDS={2:['ballista','catapult','mantelet'],3:['banner','bridge','ladder'],4:['artilleryman','saboteur','trainer'],5:['bloodsto",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 215,
+  "idx": 128,
+  "len": 1,
+  "from": "5",
+  "to": "6",
+  "ctx": "const PRESET_CARDS={2:['ballista','catapult','mantelet'],3:['banner','bridge','ladder'],4:['artilleryman','saboteur','trainer'],5:['bloodsto",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 215,
+  "idx": 20,
+  "len": 1,
+  "from": "2",
+  "to": "1",
+  "ctx": "const PRESET_CARDS={2:['ballista','catapult','mantelet'],3:['banner','bridge','ladder'],4:['artilleryman','saboteur','trainer'],5:['bloodsto",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 278,
+  "idx": 73,
+  "len": 1,
+  "from": "2",
+  "to": "3",
+  "ctx": "case 'trebuchet': if (barrageCount(G)>=4||builtCount(G,'trebuchet')>=2) return []; return ['WF','EF'].filter(a=>G.areas[a].mach.length<2);",
+  "status": "MATADO",
+  "by": "autojuego"
+ },
+ {
+  "line": 278,
+  "idx": 71,
+  "len": 2,
+  "from": ">=",
+  "to": ">",
+  "ctx": "case 'trebuchet': if (barrageCount(G)>=4||builtCount(G,'trebuchet')>=2) return []; return ['WF','EF'].filter(a=>G.areas[a].mach.length<2);",
+  "status": "MATADO",
+  "by": "autojuego"
+ },
+ {
+  "line": 284,
+  "idx": 142,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "case 'quartermaster': case 'trenchmaster': if (trainCount(G,key)>=3) return []; return RAMPART_IDS.filter(r=>G.areas[r].train.length<2 && !G",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 284,
+  "idx": 137,
+  "len": 1,
+  "from": "2",
+  "to": "1",
+  "ctx": "case 'quartermaster': case 'trenchmaster': if (trainCount(G,key)>=3) return []; return RAMPART_IDS.filter(r=>G.areas[r].train.length<2 && !G",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 284,
+  "idx": 70,
+  "len": 1,
+  "from": "3",
+  "to": "2",
+  "ctx": "case 'quartermaster': case 'trenchmaster': if (trainCount(G,key)>=3) return []; return RAMPART_IDS.filter(r=>G.areas[r].train.length<2 && !G",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 285,
+  "idx": 49,
+  "len": 2,
+  "from": ">=",
+  "to": ">",
+  "ctx": "case 'saboteur': if (trainCount(G,'saboteur')>=3) return []; return Object.keys(BUILDINGS).filter(b=>b!=='hospital');",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 285,
+  "idx": 106,
+  "len": 3,
+  "from": "!==",
+  "to": "===",
+  "ctx": "case 'saboteur': if (trainCount(G,'saboteur')>=3) return []; return Object.keys(BUILDINGS).filter(b=>b!=='hospital');",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 289,
+  "idx": 59,
+  "len": 3,
+  "from": "!==",
+  "to": "===",
+  "ctx": "case 'demon': return Object.keys(BUILDINGS).filter(b=>b!=='hospital');",
+  "status": "MATADO",
+  "by": "oráculo 13"
+ },
+ {
+  "line": 357,
+  "idx": 13,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "if (key==='trebuchet') G.areas[t].mach.push(id); else G.areas[t].mach.push(id);",
+  "status": "SUPERVIVIENTE",
+  "by": null
+ },
+ {
+  "line": 365,
+  "idx": 44,
+  "len": 1,
+  "from": "1",
+  "to": "0",
+  "ctx": "case 'saboteur': G.sab[t]=(G.sab[t]||0)+1; txt+=` e infiltra un Saboteador en ${LOCNAME(t)}.`; break;",
+  "status": "MATADO",
+  "by": "scenarios4"
+ },
+ {
+  "line": 365,
+  "idx": 39,
+  "len": 2,
+  "from": "||",
+  "to": "&&",
+  "ctx": "case 'saboteur': G.sab[t]=(G.sab[t]||0)+1; txt+=` e infiltra un Saboteador en ${LOCNAME(t)}.`; break;",
+  "status": "MATADO",
+  "by": "scenarios4"
+ },
+ {
+  "line": 481,
+  "idx": 30,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (ritualAt(G,'demon',D.b) && revealRitual(G,'demon',D.b) && tot(G.courtyard)>0){",
+  "status": "MATADO",
+  "by": "scenarios5"
+ },
+ {
+  "line": 481,
+  "idx": 81,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "if (ritualAt(G,'demon',D.b) && revealRitual(G,'demon',D.b) && tot(G.courtyard)>0){",
+  "status": "MATADO",
+  "by": "scenarios5"
+ },
+ {
+  "line": 547,
+  "idx": 43,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (ritualAt(G,'possession',r.order) && revealRitual(G,'possession',r.order)){ G.ordersRemoved[r.order]=true; log(G,`¡Posesión! La Orden Her",
+  "status": "SUPERVIVIENTE",
+  "by": null
+ },
+ {
+  "line": 609,
+  "idx": 17,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "if (M.step===0 && !WALL_IDS.some(w=>G.walls[w].equip.includes('sap') && !M.sapUsed[w])) continue;",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 609,
+  "idx": 19,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (M.step===0 && !WALL_IDS.some(w=>G.walls[w].equip.includes('sap') && !M.sapUsed[w])) continue;",
+  "status": "MATADO",
+  "by": "oráculo 8"
+ },
+ {
+  "line": 609,
+  "idx": 22,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "if (M.step===0 && !WALL_IDS.some(w=>G.walls[w].equip.includes('sap') && !M.sapUsed[w])) continue;",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 623,
+  "idx": 15,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "r.siege = loc==='supply'?0: AREAS[loc]? G.areas[loc].mach.filter(id=>G.machines[id].type==='siege' && !(M.fresh[loc]&&M.fresh[loc]['s'+id]) ",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 623,
+  "idx": 118,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "r.siege = loc==='supply'?0: AREAS[loc]? G.areas[loc].mach.filter(id=>G.machines[id].type==='siege' && !(M.fresh[loc]&&M.fresh[loc]['s'+id]) ",
+  "status": "MATADO",
+  "by": "oráculo 16"
+ },
+ {
+  "line": 633,
+  "idx": 75,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (step===0) return WALL_IDS.filter(w=>G.walls[w].equip.includes('sap') && !G.man.sapUsed[w]);",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 633,
+  "idx": 13,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "if (step===0) return WALL_IDS.filter(w=>G.walls[w].equip.includes('sap') && !G.man.sapUsed[w]);",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 635,
+  "idx": 50,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "for (const r of nextSteps(from)) if (AREAS[r] && AREAS[r].kind==='R' && G.areas[r].train.includes('quartermaster') && !G.man.qmUsed[r]) for ",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 642,
+  "idx": 96,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "return nextSteps(from).filter(rp=>AREAS[rp] && G.areas[rp].train.includes('quartermaster') && !M.qmUsed[rp] && nextSteps(rp).includes(to)); ",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 642,
+  "idx": 93,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "return nextSteps(from).filter(rp=>AREAS[rp] && G.areas[rp].train.includes('quartermaster') && !M.qmUsed[rp] && nextSteps(rp).includes(to)); ",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 642,
+  "idx": 110,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "return nextSteps(from).filter(rp=>AREAS[rp] && G.areas[rp].train.includes('quartermaster') && !M.qmUsed[rp] && nextSteps(rp).includes(to)); ",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 651,
+  "idx": 51,
+  "len": 2,
+  "from": "||",
+  "to": "&&",
+  "ctx": "for (const t of ['G','O','T','siege']) if (u[t]<0||u[t]>mv[t]) return 'No hay tantas unidades disponibles.';",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 651,
+  "idx": 50,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "for (const t of ['G','O','T','siege']) if (u[t]<0||u[t]>mv[t]) return 'No hay tantas unidades disponibles.';",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 681,
+  "idx": 18,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (WALLS[to] && AREAS[from] && !pathBetween(from,to)){ // quartermaster jump",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 681,
+  "idx": 36,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "if (WALLS[to] && AREAS[from] && !pathBetween(from,to)){ // quartermaster jump",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 691,
+  "idx": 74,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "if (u.siege){ sieges = G.areas[from].mach.filter(id=>G.machines[id].type==='siege' && !(M.fresh[from]&&M.fresh[from]['s'+id]) && !G.machines",
+  "status": "MATADO",
+  "by": "oráculo 11"
+ },
+ {
+  "line": 691,
+  "idx": 103,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (u.siege){ sieges = G.areas[from].mach.filter(id=>G.machines[id].type==='siege' && !(M.fresh[from]&&M.fresh[from]['s'+id]) && !G.machines",
+  "status": "MATADO",
+  "by": "oráculo 16"
+ },
+ {
+  "line": 750,
+  "idx": 61,
+  "len": 1,
+  "from": "!",
+  "to": "",
+  "ctx": "for (const id of G.machOrder){ const m=G.machines[id]; if (!m || !['ballista','catapult','trebuchet'].includes(m.type)) continue;",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ },
+ {
+  "line": 793,
+  "idx": 71,
+  "len": 1,
+  "from": "1",
+  "to": "0",
+  "ctx": "if (W.equip.includes('poison') && W.du.M>0){ killDefOnWall(G,w,'M',1,'Veneno'); }",
+  "status": "MATADO",
+  "by": "oráculo 9"
+ },
+ {
+  "line": 793,
+  "idx": 45,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "if (W.equip.includes('poison') && W.du.M>0){ killDefOnWall(G,w,'M',1,'Veneno'); }",
+  "status": "MATADO",
+  "by": "oráculo 9"
+ },
+ {
+  "line": 907,
+  "idx": 24,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "while (G.specterQueue && G.specterQueue.length){",
+  "status": "MATADO",
+  "by": "scenarios.js"
+ }
+]

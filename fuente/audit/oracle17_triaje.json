@@ -1,0 +1,200 @@
+[
+ {
+  "line": 17,
+  "idx": 28,
+  "len": 1,
+  "from": "2",
+  "to": "1",
+  "ctx": "const invStr = u=>u.G*1+u.O*2+u.T*3;",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "CAMBIA EL JUEGO (hueco)"
+ },
+ {
+  "line": 191,
+  "idx": 80,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "const u=r.units; for(const k of Object.keys(u)) if(u[k]<0 || u[k]>(pool[k]||0)) return 'Selección imposible.';",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 311,
+  "idx": 35,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "const changed = r.swaps.length>0 || mid.join()!==before;",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 490,
+  "idx": 41,
+  "len": 2,
+  "from": "<=",
+  "to": "<",
+  "ctx": "const have=G.progress[k]||0; if (have<=0 || have<dcost(G,k)) continue;",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 533,
+  "idx": 57,
+  "len": 8,
+  "from": "Math.max",
+  "to": "Math.min",
+  "ctx": "const c=moveCost(G,r.from,r.to); if (G.hg<c){ G.hg=Math.max(0,G.hg-1); log(G,'El Vendaval revelado encarece el intercambio y no quedan reloj",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 600,
+  "idx": 51,
+  "len": 2,
+  "from": ">=",
+  "to": ">",
+  "ctx": "for (const f of ['WF','EF']){ if ((M.moved[f]||0)>=2) continue; const u=G.areas[f].u;",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 738,
+  "idx": 83,
+  "len": 1,
+  "from": "1",
+  "to": "2",
+  "ctx": "const card=drawDHit(G); G.lastCard={kind:'d', card, who:'Cañón torre '+t.slice(1)};",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "CAMBIA EL JUEGO (hueco)"
+ },
+ {
+  "line": 759,
+  "idx": 61,
+  "len": 3,
+  "from": "===",
+  "to": "!==",
+  "ctx": "const card=m.deck.shift(); G.lastCard={kind:'a', hit:card==='H', who:ACTIONS[m.type].name};",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "CAMBIA EL JUEGO (hueco)"
+ },
+ {
+  "line": 768,
+  "idx": 21,
+  "len": 1,
+  "from": ">",
+  "to": ">=",
+  "ctx": "if (tot(W.iu)>0){ const u=yield* pickUnits(G,'D',`Ballesta: elige el invasor que muere en la muralla ${w}`,{...W.iu},{exact:1,str:INV_STR});",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 771,
+  "idx": 56,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "else if (W.cauldrons.length){ let c=W.cauldrons[0]; const kinds=[...new Set(W.cauldrons)];",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SOLO CAMBIA EL TEXTO DEL REGISTRO"
+ },
+ {
+  "line": 775,
+  "idx": 131,
+  "len": 2,
+  "from": "&&",
+  "to": "||",
+  "ctx": "if (ts.length){ let t=ts[0]; if (ts.length>1){ const rr=yield* ask(G,{player:'I',type:'chooseTower',opts:ts,validate:r=>r&&ts.includes(r.tow",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 803,
+  "idx": 114,
+  "len": 1,
+  "from": "1",
+  "to": "2",
+  "ctx": "G.poleOrder = yield* chooseOrder(G,'D','pole',poles,Object.fromEntries(poles.map(t=>[t,'Lanza torre '+t.slice(1)]))); }",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 825,
+  "idx": 94,
+  "len": 1,
+  "from": "1",
+  "to": "0",
+  "ctx": "const r=yield* ask(G,{player:'I',type:'detonate',wall:w,max:W.iu.O,validate:r=>(r&&r.n>=1&&r.n<=W.iu.O)?null:'Detona entre 1 y '+W.iu.O+'.'}",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 831,
+  "idx": 96,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "if (AREAS[l].kind==='F' && nextSteps(l).some(r=>nextSteps(r).includes(w) && roomAt(G,r)>0)) opts.push(l);",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "CAMBIA EL JUEGO (hueco)"
+ },
+ {
+  "line": 855,
+  "idx": 16,
+  "len": 1,
+  "from": ">",
+  "to": ">=",
+  "ctx": "} else if (D>I){",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SOLO CAMBIA EL TEXTO DEL REGISTRO"
+ },
+ {
+  "line": 911,
+  "idx": 57,
+  "len": 2,
+  "from": "10",
+  "to": "9",
+  "ctx": "const opts=['WF','EF'].filter(f=>tot(G.areas[f].u)<10); if(!opts.length) break;",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 999,
+  "idx": 41,
+  "len": 1,
+  "from": "0",
+  "to": "1",
+  "ctx": "case 'farlorn': { const u={M:0,S:0,V:0,...r.units}; let V=0; for (const k in u){ G.courtyard[k]-=u[k]; (G.dgone=G.dgone||D0())[k]+=u[k]; V+=",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ },
+ {
+  "line": 1031,
+  "idx": 63,
+  "len": 3,
+  "from": "!==",
+  "to": "===",
+  "ctx": "if (!G.lastError){ this.responses.push(r); this.rnd.push(G.rs!==rs0); }",
+  "status": "SUPERVIVIENTE",
+  "by": null,
+  "triaje": "SIN EFECTO en autojuego"
+ }
+]

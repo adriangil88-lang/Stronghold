@@ -1,0 +1,5583 @@
+[
+{
+"id": "p1-1",
+"pg": 1,
+"s": "Skip the text Watch the tutorial!",
+"fp": "5917b925793c",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-2",
+"pg": 1,
+"s": "You can skip over the rules and learn the game with our video tutorial!",
+"fp": "511a88827f2b",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-3",
+"pg": 1,
+"s": "Scan the QR Code or visit our website: http://portalgames.pl THE COURSE OF THE GAME - OVERVIEW Stronghold is divided into 7 Turns.",
+"fp": "c9363b4cf43f",
+"tests": [
+"S11-DAT-TURNOS"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p1-4",
+"pg": 1,
+"s": "Each Turn consists of a series of actions by both players and at the end of the turn, there is an Assault.",
+"fp": "88c2d37fa01d",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-5",
+"pg": 1,
+"s": "If the Invader manages to break the defenses on at least one Wall section, the Invader has breached the Stronghold, the game ends immediately, the Invader wins.",
+"fp": "864609b53896",
+"tests": [
+"RES-10",
+"S11-EX13c"
+],
+"cls": "MAPEADA",
+"nota": "brecha: el Invasor gana y la partida termina al instante"
+},
+{
+"id": "p1-6",
+"pg": 1,
+"s": "If by the end of the 7th Turn the Stronghold remains unconquered, the Defender wins.",
+"fp": "e5233a0efe79",
+"tests": [
+"S12-p6-01"
+],
+"cls": "MAPEADA",
+"nota": "tras el turno 7 sin brecha gana el Defensor"
+},
+{
+"id": "p1-7",
+"pg": 1,
+"s": "Players take actions alternately in each Turn: after every Invader Action, the Defender has a chance to take Actions.",
+"fp": "f1a174aa770e",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-8",
+"pg": 1,
+"s": "Each Invader Action represents a stage of preparation for the Assault.",
+"fp": "702bb4f0c994",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "narrativa («cada Acción representa una etapa de preparación»): sin efecto en las reglas"
+},
+{
+"id": "p1-9",
+"pg": 1,
+"s": "The Invader uses resources gained to perform each Action provided by a set of Action cards.",
+"fp": "e77ba2d434ed",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-10",
+"pg": 1,
+"s": "During the last Phase the Invader Units Maneuver from their camps and ramparts to Assault the Stronghold's Walls.",
+"fp": "23913b63a4a8",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-11",
+"pg": 1,
+"s": "Each Invader Action takes a certain amount of time.",
+"fp": "2b53ce3886ee",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-12",
+"pg": 1,
+"s": "The passage of time in the game is represented by Hourglasses.",
+"fp": "a6dd4cbef0e1",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-13",
+"pg": 1,
+"s": "After each Action the Invader gives the Defender a specific number of Hourglasses.",
+"fp": "84e10954ded3",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-14",
+"pg": 1,
+"s": "The Defender spends these Hourglasses on various Buildings and movements inside the Stronghold.",
+"fp": "0fc03cf149bc",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p1-15",
+"pg": 1,
+"s": "After each Invader Action, the Defender must spend all the Hourglasses received.",
+"fp": "59f02fa0fbc9",
+"tests": [
+"S12-p10-16"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor debe gastar todos los relojes tras cada Acción"
+},
+{
+"id": "p1-16",
+"pg": 1,
+"s": "After the last Invader Phase, the Defender spends all his Hourglasses and the Assault commences.",
+"fp": "76407740917b",
+"tests": [
+"S14-p1-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p1-17",
+"pg": 1,
+"s": "Ranged Combat takes place first followed by Melee Combat - both sides trying to outsmart or overwhelm each other.",
+"fp": "a98076c97b16",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p2-1",
+"pg": 2,
+"s": "The box contains the following pieces:",
+"fp": "c24b95e9176b",
+"tests": [
+"S12-p2-02",
+"S12-p2-14"
+],
+"cls": "MAPEADA",
+"nota": "encabezado de la lista de piezas: las cifras se comprueban pieza a pieza (p2-01..15)"
+},
+{
+"id": "p2-2",
+"pg": 2,
+"s": "1 game board and 1 turn token Invader's components 200 Invader units (60 Goblins, 100 Orcs, 40 Trolls) 20 Wood counters 23 Action cards 36 Invader Machine cards (10 Hit, 26 Miss) 10 Invader Objective cards 3 ballista, 3 catapult, 2 trebuchet tiles 3 mantelet, 3 siege tower tiles 3 banner, 3 bridge, 3 ladders, 3 poison, 3 sap tiles 3 quartermaster, 3 saboteur, 3 trench master tiles 3 blood stones, 3 demon, 3 gale, 3 possesion, 3 specters tiles 5 Invader orders tiles Defender's components 20 Hourglasses 41 Defender units (17 Marksmen, 20 Soldiers, 4 Veterans) 23 Wall section components CONTENTS 6 Defender Hit cards 10 Defense Plan cards 2 Heroes tokens and 3 Heroic Order tiles 8 board tiles 9 Cauldron markers (3 each against Goblins, Orcs and Trolls) 9 Traps tokens (3 Goblin, 3 Troll, 3 Siege Tower), Defender Machines tokens (3 Cannon, 3 Pole, 3 Bay Window), 1 Marksmen Blessing, 1 Unearthly Glare, 3 Ladders 1 Malfunction and 3 Spies tokens 1 pouch 2 Note:",
+"fp": "c306f5f8ea68",
+"tests": [
+"S12-p2-01",
+"S12-p2-02",
+"S12-p2-03",
+"S12-p2-04",
+"S12-p2-05",
+"S12-p2-08",
+"S12-p2-09",
+"S12-p2-10",
+"S12-p2-11",
+"S12-p2-12",
+"S12-p2-13",
+"S12-p2-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p2-3",
+"pg": 2,
+"s": "With the exception of Hourglasses, all components in the game are limited to those provided.",
+"fp": "f8b845f80ced",
+"tests": [
+"S12-p2-14",
+"S12-p2-16"
+],
+"cls": "MAPEADA",
+"nota": "componentes limitados salvo relojes"
+},
+{
+"id": "p2-4",
+"pg": 2,
+"s": "If all of the pieces of a given type are in use, no more are available until they are freed up.",
+"fp": "a1c603a757f5",
+"tests": [
+"S14-p2-4"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p2-5",
+"pg": 2,
+"s": "For example, there are three Cauldrons that kill Trolls.",
+"fp": "bb097ca02dfc",
+"tests": [
+"S12-p2-16"
+],
+"cls": "MAPEADA",
+"nota": "tres Calderos de Trols, no hay cuarto"
+},
+{
+"id": "p2-6",
+"pg": 2,
+"s": "The Defender may not build a fourth such Cauldron.",
+"fp": "7021c7660294",
+"tests": [
+"S11-DAT-FICHAS"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-1",
+"pg": 3,
+"s": "SPACES ON THE BOARD There are spaces on the board where counters, cards, tiles, tokens and Units are placed.",
+"fp": "e9fb8cc9f453",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "introducción descriptiva del tablero (no impone ninguna regla)"
+},
+{
+"id": "p3-2",
+"pg": 3,
+"s": "Only one piece may be placed on each space - unless specified otherwise.",
+"fp": "4afbf7c0fa15",
+"tests": [
+"S12-p3-09"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-3",
+"pg": 3,
+"s": "FOREGROUNDS & RAMPARTS The Foregrounds and Ramparts are intermediate staging areas for the Invader Units moving to the Walls.",
+"fp": "1c21dae1442c",
+"tests": [
+"S12-p3-04",
+"S12-p3-05"
+],
+"cls": "MAPEADA",
+"nota": "Asentamientos y Trincheras son etapas intermedias hacia las murallas"
+},
+{
+"id": "p3-4",
+"pg": 3,
+"s": "Before the Invader Units reach the Walls, they need to be mustered on the Foreground, then move to the Ramparts and finally move to the Walls.",
+"fp": "857ffec69e92",
+"tests": [
+"S12-p3-05"
+],
+"cls": "MAPEADA",
+"nota": "Asentamiento → Trinchera → Muralla"
+},
+{
+"id": "p3-5",
+"pg": 3,
+"s": "The Ramparts are where the Invader Machines and Fortifications are built and Training counters are placed.",
+"fp": "e2457cbee515",
+"tests": [
+"S12-p7-02",
+"S12-p7-10"
+],
+"cls": "MAPEADA",
+"nota": "máquinas y entrenamientos en las Trincheras"
+},
+{
+"id": "p3-6",
+"pg": 3,
+"s": "Each Foreground may hold a maximum of 10 Invader Units.",
+"fp": "016b54b788c3",
+"tests": [
+"S12-p3-03"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-7",
+"pg": 3,
+"s": "WALL SECTIONS The Stronghold Walls are divided into sections.",
+"fp": "0224b4d05ef0",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "descripción de las secciones de muralla (sin regla propia)"
+},
+{
+"id": "p3-8",
+"pg": 3,
+"s": "On these sections, the fight between Invader and Defender Units takes place.",
+"fp": "31c71df0334b",
+"tests": [
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "el combate entre unidades ocurre en las secciones de muralla"
+},
+{
+"id": "p3-9",
+"pg": 3,
+"s": "The Board Each Rampart may hold a maximum of 7 Invader Units.",
+"fp": "5dea659cce03",
+"tests": [
+"S12-p3-01"
+],
+"cls": "MAPEADA",
+"nota": "Trinchera con máximo 7"
+},
+{
+"id": "p3-10",
+"pg": 3,
+"s": "Units may not enter a Rampart or Foreground which is full.",
+"fp": "dfbd0bbb08d3",
+"tests": [
+"S12-p3-01",
+"S12-p3-02",
+"S12-p3-03"
+],
+"cls": "MAPEADA",
+"nota": "no se entra en Trinchera/Asentamiento lleno"
+},
+{
+"id": "p3-11",
+"pg": 3,
+"s": "While moving Units from the Rampart and Foreground, be sure that you have made enough space for upcoming Units.",
+"fp": "3a810ecd3e41",
+"tests": [
+"S12-p15-04"
+],
+"cls": "MAPEADA",
+"nota": "orden de movimiento que libera sitio (primero las exteriores)"
+},
+{
+"id": "p3-12",
+"pg": 3,
+"s": "PATHS The Foregrounds, Ramparts and Wall sections are connected by Paths, which are used by the Invader Units to advance.",
+"fp": "37851997eadc",
+"tests": [
+"S12-p3-05"
+],
+"cls": "MAPEADA",
+"nota": "los Caminos unen Asentamientos, Trincheras y murallas"
+},
+{
+"id": "p3-13",
+"pg": 3,
+"s": "Note that the Invader Units cannot move backwards - they may only advance towards the Walls.",
+"fp": "ceaa014051fa",
+"tests": [
+"S12-p3-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-14",
+"pg": 3,
+"s": "The Defending Scouts can place Traps on these Paths, while the Invader may set up Bridges to prevent this.",
+"fp": "890bb2328785",
+"tests": [
+"S12-p3-07",
+"S12-p3-08"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-15",
+"pg": 3,
+"s": "Trap Spaces This is where the Defender may place Traps for Goblins, Trolls or Siege Towers and the Invader may set up Bridges.",
+"fp": "cbdea65d1a3a",
+"tests": [
+"S12-p3-07",
+"S12-p3-08"
+],
+"cls": "MAPEADA",
+"nota": "Trampas del Defensor y Puentes del Invasor en los Caminos"
+},
+{
+"id": "p3-16",
+"pg": 3,
+"s": "THE TOWERS The Defender may use each Tower to hold one Cannon, Pole or Bay Window.",
+"fp": "11f249e86389",
+"tests": [
+"S12-p3-11"
+],
+"cls": "MAPEADA",
+"nota": "una máquina por Torre (Cañón, Pica o Ventana)"
+},
+{
+"id": "p3-17",
+"pg": 3,
+"s": "Each Tower may only hold one Machine Counter.",
+"fp": "8f174c0cd080",
+"tests": [
+"S12-p3-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-18",
+"pg": 3,
+"s": "Additionally, each tower may also hold 2 Marksmen.",
+"fp": "f54097980571",
+"tests": [
+"S12-p3-12"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-19",
+"pg": 3,
+"s": "Marksmen may be added to or withdrawn from any Tower by the Defender.",
+"fp": "a73c10496282",
+"tests": [
+"S12-p3-13"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-20",
+"pg": 3,
+"s": "BUILDINGS INSIDE THE STRONGHOLD The Stronghold contains several Building tiles: the Forge, the Workshop, the Scouts' Quarters, the Cathedral, the Hospital, the Courtyard, the Barracks and the Guard House.",
+"fp": "842fd0dfd31f",
+"tests": [
+"S14-p3-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p3-21",
+"pg": 3,
+"s": "Detailed descriptions of these Buildings begin on page 10.",
+"fp": "4ed5082447bd",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "remisión a la página 10 (sin regla)"
+},
+{
+"id": "p4-1",
+"pg": 4,
+"s": "Game preparations The players decide who will play as the Defender and the Invader.",
+"fp": "6f5b9d2cec43",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p4-2",
+"pg": 4,
+"s": "Place the board on the table with the Defender sitting behind the Stronghold.",
+"fp": "d3dd70d06b75",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p4-3",
+"pg": 4,
+"s": "Place all of your Units in the pouch.",
+"fp": "4b7dec641b57",
+"tests": [
+"S12-p2-02",
+"S12-p4-05"
+],
+"cls": "MAPEADA",
+"nota": "las 200 unidades salen de la bolsa (conservación: bolsa + tablero + suministro = 200)"
+},
+{
+"id": "p4-4",
+"pg": 4,
+"s": "Locate both the Phase 1 and Phase 6 cards from the Action deck and place them face up on the table.",
+"fp": "3f153d1bfc6d",
+"tests": [
+"S12-p4-01"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-5",
+"pg": 4,
+"s": "The Invader shuffles each set of Phase 2, 3, 4 and 5 cards separately, and randomly draws three cards from each set.",
+"fp": "92d765bbc873",
+"tests": [
+"S12-p4-02"
+],
+"cls": "MAPEADA",
+"nota": "3 cartas al azar de cada fase 2-5"
+},
+{
+"id": "p4-6",
+"pg": 4,
+"s": "These cards outline the strategies available to the Invader during the game.",
+"fp": "b24b35779cfa",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "explicación del propósito de las cartas"
+},
+{
+"id": "p4-7",
+"pg": 4,
+"s": "All three cards from Phase 2 and 3 enter the game immediately and should be placed side by side with the Phase 1 and 6 cards.",
+"fp": "ebc04bf7c06d",
+"tests": [
+"S12-p4-01",
+"S12-p4-02"
+],
+"cls": "MAPEADA",
+"nota": "fases 2 y 3 entran en juego junto a las de fase 1 y 6"
+},
+{
+"id": "p4-8",
+"pg": 4,
+"s": "Action cards must always form a line in ascending numerical order with the Phase 1 cards at the far left and the Phase 6 cards at the far right.",
+"fp": "bc73f28a311e",
+"tests": [
+"S12-p4-03"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-9",
+"pg": 4,
+"s": "When the Invader has multiple Action cards with the same Phase number, he may choose the order those cards from left to right.",
+"fp": "b46e01d0303b",
+"tests": [
+"S12-p4-03"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-10",
+"pg": 4,
+"s": "Place the drawn Phase 4 and 5 cards aside in an Action Supply pile.",
+"fp": "f40a7213c630",
+"tests": [
+"S12-p4-02",
+"S12-p6-14"
+],
+"cls": "MAPEADA",
+"nota": "fases 4 y 5 apartadas como Suministro de acciones"
+},
+{
+"id": "p4-11",
+"pg": 4,
+"s": "Return all unused cards to the box.",
+"fp": "b9f60e227941",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "guardar cartas en la caja: no afecta a la partida (S12-p4-02 prueba que son 12 distintas)"
+},
+{
+"id": "p4-12",
+"pg": 4,
+"s": "Place 1 white, 3 green and 1 red Units on each Foreground space.",
+"fp": "0ad5c535c179",
+"tests": [
+"S12-p4-05"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-13",
+"pg": 4,
+"s": "Place 1 white and 1 green Unit on the Marauders space.",
+"fp": "a6d580c6ab3a",
+"tests": [
+"S12-p4-06"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-14",
+"pg": 4,
+"s": "Shuffle the Objective cards, draw 3, keep 2 of them, and place them face up.",
+"fp": "9a2654c0eb47",
+"tests": [
+"S12-p4-17"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-15",
+"pg": 4,
+"s": "Return the remaining cards to the box.",
+"fp": "bd3cdf2882ea",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "guardar cartas en la caja: no afecta a la partida"
+},
+{
+"id": "p4-16",
+"pg": 4,
+"s": "Consult the action cards being used for this game and gather all tokens needed.",
+"fp": "75a1cf5493b0",
+"tests": [
+"S12-p2-14",
+"S12-p4-16"
+],
+"cls": "MAPEADA",
+"nota": "fichas necesarias junto al tablero (reservas limitadas)"
+},
+{
+"id": "p4-17",
+"pg": 4,
+"s": "Take 5 Wood tokens into your supply and place the remaining ones aside to form a Wood supply.",
+"fp": "232aad6f54bd",
+"tests": [
+"S12-p4-08"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-18",
+"pg": 4,
+"s": "Place the Machine Hit and Miss cards near the board.",
+"fp": "89271feadbcb",
+"tests": [
+"S12-p4-09"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-19",
+"pg": 4,
+"s": "Place the appropriate Units on each Wall section.",
+"fp": "164ae8153c9a",
+"tests": [
+"S12-p4-10"
+],
+"cls": "MAPEADA",
+"nota": "unidades iniciales de cada muralla"
+},
+{
+"id": "p4-20",
+"pg": 4,
+"s": "Each space with a colored mark receives one Unit of the corresponding type.",
+"fp": "db561b533735",
+"tests": [
+"S12-p4-10"
+],
+"cls": "MAPEADA",
+"nota": "una unidad por casilla marcada"
+},
+{
+"id": "p4-21",
+"pg": 4,
+"s": "Additionally, place 2 Stone Wall components on each Wall section.",
+"fp": "8af9a303822a",
+"tests": [
+"S12-p4-10"
+],
+"cls": "MAPEADA",
+"nota": "2 piezas de piedra por muralla"
+},
+{
+"id": "p4-22",
+"pg": 4,
+"s": "Random selection of Phase cards enhances the diversity of the game and requires some Stronghold gaming experience from the Invader.",
+"fp": "38b5ff99f391",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "comentario de diseño sobre la variedad de la selección al azar"
+},
+{
+"id": "p4-23",
+"pg": 4,
+"s": "For your first few games it is recommended that you use the preset cards.",
+"fp": "52303280e5fc",
+"tests": [
+"S12-p4-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-24",
+"pg": 4,
+"s": "The preset cards are marked with a red line as shown: setup 10.",
+"fp": "0a4fe69321e2",
+"tests": [
+"S12-p4-04"
+],
+"cls": "MAPEADA",
+"nota": "cartas preestablecidas"
+},
+{
+"id": "p4-25",
+"pg": 4,
+"s": "Place the Building tiles in the Stronghold in any arrangement you find comfortable.",
+"fp": "6ba2068f3165",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p4-26",
+"pg": 4,
+"s": "Be sure not to cover important spaces on the Wall sections!",
+"fp": "d30dd144ed9c",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "consejo de colocación física de fichas"
+},
+{
+"id": "p4-27",
+"pg": 4,
+"s": "Place 1 Marksman in the Guard House.",
+"fp": "6346c88f87b8",
+"tests": [
+"S12-p4-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-28",
+"pg": 4,
+"s": "Place three Marksmen, one Soldier and one Veteran in the Barracks.",
+"fp": "7ec432c5dc55",
+"tests": [
+"S12-p4-12"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-29",
+"pg": 4,
+"s": "The remaining Units are placed next to the board.",
+"fp": "468801ebf0c1",
+"tests": [
+"S12-p4-13"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-30",
+"pg": 4,
+"s": "Place the Heroes on the appropriate Wall sections.",
+"fp": "5e71f889c942",
+"tests": [
+"S12-p4-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-31",
+"pg": 4,
+"s": "Place the Heroic Order tiles next to the board.",
+"fp": "be28dcccf01e",
+"tests": [
+"S12-p2-13"
+],
+"cls": "MAPEADA",
+"nota": "losetas de Órdenes Heroicas"
+},
+{
+"id": "p4-32",
+"pg": 4,
+"s": "Shuffle the Defense Plan cards, draw 3, and choose 2 to keep.",
+"fp": "9ca2b92cd3dc",
+"tests": [
+"S12-p4-18"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-33",
+"pg": 4,
+"s": "Place the chosen cards face down next to the board.",
+"fp": "d443b3f9f7a8",
+"tests": [
+"S12-p4-19"
+],
+"cls": "MAPEADA",
+"nota": "Planes elegidos boca abajo"
+},
+{
+"id": "p4-34",
+"pg": 4,
+"s": "Return the unused cards to the box.",
+"fp": "3207c970fef4",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "guardar cartas en la caja: no afecta a la partida"
+},
+{
+"id": "p4-35",
+"pg": 4,
+"s": "Place the Defender Hit cards in a pile near the board.",
+"fp": "6fedcac6957a",
+"tests": [
+"S12-p2-11"
+],
+"cls": "MAPEADA",
+"nota": "mazo de cartas de impacto del Defensor"
+},
+{
+"id": "p4-36",
+"pg": 4,
+"s": "The Defender receives 4 Hourglasses to use after the first Invader Action of the 1st Turn.",
+"fp": "a40f30ec2693",
+"tests": [
+"S12-p4-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-37",
+"pg": 4,
+"s": "Place the remaining Hourglass tokens next to the board to form a supply.",
+"fp": "c6822f94f67a",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "reserva física de relojes ilimitada: el motor no limita los relojes"
+},
+{
+"id": "p4-38",
+"pg": 4,
+"s": "Place the remaining markers and tokens near the board.",
+"fp": "3b4833754aaa",
+"tests": [
+"S12-p4-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-39",
+"pg": 4,
+"s": "Place the turn token on the first space of the turn track.",
+"fp": "6fa44c75d3b1",
+"tests": [
+"S12-p4-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-40",
+"pg": 4,
+"s": "You are all set up and ready to play!",
+"fp": "f79f43d3c975",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p4-41",
+"pg": 4,
+"s": "At the start of every round, the Defender receives 2 Hourglasses to spend after the Invader's first action.",
+"fp": "e9eba175fb8f",
+"tests": [
+"S12-p4-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p4-42",
+"pg": 4,
+"s": "This means that the Defender begins with 6 Hourglasses in the first Round plus any additional gained from Invader actions.",
+"fp": "82d87f05a39e",
+"tests": [
+"S12-p4-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-1",
+"pg": 6,
+"s": "INVADER GOAL The Invader goal is to breach at least one Wall Section before the end of the 7th turn.",
+"fp": "f872563c2d00",
+"tests": [
+"S12-p6-01"
+],
+"cls": "MAPEADA",
+"nota": "objetivo del Invasor: brecha antes del final del turno 7"
+},
+{
+"id": "p6-2",
+"pg": 6,
+"s": "INVADER UNITS The Invader has the following Unit types at his disposal:",
+"fp": "7a5c9b546ee8",
+"tests": [
+"S12-p10-01"
+],
+"cls": "MAPEADA",
+"nota": "tipos de unidades del Invasor"
+},
+{
+"id": "p6-3",
+"pg": 6,
+"s": "Goblin - Strength 1 Orc - Strength 2 Troll - Strength 3 ACTIONS The Action cards define the abilities available to the Invader during the game.",
+"fp": "8b2bb6b82f45",
+"tests": [
+"S12-p10-01"
+],
+"cls": "MAPEADA",
+"nota": "Fuerza Goblin 1, Orco 2, Trol 3"
+},
+{
+"id": "p6-4",
+"pg": 6,
+"s": "The Action cards must be resolved from left to right in ascending order of their Phase numbers:",
+"fp": "c99b0596ae91",
+"tests": [
+"S12-p6-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-5",
+"pg": 6,
+"s": "PHASE 1 - SUPPLIES PHASE 2 - MACHINES PHASE 3 - EQUIPMENT PHASE 4 - TRAINING PHASE 5 - RITUALS PHASE 6 – MANEUVER Each Action card presents a unique action available to the Invader and the rules corresponding.",
+"fp": "de3e5a5c7318",
+"tests": [
+"S12-p4-01"
+],
+"cls": "MAPEADA",
+"nota": "seis Fases de acción"
+},
+{
+"id": "p6-6",
+"pg": 6,
+"s": "For a more detailed explanation of each action, see Invader Actions Explained in the supplement.",
+"fp": "634a4e7f792c",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p6-7",
+"pg": 6,
+"s": "The Invader may perform any of these Actions - all of them, some of them or none.",
+"fp": "6868ff11efca",
+"tests": [
+"S12-p6-05"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-8",
+"pg": 6,
+"s": "The Invader must have the required amount of Units and Wood available in his supply to pay for every Action used.",
+"fp": "3b0eded593ad",
+"tests": [
+"S12-p6-07"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-9",
+"pg": 6,
+"s": "Place these resources on the Action card to mark that it has been used.",
+"fp": "613ba86df9ef",
+"tests": [
+"S12-p6-04"
+],
+"cls": "MAPEADA",
+"nota": "cada carta se usa una vez por turno"
+},
+{
+"id": "p6-10",
+"pg": 6,
+"s": "Each Action may only be performed once per Turn and only in order from left to right.",
+"fp": "8e958e967efa",
+"tests": [
+"S12-p6-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-11",
+"pg": 6,
+"s": "Once an action has been used or skipped over, the Invader may not perform that action again this turn.",
+"fp": "ac056eda79cc",
+"tests": [
+"S12-p6-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-12",
+"pg": 6,
+"s": "The Defender receives 1 Hourglass for every Unit the Invader spends.",
+"fp": "6be189a7aae0",
+"tests": [
+"S12-p6-10"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-13",
+"pg": 6,
+"s": "Most actions can be completed faster by spending stronger Units or more slowly by spending weaker Units.",
+"fp": "047c46d65c15",
+"tests": [
+"S12-p6-09"
+],
+"cls": "MAPEADA",
+"nota": "pagar con unidades más fuertes o más débiles"
+},
+{
+"id": "p6-14",
+"pg": 6,
+"s": "The Invader can build a Catapult by assigning 1 Troll (strong, faster at building) or 2 Goblins (weaker, slower at building) to this task.",
+"fp": "4b9445bdc31a",
+"tests": [
+"S12-p6-09"
+],
+"cls": "MAPEADA",
+"nota": "Catapulta con 1 Trol o 2 Goblins"
+},
+{
+"id": "p6-15",
+"pg": 6,
+"s": "The Defender would then receive 1 or 2 Hourglasses respectively.",
+"fp": "b01917752c59",
+"tests": [
+"S12-p6-10"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor recibe 1 reloj por unidad gastada"
+},
+{
+"id": "p6-16",
+"pg": 6,
+"s": "Some actions show an Hourglass in the cost.",
+"fp": "496eaa7b6abd",
+"tests": [
+"S12-p6-10"
+],
+"cls": "MAPEADA",
+"nota": "acciones con reloj en el coste"
+},
+{
+"id": "p6-17",
+"pg": 6,
+"s": "This indicates an additional requirement to pay the Defender a number of Hourglasses in addition to any Hourglasses required from spending Units.",
+"fp": "7e12682afb3e",
+"tests": [
+"S12-p6-10"
+],
+"cls": "MAPEADA",
+"nota": "reloj adicional además de los de las unidades"
+},
+{
+"id": "p6-18",
+"pg": 6,
+"s": "After the Invader performs an Action, the Defender must spend all the Hourglasses in their supply (if any).",
+"fp": "db3d7183f1df",
+"tests": [
+"S12-p10-16"
+],
+"cls": "MAPEADA",
+"nota": "tras cada acción el Defensor gasta todos sus relojes"
+},
+{
+"id": "p6-19",
+"pg": 6,
+"s": "After all Hourglasses are spent, the Invader proceeds with the next Action.",
+"fp": "32d2d598fa46",
+"tests": [
+"S12-p10-17"
+],
+"cls": "MAPEADA",
+"nota": "tras gastarlos el Invasor sigue con la siguiente acción"
+},
+{
+"id": "p6-20",
+"pg": 6,
+"s": "The game proceeds back and forth in this manner through all 9 Action cards and then the Assault commences.",
+"fp": "68f9f6ef6e54",
+"tests": [
+"S11-DAT-CARTAS",
+"S14-p12-1"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-21",
+"pg": 6,
+"s": "After the seventh turn, the game ends.",
+"fp": "eee43232b51a",
+"tests": [
+"S12-p6-01"
+],
+"cls": "MAPEADA",
+"nota": "tras el séptimo turno acaba la partida"
+},
+{
+"id": "p6-22",
+"pg": 6,
+"s": "Actions must be paid with Units and Wood from the Invader's Supply.",
+"fp": "65df04c453ca",
+"tests": [
+"S12-p6-06",
+"S12-p6-07"
+],
+"cls": "MAPEADA",
+"nota": "acciones pagadas con unidades y madera del Suministro"
+},
+{
+"id": "p6-23",
+"pg": 6,
+"s": "If the Invader does not have enough resources available in his Supply to pay for an Action, that Action may not be taken.",
+"fp": "0ff28751d392",
+"tests": [
+"S12-p6-06",
+"S12-p6-07"
+],
+"cls": "MAPEADA",
+"nota": "sin recursos suficientes la acción no se puede tomar"
+},
+{
+"id": "p6-24",
+"pg": 6,
+"s": "Units already on the board may not be used to pay for Actions.",
+"fp": "f48c8c9d4343",
+"tests": [
+"S12-p6-06"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-25",
+"pg": 6,
+"s": "OBJECTIVES At the start of the game, the Invader draws 2 Objectives which may provide small benefits in this game.",
+"fp": "c4cabea5f221",
+"tests": [
+"S12-p4-07"
+],
+"cls": "MAPEADA",
+"nota": "2 Objetivos al inicio"
+},
+{
+"id": "p6-26",
+"pg": 6,
+"s": "Each Objective has a goal and a benefit.",
+"fp": "16e708aa9f7b",
+"tests": [
+"S12-p6-18"
+],
+"cls": "MAPEADA",
+"nota": "cada Objetivo tiene meta y beneficio"
+},
+{
+"id": "p6-27",
+"pg": 6,
+"s": "When the goal is met, the Invader must resolve the benefit section of the card.",
+"fp": "e87f966bf05e",
+"tests": [
+"S12-p6-18"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-28",
+"pg": 6,
+"s": "Most Objectives are discarded after they are resolved, but a few stay in play for the remainder of the game.",
+"fp": "6e604b102f57",
+"tests": [
+"S12-p6-18"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-29",
+"pg": 6,
+"s": "Blood Magic, Not A Single Stone, and Devoted Warlocks remain in play once they are fulfilled.",
+"fp": "ec1eb9e0f2c5",
+"tests": [
+"S12-p6-17"
+],
+"cls": "MAPEADA",
+"nota": "Magia de sangre, Ni una piedra y Brujos permanecen"
+},
+{
+"id": "p6-30",
+"pg": 6,
+"s": "All other Objectives are discarded.",
+"fp": "b0f1e4a5e605",
+"tests": [
+"S12-p6-18"
+],
+"cls": "MAPEADA",
+"nota": "los demás se descartan"
+},
+{
+"id": "p6-31",
+"pg": 6,
+"s": "INVADER ACTIONS The following is a brief summary of all actions available to the Invader during each phase.",
+"fp": "b54064ffeda7",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "introducción del resumen de acciones"
+},
+{
+"id": "p6-32",
+"pg": 6,
+"s": "For a more detailed explanation of each action, see Invader Actions Explained in the supplement.",
+"fp": "634a4e7f792c",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p6-33",
+"pg": 6,
+"s": "SUPPLIES In Phase 1 the Invader receives Units and Wood.",
+"fp": "dadff99fedd3",
+"tests": [
+"S12-p6-24",
+"S12-p6-26"
+],
+"cls": "MAPEADA",
+"nota": "Fase 1: unidades y madera forman el Suministro"
+},
+{
+"id": "p6-34",
+"pg": 6,
+"s": "These make up the Invader's Supply.",
+"fp": "8ba68ea5392f",
+"tests": [
+"S12-p6-24",
+"S12-p6-25"
+],
+"cls": "MAPEADA",
+"nota": "el Suministro del Invasor"
+},
+{
+"id": "p6-35",
+"pg": 6,
+"s": "BRIEFING First, the Invader receives new resources:",
+"fp": "90e84ae5faba",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "encabezado de «Reunión» (el contenido se prueba en p6-37..41)"
+},
+{
+"id": "p6-36",
+"pg": 6,
+"s": "NEW UNITS - The Invader draws 14 Units from the pouch at random.",
+"fp": "04d7e13cc248",
+"tests": [
+"S12-p6-24"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-37",
+"pg": 6,
+"s": "These units are placed in the Invader's supply and are used to pay for future actions.",
+"fp": "8bd2218237af",
+"tests": [
+"S12-p6-24"
+],
+"cls": "MAPEADA",
+"nota": "unidades nuevas al Suministro"
+},
+{
+"id": "p6-38",
+"pg": 6,
+"s": "Unspent units may be moved during Phase 6 – Maneuvers.",
+"fp": "71c3ae41bda7",
+"tests": [
+"S12-p6-25"
+],
+"cls": "MAPEADA",
+"nota": "las unidades no gastadas pueden moverse en la Fase 6"
+},
+{
+"id": "p6-39",
+"pg": 6,
+"s": "WOOD - The Invader receives 5 Wood.",
+"fp": "b29f65d38d8e",
+"tests": [
+"S12-p6-26"
+],
+"cls": "MAPEADA",
+"nota": "5 de Madera"
+},
+{
+"id": "p6-40",
+"pg": 6,
+"s": "There is no cost for receiving these resources.",
+"fp": "2f00fb90444a",
+"tests": [
+"S12-p6-12"
+],
+"cls": "MAPEADA",
+"nota": "recibir recursos no cuesta relojes (solo el cambio de cartas cuesta 1)"
+},
+{
+"id": "p6-41",
+"pg": 6,
+"s": "In the first Turn of the game the Invader has additional 5 Wood as defined in the section \"INVADER PREPARATIONS\".",
+"fp": "c75203be16b7",
+"tests": [
+"S12-p6-23"
+],
+"cls": "MAPEADA",
+"nota": "5 de Madera adicionales el primer turno"
+},
+{
+"id": "p6-42",
+"pg": 6,
+"s": "Then the following action is available:",
+"fp": "ae9a25a0b5a9",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p6-43",
+"pg": 6,
+"s": "1 Hourglass (to the Defender) Effect:",
+"fp": "b373a67b4068",
+"tests": [
+"S14-p9-9"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-44",
+"pg": 6,
+"s": "The Invader may exchange any number of Action cards with those available in his supply.",
+"fp": "30e0d74a7573",
+"tests": [
+"S12-p6-11",
+"S12-p6-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-45",
+"pg": 6,
+"s": "The Phase 1 and 6 cards may never be exchanged.",
+"fp": "7aa27f4336dd",
+"tests": [
+"S12-p6-13"
+],
+"cls": "MAPEADA",
+"nota": "las cartas de Fase 1 y 6 no se cambian"
+},
+{
+"id": "p6-46",
+"pg": 6,
+"s": "Phase cards of the same Phase number may be rearranged by taking this action.",
+"fp": "8314bcdba95c",
+"tests": [
+"S12-p6-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p6-47",
+"pg": 6,
+"s": "During the first Turn of the game, the Invader may only exchange the Phase 2 and 3 Action cards with the Phase 4 and 5 cards that were drawn and set aside.",
+"fp": "449987ea1d16",
+"tests": [
+"S12-p6-14"
+],
+"cls": "MAPEADA",
+"nota": "primer turno: cambio solo con las de Fase 4 y 5 apartadas"
+},
+{
+"id": "p6-48",
+"pg": 6,
+"s": "These cards make up the Invader's supply of Action cards.",
+"fp": "e1c9c634e91c",
+"tests": [
+"S12-p6-14"
+],
+"cls": "MAPEADA",
+"nota": "esas cartas forman el Suministro de acciones"
+},
+{
+"id": "p6-49",
+"pg": 6,
+"s": "Actions that have been exchanged out are added to the remaining supply for future Turns.",
+"fp": "e750da28ee36",
+"tests": [
+"S12-p6-11"
+],
+"cls": "MAPEADA",
+"nota": "las cartas cambiadas pasan al Suministro"
+},
+{
+"id": "p6-50",
+"pg": 6,
+"s": "The Invader may: discard 1 to gain Additional 1 or discard 1 to gain Additional 2 or discard 1 to gain Additional 3 .",
+"fp": "acf797c820f4",
+"tests": [
+"S12-p6-19"
+],
+"cls": "MAPEADA",
+"nota": "descartar 1 unidad para ganar Madera adicional"
+},
+{
+"id": "p6-51",
+"pg": 6,
+"s": "The Invader can acquire up to 8 Wood per Turn (5 + 3 if a Troll is used for the Resources action). the invader 6",
+"fp": "ac00cfd6feb6",
+"tests": [
+"S12-p6-26"
+],
+"cls": "MAPEADA",
+"nota": "hasta 8 de Madera por turno"
+},
+{
+"id": "p7-1",
+"pg": 7,
+"s": "MACHINES The Invader may assign Units and Wood to build Siege Machines.",
+"fp": "454ee2d5353f",
+"tests": [
+"S12-p6-07",
+"S12-p7-06"
+],
+"cls": "MAPEADA",
+"nota": "construir máquinas con unidades y madera"
+},
+{
+"id": "p7-2",
+"pg": 7,
+"s": "When built, place the corresponding Siege Machine token on an appropriate spot on the board.",
+"fp": "c4d215148650",
+"tests": [
+"S12-p7-02",
+"S12-p7-03"
+],
+"cls": "MAPEADA",
+"nota": "la ficha de máquina va a su espacio (Trinchera o Asentamiento)"
+},
+{
+"id": "p7-3",
+"pg": 7,
+"s": "There are 5 types of Siege Machines in the game.",
+"fp": "6cb97f3e6ae5",
+"tests": [
+"S12-p2-06"
+],
+"cls": "MAPEADA",
+"nota": "5 tipos de máquinas de asedio"
+},
+{
+"id": "p7-4",
+"pg": 7,
+"s": "The Ballista, Catapult, and Trebuchet are barrage weapons which attack the Stronghold.",
+"fp": "590356f6965d",
+"tests": [
+"S12-p7-01",
+"S12-p7-05"
+],
+"cls": "MAPEADA",
+"nota": "Ballesta, Catapulta y Trabuquete: armas de bombardeo con mazo de 2 impactos y 4 fallos"
+},
+{
+"id": "p7-5",
+"pg": 7,
+"s": "When built, the Invader constructs a Machine card deck of 2 Hit and 4 Miss cards, shuffles them, and places them face-down on the Machine tile.",
+"fp": "516ce6c46cfa",
+"tests": [
+"S12-p7-05"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-6",
+"pg": 7,
+"s": "The maximum number of Barrage Weapons (Ballista, Catapults, Trebuchets) on the board during the game is 4.",
+"fp": "ebb56d60ca8a",
+"tests": [
+"S12-p7-01"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-7",
+"pg": 7,
+"s": "May fire at any Wall section connected to this Rampart.",
+"fp": "6d24f4b874a2",
+"tests": [
+"S12-p12-46"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-8",
+"pg": 7,
+"s": "Kill 1 Defender and 1 Invader unit on the target Wall section.",
+"fp": "5524e6cdaca7",
+"tests": [
+"S12-p12-37"
+],
+"cls": "MAPEADA",
+"nota": "Ballesta: mata 1 defensor y 1 invasor"
+},
+{
+"id": "p7-9",
+"pg": 7,
+"s": "May fire at any Wall section connected to this Rampart.",
+"fp": "6d24f4b874a2",
+"tests": [
+"S12-p12-46"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-10",
+"pg": 7,
+"s": "Destroy 1 Wall component on the chosen Wall section.",
+"fp": "24bde8a6af0b",
+"tests": [
+"S14-p7-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-11",
+"pg": 7,
+"s": "If there are no components, destroy a Cauldron instead.",
+"fp": "cd542533c807",
+"tests": [
+"S12-p12-41"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-12",
+"pg": 7,
+"s": "If there are no Cauldrons, target the Tower (removing a Cannon/Pole/Bay Window placed there).",
+"fp": "ffc95c220394",
+"tests": [
+"S12-p12-42"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-13",
+"pg": 7,
+"s": "May fire at any Wall section on this side of the Stronghold.",
+"fp": "995e64dee98d",
+"tests": [
+"S12-p12-45"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-14",
+"pg": 7,
+"s": "Destroy 1 Wall component on the chosen Wall section.",
+"fp": "24bde8a6af0b",
+"tests": [
+"S14-p7-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-15",
+"pg": 7,
+"s": "If there are no components, destroy a Cauldron instead.",
+"fp": "cd542533c807",
+"tests": [
+"S12-p12-41"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-16",
+"pg": 7,
+"s": "If there are no Cauldrons, target the Tower (removing a Cannon/Pole/Bay Window placed there).",
+"fp": "ffc95c220394",
+"tests": [
+"S12-p12-42"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-17",
+"pg": 7,
+"s": "Marksmen attacks have no effect at this Rampart.",
+"fp": "fb25d4c702cc",
+"tests": [
+"S12-p12-54"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-18",
+"pg": 7,
+"s": "The Siege Tower moves like any other Unit.",
+"fp": "a1619c1d16c5",
+"tests": [
+"S14-p7-18"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-19",
+"pg": 7,
+"s": "Wall Components and Cauldrons are not resolved during a combat where the Siege Tower is present.",
+"fp": "50a3d7225b54",
+"tests": [
+"S12-p12-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-20",
+"pg": 7,
+"s": "Siege Machines can be sabotaged by Scouts and stopped by Traps.",
+"fp": "01d4773d0f5f",
+"tests": [
+"S12-p11-13",
+"S12-p11-15"
+],
+"cls": "MAPEADA",
+"nota": "Malfunción (Exploradores) y Trampas detienen máquinas"
+},
+{
+"id": "p7-21",
+"pg": 7,
+"s": "EQUIPMENT In addition to constructing Siege Machines, the Invader provides his Units with powerful equipment.",
+"fp": "783969440376",
+"tests": [
+"S12-p7-07"
+],
+"cls": "MAPEADA",
+"nota": "Equipo en las murallas"
+},
+{
+"id": "p7-22",
+"pg": 7,
+"s": "Each Wall section may hold a maximum of 2 different equipment tokens, 1 on each space provided.",
+"fp": "99e00166461b",
+"tests": [
+"S12-p7-08"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-23",
+"pg": 7,
+"s": "There are 5 Equipment types available:",
+"fp": "b633c71e2ed7",
+"tests": [
+"S12-p2-06"
+],
+"cls": "MAPEADA",
+"nota": "5 tipos de equipo"
+},
+{
+"id": "p7-24",
+"pg": 7,
+"s": "Wall section Effect: +1 Melee Strength at this Wall section.",
+"fp": "2c05b3de3e21",
+"tests": [
+"S12-p7-18"
+],
+"cls": "MAPEADA",
+"nota": "Estandarte +1 de Fuerza"
+},
+{
+"id": "p7-25",
+"pg": 7,
+"s": "Wall section Effect: +1 Unit space at this Wall section.",
+"fp": "0e02d188365d",
+"tests": [
+"S12-p7-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-26",
+"pg": 7,
+"s": "The Invader may move 1 or 1 from his Supply to this Wall section during Maneuvers.",
+"fp": "7c1e33130333",
+"tests": [
+"S12-p9-03"
+],
+"cls": "MAPEADA",
+"nota": "Zapa: 1 Goblin u Orco desde el Suministro"
+},
+{
+"id": "p7-27",
+"pg": 7,
+"s": "Path with no Traps present.",
+"fp": "db33efc4cd27",
+"tests": [
+"S12-p3-08"
+],
+"cls": "MAPEADA",
+"nota": "Puente en un Camino sin Trampa"
+},
+{
+"id": "p7-28",
+"pg": 7,
+"s": "The Defender may not place Traps on this path.",
+"fp": "afa0dc0726df",
+"tests": [
+"S12-p3-08"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor no puede poner Trampas en un Camino con Puente"
+},
+{
+"id": "p7-29",
+"pg": 7,
+"s": "1 Marksman dies at this Wall section before Melee combat if the Invader has at least 1 Unit present.",
+"fp": "4661fba4f061",
+"tests": [
+"S12-p7-16",
+"S12-p7-21"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-30",
+"pg": 7,
+"s": "TRAINING When the Units are equipped, the Invader may proceed with their Training.",
+"fp": "c7ed8919eb42",
+"tests": [
+"S12-p7-10"
+],
+"cls": "MAPEADA",
+"nota": "Entrenamientos tras el equipo (2 por Trinchera)"
+},
+{
+"id": "p7-31",
+"pg": 7,
+"s": "Up to 2 different Training counters may be present at each Rampart on the appropriate spots (this rule does not apply to the Artilleryman, Trainer and Saboteur Trainings – see their descriptions).",
+"fp": "1e4ab983f8ec",
+"tests": [
+"S12-p7-10",
+"S12-p7-12"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-32",
+"pg": 7,
+"s": "There are 5 Training types available:",
+"fp": "8c56905c636f",
+"tests": [
+"S11-DAT-FASES"
+],
+"cls": "MAPEADA",
+"nota": "5 tipos de Entrenamiento"
+},
+{
+"id": "p7-33",
+"pg": 7,
+"s": "Remove 1 Miss card from any Machine and reshuffle the Machine card pile.",
+"fp": "191e3ff4fbb8",
+"tests": [
+"S14-p7-33"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-34",
+"pg": 7,
+"s": "During Maneuvers one Unit may ignore this Rampart and proceed directly to the Walls.",
+"fp": "9e19e5d4a8fa",
+"tests": [
+"R-QM"
+],
+"cls": "MAPEADA",
+"nota": "Intendente: una unidad se salta la Trinchera"
+},
+{
+"id": "p7-35",
+"pg": 7,
+"s": "Cannon attacks have no effect at this Rampart.",
+"fp": "6f54bc9ef224",
+"tests": [
+"S12-p12-36"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-36",
+"pg": 7,
+"s": "Actions at a chosen Defender Building cost +1 .",
+"fp": "7b5bd31afce2",
+"tests": [
+"S12-p7-13"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p7-37",
+"pg": 7,
+"s": "Place them on any Foreground. the invader 7",
+"fp": "24a7eee1e5e9",
+"tests": [
+"S12-p7-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-1",
+"pg": 8,
+"s": "RITUALS The Invader may also use the power of shaman Rituals to help capture the Stronghold.",
+"fp": "afb5c403e4aa",
+"tests": [
+"S12-p8-11"
+],
+"cls": "MAPEADA",
+"nota": "Rituales de la Fase 5"
+},
+{
+"id": "p8-2",
+"pg": 8,
+"s": "Rituals effects are only temporary.",
+"fp": "18d0f68e5ba3",
+"tests": [
+"S12-p8-10"
+],
+"cls": "MAPEADA",
+"nota": "los efectos de Ritual son temporales"
+},
+{
+"id": "p8-3",
+"pg": 8,
+"s": "When the Turn ends, all Ritual tokens are removed from the board and returned to the Invader's supply.",
+"fp": "07b5b8cc6244",
+"tests": [
+"S12-p8-10"
+],
+"cls": "MAPEADA",
+"nota": "al acabar el turno las fichas de Ritual se retiran"
+},
+{
+"id": "p8-4",
+"pg": 8,
+"s": "The Ritual may be performed again in future turns by paying the appropriate cost.",
+"fp": "5f375f1cc06c",
+"tests": [
+"S14-p8-4"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-5",
+"pg": 8,
+"s": "There are 3 tokens for each Ritual:",
+"fp": "345bb9cc06c0",
+"tests": [
+"S12-p8-05"
+],
+"cls": "MAPEADA",
+"nota": "3 fichas por Ritual"
+},
+{
+"id": "p8-6",
+"pg": 8,
+"s": "1 Target, and 2 Bluff.",
+"fp": "39ef0261f83d",
+"tests": [
+"S12-p8-05"
+],
+"cls": "MAPEADA",
+"nota": "1 Objetivo y 2 Faroles"
+},
+{
+"id": "p8-7",
+"pg": 8,
+"s": "Each time a Ritual is selected, the Invader places up to three corresponding tokens on up to three different spaces face down as required by the Ritual.",
+"fp": "f6f0c30d9ad9",
+"tests": [
+"S12-p8-05",
+"S12-p8-06"
+],
+"cls": "MAPEADA",
+"nota": "hasta tres fichas boca abajo en tres espacios distintos"
+},
+{
+"id": "p8-8",
+"pg": 8,
+"s": "The Defender has no knowledge which space is the true target.",
+"fp": "6315b86d1c29",
+"tests": [
+"S14-p8-8"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-9",
+"pg": 8,
+"s": "Rituals trigger when the Action (or space) they are on is used.",
+"fp": "f1f535dafa28",
+"tests": [
+"S12-p8-07",
+"S12-p8-08"
+],
+"cls": "MAPEADA",
+"nota": "el Ritual se activa al usar su espacio"
+},
+{
+"id": "p8-10",
+"pg": 8,
+"s": "Flip the token over and check the result:",
+"fp": "3a2b5f1ff638",
+"tests": [
+"S12-p8-07",
+"S12-p8-08"
+],
+"cls": "MAPEADA",
+"nota": "se da la vuelta a la ficha y se mira el resultado"
+},
+{
+"id": "p8-11",
+"pg": 8,
+"s": "A bluff does nothing and is discarded to the Invader's supply.",
+"fp": "2bc57c448e2a",
+"tests": [
+"S12-p8-07"
+],
+"cls": "MAPEADA",
+"nota": "el Farol no hace nada y se descarta"
+},
+{
+"id": "p8-12",
+"pg": 8,
+"s": "A Target means the ritual is resolved and the token remains on the board until the end of the turn.",
+"fp": "ff720d13a381",
+"tests": [
+"S12-p8-08",
+"S12-p8-09"
+],
+"cls": "MAPEADA",
+"nota": "el Objetivo resuelve el ritual y queda hasta el final del turno"
+},
+{
+"id": "p8-13",
+"pg": 8,
+"s": "There are 5 Rituals available:",
+"fp": "c9041105e981",
+"tests": [
+"S12-p8-11"
+],
+"cls": "MAPEADA",
+"nota": "5 Rituales"
+},
+{
+"id": "p8-14",
+"pg": 8,
+"s": "When the Target Siege Machine hits a Wall, kill +1 Defender Unit.",
+"fp": "8ae548c37cf7",
+"tests": [
+"S14-p8-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-15",
+"pg": 8,
+"s": "When the Target Hero Order is activated, remove the Order from the game without resolving it.",
+"fp": "b78c38bd7f34",
+"tests": [
+"S14-p8-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-16",
+"pg": 8,
+"s": "When the Defender performs an action in the Target building, kill 1 Unit in the Courtyard.",
+"fp": "e41cf396f0fd",
+"tests": [
+"S13-D07b"
+],
+"cls": "MAPEADA",
+"nota": "Demonio mata 1 unidad del Patio al completar una acción en el edificio"
+},
+{
+"id": "p8-17",
+"pg": 8,
+"s": "Defender Units killed at the Target Wall section are placed on the Foregrounds as Invader Units of equal strength.",
+"fp": "46f87d55666a",
+"tests": [
+"S10-SPEC1",
+"S10-SPEC4"
+],
+"cls": "MAPEADA",
+"nota": "Espectro: unidad invasora de igual Fuerza en un Asentamiento"
+},
+{
+"id": "p8-18",
+"pg": 8,
+"s": "Sending Defender Units to or from the Target Wall section costs +1 .",
+"fp": "2aec30a4903c",
+"tests": [
+"S10-GALE2",
+"S13-D02"
+],
+"cls": "MAPEADA",
+"nota": "Vendaval: +1 reloj al enviar a o desde la muralla Objetivo"
+},
+{
+"id": "p8-19",
+"pg": 8,
+"s": "MANEUVER and ORDERS All remaining Units not used by the Invader in previous Actions may be sent to attack the Stronghold.",
+"fp": "39463adb0a0f",
+"tests": [
+"S12-p8-15a"
+],
+"cls": "MAPEADA",
+"nota": "unidades restantes se pueden enviar al ataque"
+},
+{
+"id": "p8-20",
+"pg": 8,
+"s": "Any Invader Units which are on the Walls may be issued Orders.",
+"fp": "9adb35dcdca3",
+"tests": [
+"S12-p9-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-21",
+"pg": 8,
+"s": "Unused Units remain in the Supply.",
+"fp": "cd9b4b15a6d9",
+"tests": [
+"S12-p6-25"
+],
+"cls": "MAPEADA",
+"nota": "las unidades no usadas siguen en el Suministro"
+},
+{
+"id": "p8-22",
+"pg": 8,
+"s": "MOVEMENT OF UNITS The Invader has two Maneuver Actions available:",
+"fp": "f50ae9caef96",
+"tests": [
+"S12-p9-05",
+"S12-p9-07"
+],
+"cls": "MAPEADA",
+"nota": "dos acciones de maniobra: Menor y Mayor"
+},
+{
+"id": "p8-23",
+"pg": 8,
+"s": "Both Actions send a number of Units from the Supply to the Foregrounds and move Units which are already on the board.",
+"fp": "9604c3557e5d",
+"tests": [
+"S12-p8-12a",
+"S12-p8-15a"
+],
+"cls": "MAPEADA",
+"nota": "ambas envían unidades del Suministro a los Asentamientos y mueven las del tablero"
+},
+{
+"id": "p8-24",
+"pg": 8,
+"s": "The Units can only move along the Paths shown on the Board.",
+"fp": "20232820d5d3",
+"tests": [
+"S12-p3-04"
+],
+"cls": "MAPEADA",
+"nota": "solo por los Caminos del tablero"
+},
+{
+"id": "p8-25",
+"pg": 8,
+"s": "Units may only move to a location if there is a space available.",
+"fp": "e367b60cd85f",
+"tests": [
+"S12-p3-01",
+"S12-p3-03"
+],
+"cls": "MAPEADA",
+"nota": "solo si hay espacio"
+},
+{
+"id": "p8-26",
+"pg": 8,
+"s": "The Defender receives Hourglasses for Phase 6 Actions after ALL maneuvers were done and the Orders were given (not separately after minor and then major Maneuver Actions).",
+"fp": "0492f17e1274",
+"tests": [
+"S12-p9-08",
+"S12-p9-09"
+],
+"cls": "MAPEADA",
+"nota": "relojes de la Fase 6 tras todas las maniobras y órdenes"
+},
+{
+"id": "p8-27",
+"pg": 8,
+"s": "At least one of the Maneuvers has to be performed each round.",
+"fp": "d98a99c9b495",
+"tests": [
+"S12-p9-05"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-28",
+"pg": 8,
+"s": "The Invader may move up to 5 Units from each Rampart to attached Wall sections, and 5 Units from each Foreground to connected Ramparts.",
+"fp": "2754d085a22b",
+"tests": [
+"S12-p8-12a",
+"S12-p8-14a"
+],
+"cls": "MAPEADA",
+"nota": "Menor: 5 desde cada Trinchera y cada Asentamiento"
+},
+{
+"id": "p8-29",
+"pg": 8,
+"s": "Additionally, up to 5 Units may be moved from the supply to each Foreground, for a total of 10 new Units on the board.",
+"fp": "2ce5ed023384",
+"tests": [
+"S12-p8-15a",
+"S12-p8-16a"
+],
+"cls": "MAPEADA",
+"nota": "Menor: 5 por Asentamiento, 10 nuevas en total"
+},
+{
+"id": "p8-30",
+"pg": 8,
+"s": "The Invader may move up to 7 Units from each Rampart to attached Wall sections, and 7 Units from each Foreground to connected Ramparts.",
+"fp": "c5107b7ad8ca",
+"tests": [
+"S12-p8-12b",
+"S12-p8-14b"
+],
+"cls": "MAPEADA",
+"nota": "Mayor: 7 desde cada Trinchera y cada Asentamiento"
+},
+{
+"id": "p8-31",
+"pg": 8,
+"s": "Additionally, up to 7 Units may be moved from the supply to each Foreground, for a total of 14 new Units on the board.",
+"fp": "fa0fe2a72834",
+"tests": [
+"S12-p8-15b",
+"S12-p8-16b"
+],
+"cls": "MAPEADA",
+"nota": "Mayor: 7 por Asentamiento, 14 nuevas en total"
+},
+{
+"id": "p8-32",
+"pg": 8,
+"s": "The Invader may perform either Maneuver, or both, but may only perform each Maneuver action once.",
+"fp": "37da3c37e7d0",
+"tests": [
+"S12-p9-07"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-33",
+"pg": 8,
+"s": "The Major and Minor Maneuver have to be taken one at a time, for example, first take a complete Major Maneuver and then a complete Minor Maneuver.",
+"fp": "82881b27b6e5",
+"tests": [
+"S12-p9-06",
+"S12-p9-07"
+],
+"cls": "MAPEADA",
+"nota": "una maniobra completa y después la otra"
+},
+{
+"id": "p8-34",
+"pg": 8,
+"s": "Moving Units are moved in the following order:",
+"fp": "1832c4444fcc",
+"tests": [
+"S12-p9-01"
+],
+"cls": "MAPEADA",
+"nota": "orden de movimiento de las unidades"
+},
+{
+"id": "p8-35",
+"pg": 8,
+"s": "Sap Units to the Walls 2.",
+"fp": "216cb73a22d0",
+"tests": [
+"S12-p9-02"
+],
+"cls": "MAPEADA",
+"nota": "1.º Zapa a las murallas"
+},
+{
+"id": "p8-36",
+"pg": 8,
+"s": "Ramparts to the Walls 3.",
+"fp": "07b6afb9e18b",
+"tests": [
+"S12-p9-01"
+],
+"cls": "MAPEADA",
+"nota": "2.º Trincheras a murallas"
+},
+{
+"id": "p8-37",
+"pg": 8,
+"s": "Foreground to the Ramparts 4.",
+"fp": "448a06fdf1a7",
+"tests": [
+"S12-p9-01"
+],
+"cls": "MAPEADA",
+"nota": "3.º Asentamientos a Trincheras"
+},
+{
+"id": "p8-38",
+"pg": 8,
+"s": "Supply to the Foregrounds Note:",
+"fp": "df58f25d7410",
+"tests": [
+"S12-p9-01"
+],
+"cls": "MAPEADA",
+"nota": "4.º Suministro a Asentamientos"
+},
+{
+"id": "p8-39",
+"pg": 8,
+"s": "The board Paths on the bottom right side of the Stronghold (Defender's view) requires Units to move through one Rampart before reaching the outermost Rampart.",
+"fp": "7a517e7f887e",
+"tests": [
+"S12-p15-03",
+"S12-p15-04"
+],
+"cls": "MAPEADA",
+"nota": "Caminos de la derecha: salir primero de la Trinchera exterior"
+},
+{
+"id": "p8-40",
+"pg": 8,
+"s": "Invader Units move in the following order: first from the outermost Rampart to a connected Wall section, second new units from previous Rampart may come there.",
+"fp": "f998b7b80fc1",
+"tests": [
+"S12-p15-03"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-41",
+"pg": 8,
+"s": "Check the Maneuvers examples on the next page and in the Examples section on page 14.",
+"fp": "e1705781dac3",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "remisión a los ejemplos (sin regla)"
+},
+{
+"id": "p8-42",
+"pg": 8,
+"s": "Marauders On the right side of the Stronghold (Defender's view), there are Marauders between the final two Ramparts.",
+"fp": "75e5742c20dd",
+"tests": [
+"S12-p9-12"
+],
+"cls": "MAPEADA",
+"nota": "Merodeadores entre las dos últimas Trincheras"
+},
+{
+"id": "p8-43",
+"pg": 8,
+"s": "During both the Minor and Major Maneuvers, if the Invader moves any unit to the final Rampart, two Marauders join the attack.",
+"fp": "76b7d98f7e71",
+"tests": [
+"S12-p9-12"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-44",
+"pg": 8,
+"s": "The Invader draws 1 Green and 1 White cube from the pouch and adds them to the last Rampart.",
+"fp": "483d53b6c8d0",
+"tests": [
+"S12-p9-12"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p8-45",
+"pg": 8,
+"s": "The Maneuver Action allows the Invader to move any mix of Units from both Foregrounds, all the Ramparts, as well as from the Supply.",
+"fp": "e5e4203104e3",
+"tests": [
+"S12-p8-14a",
+"S12-p8-17"
+],
+"cls": "MAPEADA",
+"nota": "cualquier mezcla de unidades de Asentamientos, Trincheras y Suministro"
+},
+{
+"id": "p8-46",
+"pg": 8,
+"s": "The Invader MAY NOT withdraw Units from the Walls.",
+"fp": "588eb09281b8",
+"tests": [
+"S12-p3-06"
+],
+"cls": "MAPEADA",
+"nota": "no se retiran unidades de las murallas"
+},
+{
+"id": "p8-47",
+"pg": 8,
+"s": "These rules may be modified by Action cards. the invader 8",
+"fp": "d15e5e240fd5",
+"tests": [
+"R-QM",
+"S12-p9-03"
+],
+"cls": "MAPEADA",
+"nota": "las cartas modifican estas reglas (Intendente, Zapa)"
+},
+{
+"id": "p9-1",
+"pg": 9,
+"s": "ORDERS The Invader may now give Orders to Units engaged in combat.",
+"fp": "d867652c7f6d",
+"tests": [
+"S12-p9-19"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-2",
+"pg": 9,
+"s": "If possible, at least one Invader Unit must carry out the given Order.",
+"fp": "e7ef773bdcc1",
+"tests": [
+"S12-p9-17"
+],
+"cls": "MAPEADA",
+"nota": "al menos una unidad debe poder cumplir la Orden"
+},
+{
+"id": "p9-3",
+"pg": 9,
+"s": "If all Units die at a Wall Section with an Order present, remove the Order from the game without resolving the effect.",
+"fp": "82792d505087",
+"tests": [
+"S12-p12-31"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-4",
+"pg": 9,
+"s": "The board has no special spaces for Orders; the Order tokens should be placed at the chosen Wall section in such a way that there are no doubts which Wall section they affect.",
+"fp": "371702874437",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "colocación física de las fichas de Orden junto a la muralla"
+},
+{
+"id": "p9-5",
+"pg": 9,
+"s": "There are two ways the Invader may issue Orders.",
+"fp": "9985525b1408",
+"tests": [
+"S12-p9-20"
+],
+"cls": "MAPEADA",
+"nota": "dos formas de dar Órdenes"
+},
+{
+"id": "p9-6",
+"pg": 9,
+"s": "Only one of these methods may be used each turn:",
+"fp": "3c1473ac1827",
+"tests": [
+"S12-p9-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-7",
+"pg": 9,
+"s": "OPEN ORDER Cost: none Effect:",
+"fp": "b80a90d09ea6",
+"tests": [
+"S14-p9-7"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-8",
+"pg": 9,
+"s": "The Invader places one Order token face up at a chosen Wall section.",
+"fp": "8675354552b5",
+"tests": [
+"S12-p9-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-9",
+"pg": 9,
+"s": "1 Hourglass (to the Defender) Effect:",
+"fp": "b373a67b4068",
+"tests": [
+"S14-p9-9"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-10",
+"pg": 9,
+"s": "The Invader places any number of Order tokens face down and flips them face up only during the Assault.",
+"fp": "d83152b1f975",
+"tests": [
+"S12-p9-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-11",
+"pg": 9,
+"s": "Only one Order counter may be placed on each Wall section.",
+"fp": "3271cb02146c",
+"tests": [
+"S12-p9-15"
+],
+"cls": "MAPEADA",
+"nota": "una sola Orden por muralla"
+},
+{
+"id": "p9-12",
+"pg": 9,
+"s": "There are four Orders available:",
+"fp": "26db0979b97f",
+"tests": [
+"S11-DAT-ORDENES"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-13",
+"pg": 9,
+"s": "The Strength of each Goblin at this Wall section is 3.",
+"fp": "997587184465",
+"tests": [
+"RES-5",
+"S11-EX14d"
+],
+"cls": "MAPEADA",
+"nota": "Furia Goblin: Fuerza 3"
+},
+{
+"id": "p9-14",
+"pg": 9,
+"s": "After the Assault all goblins here are killed.",
+"fp": "3addd14d3d9a",
+"tests": [
+"S12-p12-23"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-15",
+"pg": 9,
+"s": "You will find a Goblin Fury play example in the Assault section on page 12.",
+"fp": "48f65adf6060",
+"tests": [
+"S11-EX14d",
+"S11-EX14e"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo de Furia (pág. 12)"
+},
+{
+"id": "p9-16",
+"pg": 9,
+"s": "If the Strength of the Goblins is enough to win the combat and break into the Stronghold, they will do so even if there are no other Invader Units on that Wall section.",
+"fp": "a16b3e54188b",
+"tests": [
+"S12-p12-24"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-17",
+"pg": 9,
+"s": "If the Defender has the Advantage on the Wall in combat, the affected Goblins are removed from the board before Invader's losses are calculated.",
+"fp": "10d3eecc71bf",
+"tests": [
+"S12-p12-25"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-18",
+"pg": 9,
+"s": "At least one of the Orcs detonate.",
+"fp": "9211ed46bb96",
+"tests": [
+"S12-p12-28"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-19",
+"pg": 9,
+"s": "The Invader removes any number of Orcs at this Wall section.",
+"fp": "a8446fc425ea",
+"tests": [
+"S10-DET2"
+],
+"cls": "MAPEADA",
+"nota": "Detonación: el Invasor retira Orcos"
+},
+{
+"id": "p9-20",
+"pg": 9,
+"s": "Each Orc removed destroys one Wall component at this Wall section.",
+"fp": "99d5e29972e6",
+"tests": [
+"S12-p12-27"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-21",
+"pg": 9,
+"s": "Detonated Orcs are removed from the board before the Assault is resolved.",
+"fp": "a1149e5302c4",
+"tests": [
+"S10-DET2"
+],
+"cls": "MAPEADA",
+"nota": "los Orcos detonados se retiran antes del Asalto"
+},
+{
+"id": "p9-22",
+"pg": 9,
+"s": "CALL OF THE TROLLS Effect:",
+"fp": "b3a4ff68c4aa",
+"tests": [
+"S10-CALL"
+],
+"cls": "MAPEADA",
+"nota": "Llamada de los Trols"
+},
+{
+"id": "p9-23",
+"pg": 9,
+"s": "If the Invader has a Troll at this Wall section, the Call of the Trolls may be used to order another Troll on this side of the Stronghold to Maneuver.",
+"fp": "6b1a4a722a4f",
+"tests": [
+"S10-CALL"
+],
+"cls": "MAPEADA",
+"nota": "requiere un Trol en esa muralla"
+},
+{
+"id": "p9-24",
+"pg": 9,
+"s": "The called Troll must immediately move one step towards the Wall section where the order has been given.",
+"fp": "c7fbb5be746f",
+"tests": [
+"S14-p9-24"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-25",
+"pg": 9,
+"s": "The Troll Trap affects the Called Troll as normal.",
+"fp": "b82cfaf1c614",
+"tests": [
+"S14-p9-25"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-26",
+"pg": 9,
+"s": "The Bluff counter is used to mislead the Defender and does not modify any attributes or Actions of the Units.",
+"fp": "a4e9a5592e4d",
+"tests": [
+"S12-p12-29"
+],
+"cls": "MAPEADA",
+"nota": "el Farol no modifica nada"
+},
+{
+"id": "p9-27",
+"pg": 9,
+"s": "END OF MANEUVERS When the Invader ends Maneuvers and Orders and the Defender spends all remaining Hourglasses, the Assault begins (see the Assault section on page 12).",
+"fp": "e8688d91a077",
+"tests": [
+"S14-p9-27"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p9-28",
+"pg": 9,
+"s": "Example of a Minor Maneuver The Invader plays the Minor Maneuver Action:",
+"fp": "7eb2c0f39948",
+"tests": [
+"S12-p9-10"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo gráfico de Maniobra Menor (numeración de la figura no reproducible: se prueba la regla que ilustra)"
+},
+{
+"id": "p9-29",
+"pg": 9,
+"s": "3 Hourglasses are given to the Defender.",
+"fp": "ad1efc344652",
+"tests": [
+"S12-p9-10"
+],
+"cls": "MAPEADA",
+"nota": "Menor = 3 relojes"
+},
+{
+"id": "p9-30",
+"pg": 9,
+"s": "The Invader moves 5 Units from the Rampart 1:",
+"fp": "5945cfd1659a",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "5 unidades desde una Trinchera (regla del ejemplo)"
+},
+{
+"id": "p9-31",
+"pg": 9,
+"s": "1 Unit to the Wall section A and 4 Units to the Wall section B.",
+"fp": "6f444b53f4b4",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "reparto entre murallas (regla del ejemplo)"
+},
+{
+"id": "p9-32",
+"pg": 9,
+"s": "The Invader also moves 5 Units from the Rampart 2.",
+"fp": "c85ae550902f",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "5 desde la Trinchera 2"
+},
+{
+"id": "p9-33",
+"pg": 9,
+"s": "4 go on the Wall section C and 1 to the Wall section D on the right.",
+"fp": "b23db52b345b",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "reparto 4+1"
+},
+{
+"id": "p9-34",
+"pg": 9,
+"s": "Other two Units come here from the Rampart 3.",
+"fp": "a9dcef9b2115",
+"tests": [
+"S12-p15-04",
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "unidades de otra Trinchera a la misma muralla"
+},
+{
+"id": "p9-35",
+"pg": 9,
+"s": "No more Units can be moved to the Wall section D since there are only spaces for 3 Units.",
+"fp": "9d4a3b76550c",
+"tests": [
+"S12-p3-01",
+"S12-p7-20"
+],
+"cls": "MAPEADA",
+"nota": "no entran más unidades si la muralla está llena"
+},
+{
+"id": "p9-36",
+"pg": 9,
+"s": "Additional 2 Units from the Rampart 3 are placed on the Wall section E, so the Invader moved 4 Units total from Rampart 3.",
+"fp": "7543cb4dc8e3",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "cuenta del máximo de 5 por Trinchera"
+},
+{
+"id": "p9-37",
+"pg": 9,
+"s": "Now the Invader moves 5 Units – which is the maximum for the Minor Maneuver – from the Foreground 4 to the following spaces:",
+"fp": "19d6ae8f6880",
+"tests": [
+"S12-p8-14a"
+],
+"cls": "MAPEADA",
+"nota": "5 desde un Asentamiento (máximo de la Menor)"
+},
+{
+"id": "p9-38",
+"pg": 9,
+"s": "4 Units to the Rampart 1, and 1 to the Rampart 5.",
+"fp": "f8dc92ceab19",
+"tests": [
+"S12-p8-14a"
+],
+"cls": "MAPEADA",
+"nota": "reparto entre Trincheras"
+},
+{
+"id": "p9-39",
+"pg": 9,
+"s": "5 Units are also moved from the Foreground 6:",
+"fp": "53d7597392bc",
+"tests": [
+"S12-p8-14a"
+],
+"cls": "MAPEADA",
+"nota": "5 desde otro Asentamiento"
+},
+{
+"id": "p9-40",
+"pg": 9,
+"s": "2 to the Rampart 2 and 3 to the Rampart 3.",
+"fp": "be38b84ae924",
+"tests": [
+"S12-p8-14a"
+],
+"cls": "MAPEADA",
+"nota": "reparto 2+3"
+},
+{
+"id": "p9-41",
+"pg": 9,
+"s": "Finally the Invader moves the maximum number of Units (during a Minor Maneuver) to the Foregrounds 4 and 6 (step 7):",
+"fp": "abdc086267b6",
+"tests": [
+"S12-p8-15a",
+"S12-p8-16a"
+],
+"cls": "MAPEADA",
+"nota": "5 del Suministro a cada Asentamiento"
+},
+{
+"id": "p9-42",
+"pg": 9,
+"s": "5 for each. the invader 9",
+"fp": "34b33a26cb2a",
+"tests": [
+"S12-p8-15a",
+"S12-p8-16a"
+],
+"cls": "MAPEADA",
+"nota": "5 para cada uno"
+},
+{
+"id": "p10-1",
+"pg": 10,
+"s": "Defender Goal The Defender goal is to keep the Invader from breaching the Stronghold for 7 Turns.",
+"fp": "b3fb4f9bd45a",
+"tests": [
+"S12-p6-01"
+],
+"cls": "MAPEADA",
+"nota": "objetivo del Defensor: evitar la brecha 7 turnos"
+},
+{
+"id": "p10-2",
+"pg": 10,
+"s": "DEFENDER UNITS The Defender has the following Units available:",
+"fp": "9edd0e152a43",
+"tests": [
+"S12-p10-01"
+],
+"cls": "MAPEADA",
+"nota": "unidades del Defensor"
+},
+{
+"id": "p10-3",
+"pg": 10,
+"s": "Marksman - Strength 1 Soldier - Strength 2 Veteran - Strength 3 HOURGLASSES AND ACTIONS Remember:",
+"fp": "5647efca6843",
+"tests": [
+"S12-p10-01"
+],
+"cls": "MAPEADA",
+"nota": "Fuerza Arquero 1, Soldado 2, Veterano 3"
+},
+{
+"id": "p10-4",
+"pg": 10,
+"s": "At the start of every Turn the Defender receives 2 Hourglasses to use after the first Invader Action.",
+"fp": "9d2e612ad29f",
+"tests": [
+"S12-p4-20"
+],
+"cls": "MAPEADA",
+"nota": "2 relojes al inicio de cada turno"
+},
+{
+"id": "p10-5",
+"pg": 10,
+"s": "The Actions of the Invader take time and as such they provide the Defender with a certain number of Hourglasses.",
+"fp": "95e847c7b149",
+"tests": [
+"S12-p6-10"
+],
+"cls": "MAPEADA",
+"nota": "las acciones del Invasor dan relojes"
+},
+{
+"id": "p10-6",
+"pg": 10,
+"s": "Each of the Defender Actions also takes time and has a certain cost in Hourglasses.",
+"fp": "bc4acc548888",
+"tests": [
+"S12-p11-10"
+],
+"cls": "MAPEADA",
+"nota": "las acciones del Defensor cuestan relojes"
+},
+{
+"id": "p10-7",
+"pg": 10,
+"s": "The Defender uses these Hourglasses to move his Units around the Stronghold and perform defensive Actions.",
+"fp": "3e5c830bdd88",
+"tests": [
+"S12-p10-13",
+"S12-p11-10"
+],
+"cls": "MAPEADA",
+"nota": "los relojes mueven unidades y pagan acciones"
+},
+{
+"id": "p10-8",
+"pg": 10,
+"s": "After each Invader Action, the Defender must spend all Hourglasses in his supply.",
+"fp": "097889f2e6a6",
+"tests": [
+"S12-p10-16"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-9",
+"pg": 10,
+"s": "Place the spent Hourglasses in the spaces next to the Action.",
+"fp": "ffc1230a1bec",
+"tests": [
+"S12-p10-19"
+],
+"cls": "MAPEADA",
+"nota": "relojes invertidos junto a la acción"
+},
+{
+"id": "p10-10",
+"pg": 10,
+"s": "Placing the Hourglass on the last free space activates the Action.",
+"fp": "8a933cec2c09",
+"tests": [
+"S12-p10-18",
+"S12-p10-19"
+],
+"cls": "MAPEADA",
+"nota": "el último reloj activa la acción"
+},
+{
+"id": "p10-11",
+"pg": 10,
+"s": "When all the Hourglasses are spent, the Invader takes his next Action.",
+"fp": "1554f777f015",
+"tests": [
+"S12-p10-16",
+"S12-p10-17"
+],
+"cls": "MAPEADA",
+"nota": "al gastar todos, sigue el Invasor"
+},
+{
+"id": "p10-12",
+"pg": 10,
+"s": "If the Defender receives no Hourglasses, the Invader starts the next Action immediately.",
+"fp": "27bbc8f1f4c3",
+"tests": [
+"S12-p10-17"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-13",
+"pg": 10,
+"s": "MOVING AROUND THE STRONGHOLD MOVING UNITS AND HEROES Cost:",
+"fp": "48805e8d801e",
+"tests": [
+"S12-p10-13"
+],
+"cls": "MAPEADA",
+"nota": "mover unidades y héroes"
+},
+{
+"id": "p10-14",
+"pg": 10,
+"s": "1 Hourglass per move Effect:",
+"fp": "493c2d576bff",
+"tests": [
+"S12-p10-13"
+],
+"cls": "MAPEADA",
+"nota": "1 reloj por movimiento"
+},
+{
+"id": "p10-15",
+"pg": 10,
+"s": "Any Unit or Hero can be moved to any free spot in the following ways: from a Wall section or Tower to a connected Wall section or Tower from a Wall section or Tower to any Building or the Courtyard from a Building or the Courtyard to any spot on the board Only Marksmen may move into the Towers.",
+"fp": "f7668cb638c0",
+"tests": [
+"S12-p10-02",
+"S12-p10-03",
+"S12-p10-05",
+"S12-p10-07",
+"S12-p10-09",
+"S12-p10-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-16",
+"pg": 10,
+"s": "The Defender cannot move Units to the Forge, the Workshop, the Scouts, the Hospital or the Cathedral.",
+"fp": "c40810922c42",
+"tests": [
+"S12-p10-06",
+"S14-p3-20"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-17",
+"pg": 10,
+"s": "Game components may override these restrictions.",
+"fp": "33c759e0ffe7",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p10-18",
+"pg": 10,
+"s": "The Heroes may only move on Wall sections and to/from the Courtyard.",
+"fp": "086aac4f5ee2",
+"tests": [
+"S12-p11-02"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-19",
+"pg": 10,
+"s": "The Defender may move any number of Units each turn.",
+"fp": "abcfbcb8a17e",
+"tests": [
+"S12-p10-11"
+],
+"cls": "MAPEADA",
+"nota": "cualquier número de movimientos por turno"
+},
+{
+"id": "p10-20",
+"pg": 10,
+"s": "Individual Units may move multiple times.",
+"fp": "d1c3ec3c609a",
+"tests": [
+"S12-p10-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-21",
+"pg": 10,
+"s": "Discard the Hourglasses used to pay for Movement actions.",
+"fp": "2417e93e2692",
+"tests": [
+"S12-p10-12",
+"S12-p10-13"
+],
+"cls": "MAPEADA",
+"nota": "los relojes de movimiento se gastan"
+},
+{
+"id": "p10-22",
+"pg": 10,
+"s": "1 Hourglass per swap Effect:",
+"fp": "4e9d6e9ab05a",
+"tests": [
+"S12-p11-06"
+],
+"cls": "MAPEADA",
+"nota": "1 reloj por intercambio"
+},
+{
+"id": "p10-23",
+"pg": 10,
+"s": "Instead of moving to a free space, a Unit may swap places with another Unit in an adjacent space.",
+"fp": "9ca4887daf6e",
+"tests": [
+"S12-p10-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-24",
+"pg": 10,
+"s": "Heroes may also swap in this manner.",
+"fp": "2c50cf0f5f52",
+"tests": [
+"S12-p11-05"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-25",
+"pg": 10,
+"s": "The Defender may move any number of Units each turn.",
+"fp": "abcfbcb8a17e",
+"tests": [
+"S12-p10-11",
+"S12-p10-14"
+],
+"cls": "MAPEADA",
+"nota": "cualquier número de intercambios"
+},
+{
+"id": "p10-26",
+"pg": 10,
+"s": "Discard the Hourglasses used to pay for Movement actions.",
+"fp": "2417e93e2692",
+"tests": [
+"S12-p11-06"
+],
+"cls": "MAPEADA",
+"nota": "los relojes de intercambio se gastan"
+},
+{
+"id": "p10-27",
+"pg": 10,
+"s": "The Courtyard may hold an unlimited number of Units.",
+"fp": "d7bd210d95e1",
+"tests": [
+"S14-p10-27"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-28",
+"pg": 10,
+"s": "DEFENSE PLANS At any time during the game, the Defender may choose to use the Defense Plans chosen at the start of the game.",
+"fp": "1bb0020026c0",
+"tests": [
+"S10-PLAN"
+],
+"cls": "MAPEADA",
+"nota": "usar los Planes en cualquier momento"
+},
+{
+"id": "p10-29",
+"pg": 10,
+"s": "Once used, all Defense Plans have a negative section that affects the Defender in different ways.",
+"fp": "67ff0777472c",
+"tests": [
+"S14-p10-29"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-30",
+"pg": 10,
+"s": "Most Defense Plans are retained for the remainder of the game and continue to impact the Defender. defender ACTIONS The Defender spends Hourglasses to perform Actions available in the Buildings.",
+"fp": "92b7c33658d6",
+"tests": [
+"S14-p10-30"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-31",
+"pg": 10,
+"s": "The Defender does not need to have all the Hourglasses necessary to complete a specific Action at one time – they may be built up over a series of Defender Phases or Turns.",
+"fp": "43a5b22711b6",
+"tests": [
+"S12-p10-19"
+],
+"cls": "MAPEADA",
+"nota": "los relojes se acumulan entre turnos"
+},
+{
+"id": "p10-32",
+"pg": 10,
+"s": "Each Action available in the Stronghold may only be performed once per turn unless otherwise noted.",
+"fp": "c21eed326c1d",
+"tests": [
+"S12-p10-18"
+],
+"cls": "MAPEADA",
+"nota": "una vez por turno cada acción"
+},
+{
+"id": "p10-33",
+"pg": 10,
+"s": "After the turn is over, remove all Hourglasses used on completed Actions.",
+"fp": "b47aedf66ddc",
+"tests": [
+"S12-p10-19"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-34",
+"pg": 10,
+"s": "Hourglasses placed on Actions that were not fulfilled remain for later Turns.",
+"fp": "4e65786bc556",
+"tests": [
+"S12-p10-19"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-35",
+"pg": 10,
+"s": "Saboteurs in a Building If there is a Saboteur token in a Building, it increases the cost of the actions in that building by 1 Hourglass.",
+"fp": "a6e6806ab7f2",
+"tests": [
+"S12-p10-20"
+],
+"cls": "MAPEADA",
+"nota": "Saboteador +1 reloj"
+},
+{
+"id": "p10-36",
+"pg": 10,
+"s": "The additional Hourglass should be placed on the red Hourglass space on the Building tile.",
+"fp": "236716702fe3",
+"tests": [
+"S12-p10-20"
+],
+"cls": "MAPEADA",
+"nota": "reloj adicional en la acción"
+},
+{
+"id": "p10-37",
+"pg": 10,
+"s": "There is a brief summary of each action available below.",
+"fp": "19004b219f1d",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p10-38",
+"pg": 10,
+"s": "For a more detailed explanation of each action, see the Defender Actions Explained on the extra sheet.",
+"fp": "6e74abdd4679",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p10-39",
+"pg": 10,
+"s": "THE FORGE In the Forge, the Defender fashions the armaments required to defend the Stronghold.",
+"fp": "ae0af86a1b8d",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "descripción de ambientación de la Herrería (las acciones se prueban en p10-40..45)"
+},
+{
+"id": "p10-40",
+"pg": 10,
+"s": "During Ranged Combat, choose this side's Foreground, or any Rampart opposite or adjacent to the Tower.",
+"fp": "1a73039e7867",
+"tests": [
+"S12-p12-32"
+],
+"cls": "MAPEADA",
+"nota": "Cañón: elige Asentamiento de su lado o Trinchera opuesta/adyacente"
+},
+{
+"id": "p10-41",
+"pg": 10,
+"s": "Reveal the top card of the Defender Hit deck.",
+"fp": "d80b893d67f3",
+"tests": [
+"S12-p12-33"
+],
+"cls": "MAPEADA",
+"nota": "se revela la carta superior del mazo de impactos"
+},
+{
+"id": "p10-42",
+"pg": 10,
+"s": "Kill one of the indicated Units.",
+"fp": "143a1bcb4944",
+"tests": [
+"S12-p12-33",
+"S12-p12-35"
+],
+"cls": "MAPEADA",
+"nota": "mata una de las unidades indicadas"
+},
+{
+"id": "p10-43",
+"pg": 10,
+"s": "If more cannons shoot, resolve all cards and then reshuffle the deck.",
+"fp": "e5382becb7bf",
+"tests": [
+"S14-p10-43"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-44",
+"pg": 10,
+"s": "Each Tower may only have 1 Cannon, Pole, or Bay Window.",
+"fp": "2777be3fb134",
+"tests": [
+"S12-p10-22"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-45",
+"pg": 10,
+"s": "During Melee Combat, kill one unit of the corresponding type.",
+"fp": "d8434f5beccf",
+"tests": [
+"S12-p12-12",
+"S12-p12-13"
+],
+"cls": "MAPEADA",
+"nota": "Caldero: mata una unidad del tipo"
+},
+{
+"id": "p10-46",
+"pg": 10,
+"s": "Goblin Cauldron kills all Goblins.",
+"fp": "624591fe7a71",
+"tests": [
+"S12-p12-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p10-47",
+"pg": 10,
+"s": "THE WORKSHOP In the Workshop, the Defender's craftsmen build the wooden fortifications and tools of defense that are needed in the Towers.",
+"fp": "1c9a0ab9aefa",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "descripción de ambientación del Taller"
+},
+{
+"id": "p10-48",
+"pg": 10,
+"s": "During Melee combat, choose 1 Wall section adjacent to this Tower.",
+"fp": "2d7888ed852e",
+"tests": [
+"S12-p12-22"
+],
+"cls": "MAPEADA",
+"nota": "Pica: una muralla adyacente a la Torre"
+},
+{
+"id": "p10-49",
+"pg": 10,
+"s": "Reveal the top card of the Defender Hit deck for each Pole.",
+"fp": "4edc91880eda",
+"tests": [
+"S12-p12-18"
+],
+"cls": "MAPEADA",
+"nota": "una carta por Pica"
+},
+{
+"id": "p10-50",
+"pg": 10,
+"s": "Kill the weakest of the indicated Invader Units on the Wall section.",
+"fp": "41ef69a276c1",
+"tests": [
+"S12-p12-18",
+"S12-p12-19"
+],
+"cls": "MAPEADA",
+"nota": "mata al más débil de los indicados"
+},
+{
+"id": "p10-51",
+"pg": 10,
+"s": "If more poles attack, resolve all cards and then reshuffle the deck. the defender 10",
+"fp": "7bd505ed99e2",
+"tests": [
+"S14-p10-51"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-1",
+"pg": 11,
+"s": "Gain 1 Strength at both Wall sections adjacent to this Tower during Melee combat if there is at least one Marksman present. ladder Location:",
+"fp": "e7c935a2bf09",
+"tests": [
+"S12-p10-25",
+"S12-p10-26"
+],
+"cls": "MAPEADA",
+"nota": "Ventana voladiza: +1 con un Arquero en la Torre"
+},
+{
+"id": "p11-2",
+"pg": 11,
+"s": "You may have an extra Defender Unit at this Wall section.",
+"fp": "8aeeede2adae",
+"tests": [
+"S12-p11-01"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-3",
+"pg": 11,
+"s": "Place 1 Wall component on any Wall section. the SCOUTS Training the scouts is key to protecting the Stronghold.",
+"fp": "03a0ab831320",
+"tests": [
+"S12-p11-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-4",
+"pg": 11,
+"s": "Use your advanced units to sabotage the Invaders best laid plans.",
+"fp": "367bc2d3894e",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "texto de ambientación de los Exploradores"
+},
+{
+"id": "p11-5",
+"pg": 11,
+"s": "THE CATHEDRAL The spiring towers of the cathedral are not only good for worship and prayer.",
+"fp": "7329a1eb775e",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "texto de ambientación de la Catedral"
+},
+{
+"id": "p11-6",
+"pg": 11,
+"s": "Looming high above the walls, they make a perfect location for marksmen and lookouts.",
+"fp": "53e8855d4fd0",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "texto de ambientación de la Catedral"
+},
+{
+"id": "p11-7",
+"pg": 11,
+"s": "THE GUARDS The Guards allows the Defender to remove Invader Saboteurs from the Stronghold.",
+"fp": "2164c7e18ed5",
+"tests": [
+"S12-p11-22",
+"S12-p11-23"
+],
+"cls": "MAPEADA",
+"nota": "Garita: retira Saboteadores invasores"
+},
+{
+"id": "p11-8",
+"pg": 11,
+"s": "Path (placed face down) Effect:",
+"fp": "7ed1877b258f",
+"tests": [
+"S12-p11-13"
+],
+"cls": "MAPEADA",
+"nota": "Trampa en un Camino boca abajo"
+},
+{
+"id": "p11-9",
+"pg": 11,
+"s": "When the Invader moves over a trap reveal it.",
+"fp": "605341c7ae40",
+"tests": [
+"R-TRAP-G",
+"R-TRAP-T"
+],
+"cls": "MAPEADA",
+"nota": "la Trampa se revela cuando el Invasor pasa"
+},
+{
+"id": "p11-10",
+"pg": 11,
+"s": "The target units are affected:",
+"fp": "c2a5de920264",
+"tests": [
+"R-TRAP-G",
+"R-TRAP-T"
+],
+"cls": "MAPEADA",
+"nota": "efecto sobre las unidades objetivo"
+},
+{
+"id": "p11-11",
+"pg": 11,
+"s": "Troll – Kill 1 troll Goblin – Kill all goblins Siege Tower – The Siege Tower does not move during this maneuver (it may move in subsequent maneuvers).",
+"fp": "e84a73da7c23",
+"tests": [
+"R-TRAP-G",
+"R-TRAP-T"
+],
+"cls": "MAPEADA",
+"nota": "Trol: muere 1; Goblin: todos"
+},
+{
+"id": "p11-12",
+"pg": 11,
+"s": "Ballista, Catapult, or Trebuchet Effect:",
+"fp": "63af1d076d03",
+"tests": [
+"S12-p11-15"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-13",
+"pg": 11,
+"s": "This weapon may not fire during the next Assault.",
+"fp": "1d5247700b5f",
+"tests": [
+"S12-p12-47"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-14",
+"pg": 11,
+"s": "Place the Spy token on an available Invader Action Card.",
+"fp": "3586a01a66fa",
+"tests": [
+"S12-p11-14"
+],
+"cls": "MAPEADA",
+"nota": "Espía sobre carta de Fase 2-5"
+},
+{
+"id": "p11-15",
+"pg": 11,
+"s": "The Invader must pay +1 Unit when activating this card.",
+"fp": "95062b8afe09",
+"tests": [
+"S12-p11-34"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-16",
+"pg": 11,
+"s": "The Spy may not be placed on the Phase 1 or 6 cards.",
+"fp": "bed1c12fd859",
+"tests": [
+"S12-p11-14"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-17",
+"pg": 11,
+"s": "One side of the Stronghold Effect:",
+"fp": "e6e067855807",
+"tests": [
+"S12-p11-16"
+],
+"cls": "MAPEADA",
+"nota": "Bendición: un lado de la fortaleza"
+},
+{
+"id": "p11-18",
+"pg": 11,
+"s": "During Ranged Combat, Marksmen on this side of the Stronghold fire all together at any single Rampart on this side of the Stronghold.",
+"fp": "72d3bb5e2f9f",
+"tests": [
+"S12-p12-57"
+],
+"cls": "MAPEADA",
+"nota": "Arqueros del lado disparan juntos a una sola Trinchera"
+},
+{
+"id": "p11-19",
+"pg": 11,
+"s": "The Assault is not resolved at this Wall section.",
+"fp": "4202439cd5b9",
+"tests": [
+"S12-p12-48"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-20",
+"pg": 11,
+"s": "Kill one Invader Unit anywhere on the board.",
+"fp": "a691924ccabb",
+"tests": [
+"S12-p11-17"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-21",
+"pg": 11,
+"s": "THE BARRACKS While stuck inside the Stronghold's walls, the defending units have plenty of time to train for the inevitable battle.",
+"fp": "886e0ebc9520",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "texto de ambientación del Cuartel"
+},
+{
+"id": "p11-22",
+"pg": 11,
+"s": "Training Actions may be used multiple times during a turn.",
+"fp": "a469ea9492a8",
+"tests": [
+"S12-p10-18"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-23",
+"pg": 11,
+"s": "Remove spent Hourglasses after each use. tracking SABOTEURS Effect:",
+"fp": "419313684609",
+"tests": [
+"S12-p11-21"
+],
+"cls": "MAPEADA",
+"nota": "seguimiento de Saboteadores"
+},
+{
+"id": "p11-24",
+"pg": 11,
+"s": "Discard 1 Marksman from the Guards to remove all Saboteur tokens from the Stronghold.",
+"fp": "5ef2858efdbf",
+"tests": [
+"S12-p11-23"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-25",
+"pg": 11,
+"s": "THE HOSPITAL All Defender Units which die this Turn are placed in the Hospital.",
+"fp": "91d7da3b9c87",
+"tests": [
+"S11-EX13a",
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "las bajas defensoras van al Hospital"
+},
+{
+"id": "p11-26",
+"pg": 11,
+"s": "At the end of each Turn two of these Units (Defender's choice) recover and are moved to the Courtyard.",
+"fp": "6621cb56d967",
+"tests": [
+"S12-p13-09",
+"S12-p13-13",
+"S12-p13-14"
+],
+"cls": "MAPEADA",
+"nota": "recuperan 2 al final del turno (elige el Defensor)"
+},
+{
+"id": "p11-27",
+"pg": 11,
+"s": "The rest of the Units at the Hospital go back to Supply. the Courtyard The Courtyard can hold any number of units and Heroes.",
+"fp": "d8fcb2a84d74",
+"tests": [
+"S12-p13-09"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-28",
+"pg": 11,
+"s": "There are no special actions on the Courtyard, it is simply a holding place for unassigned Units.",
+"fp": "2838dc00cacc",
+"tests": [],
+"cls": "DESCRIPTIVA",
+"nota": "el Patio no tiene acciones (no hay nada que probar salvo ser ilimitado: p10-27)"
+},
+{
+"id": "p11-29",
+"pg": 11,
+"s": "HEROES Two Heroes assist in defense of the Stronghold: the Officer and the Warrior.",
+"fp": "d1d53a509586",
+"tests": [
+"S11-DAT-HEROES"
+],
+"cls": "MAPEADA",
+"nota": "dos Héroes: Oficial y Guerrero"
+},
+{
+"id": "p11-30",
+"pg": 11,
+"s": "Each of them affects their Wall sections differently.",
+"fp": "342b6c511723",
+"tests": [
+"S14-p11-30"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-31",
+"pg": 11,
+"s": "Additionally, each may perform one Heroic Order per Turn to aid the defense.",
+"fp": "1d837d6cf7f9",
+"tests": [
+"S12-p11-26"
+],
+"cls": "MAPEADA",
+"nota": "una Orden Heroica por Héroe y turno"
+},
+{
+"id": "p11-32",
+"pg": 11,
+"s": "These Orders do not cost Hourglasses and may be used during any Defender phase.",
+"fp": "4bb91cd4301f",
+"tests": [
+"S10-HG0b",
+"S12-p11-24"
+],
+"cls": "MAPEADA",
+"nota": "las Órdenes Heroicas no cuestan relojes y se usan en cualquier fase del Defensor"
+},
+{
+"id": "p11-33",
+"pg": 11,
+"s": "The Heroes cannot be killed.",
+"fp": "6ae9d5ce986e",
+"tests": [
+"S12-p13-06"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-34",
+"pg": 11,
+"s": "Warrior = 2 Strength Officer = 3 Strength Action:",
+"fp": "bc76ed610ea5",
+"tests": [
+"S12-p11-07"
+],
+"cls": "MAPEADA",
+"nota": "Guerrero 2, Oficial 3"
+},
+{
+"id": "p11-35",
+"pg": 11,
+"s": "Each Hero may perform one Heroic Order per turn from the following options.",
+"fp": "69979c030d1a",
+"tests": [
+"S12-p11-26"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-36",
+"pg": 11,
+"s": "Each Heroic Order may only be used once per turn.",
+"fp": "afda7b7523ca",
+"tests": [
+"S12-p11-27"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-37",
+"pg": 11,
+"s": "Move 1 Unit from the Courtyard to a Wall section where a Hero is present.",
+"fp": "f0aa53d9b3a6",
+"tests": [
+"S12-p11-24"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-38",
+"pg": 11,
+"s": "Move any Unit to any Building (except for the Guards and the Barracks) and gain 1 Hourglass to use on the chosen Building.",
+"fp": "7b01719b5342",
+"tests": [
+"S12-p11-30"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-39",
+"pg": 11,
+"s": "Move one unit from any Wall section, on the same side of the Stronghold as the Hero, to the Courtyard. the defender TRAIN TROOPS Effect:",
+"fp": "31631b6adb90",
+"tests": [
+"S12-p11-29"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p11-40",
+"pg": 11,
+"s": "Replace a Unit in the Barracks:",
+"fp": "a29c1bb8f2ca",
+"tests": [
+"S12-p11-19",
+"S12-p11-20"
+],
+"cls": "MAPEADA",
+"nota": "Entrenar: sustituir una unidad del Cuartel"
+},
+{
+"id": "p11-41",
+"pg": 11,
+"s": "Replace 1 Marksman with 1 Soldier Replace 1 Soldier with 1 Veteran 11",
+"fp": "5c75db923c3e",
+"tests": [
+"S12-p11-19"
+],
+"cls": "MAPEADA",
+"nota": "Arquero→Soldado y Soldado→Veterano"
+},
+{
+"id": "p12-1",
+"pg": 12,
+"s": "THE ASSAULT The Phase 6 ends when the Defender spends all his Hourglasses, and then the Assault commences.",
+"fp": "c39da3f33ef6",
+"tests": [
+"S14-p12-1"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-2",
+"pg": 12,
+"s": "The Assault consists of the following successive stages:",
+"fp": "ae8b54370b20",
+"tests": [
+"S14-p12-2"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-3",
+"pg": 12,
+"s": "Ranged Combat Stage 1 - Cannons Stage 2 - Siege Machines Stage 3 - Marksmen Melee Combat Stage 1 - Cauldrons Stage 2 - Poles Stage 3 - Orders Stage 4 - Resolving Strength Stage 5 - The Hospital RANGED COMBAT DEFENDER CANNON BARRAGE The Defender selects which Foreground or Rampart each Cannon will fire upon.",
+"fp": "d817101d92da",
+"tests": [
+"S12-p12-32"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-4",
+"pg": 12,
+"s": "Turn over one Hit card per Cannon.",
+"fp": "71b8f8a3a74f",
+"tests": [
+"S12-p12-33"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-5",
+"pg": 12,
+"s": "Consult the Cannon portion of the card.",
+"fp": "2751bd2f7e6f",
+"tests": [
+"S12-p12-33"
+],
+"cls": "MAPEADA",
+"nota": "parte del Cañón de la carta"
+},
+{
+"id": "p12-6",
+"pg": 12,
+"s": "Remove one Unit of the type indicated on the card.",
+"fp": "507eecc19e9a",
+"tests": [
+"S12-p12-33"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-7",
+"pg": 12,
+"s": "After all Cannons have fired, reshuffle the hit cards and place them next to the board.",
+"fp": "9e7b1cb95581",
+"tests": [
+"S14-p12-7"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-8",
+"pg": 12,
+"s": "SIEGE MACHINE BARRAGE The Invader selects a Wall section each Siege Machine will fire upon.",
+"fp": "1e8bc28bb97c",
+"tests": [
+"R-MACH-FIRE",
+"S12-p12-45",
+"S12-p12-46"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor elige muralla para cada máquina"
+},
+{
+"id": "p12-9",
+"pg": 12,
+"s": "Reveal the top card of each Siege Machine deck and resolve all Hits.",
+"fp": "0b66ec0d14c9",
+"tests": [
+"S12-p12-38",
+"S12-p12-39"
+],
+"cls": "MAPEADA",
+"nota": "se revela la carta de cada máquina y se resuelven los impactos"
+},
+{
+"id": "p12-10",
+"pg": 12,
+"s": "Discard all Miss cards and return all Hit cards to their deck face-down.",
+"fp": "03fc92a295ba",
+"tests": [
+"S12-p12-40",
+"S12-p12-44"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-11",
+"pg": 12,
+"s": "Reshuffle all Machine Card decks.",
+"fp": "1d5ca60893b0",
+"tests": [
+"S12-p12-40",
+"S12-p12-44"
+],
+"cls": "MAPEADA",
+"nota": "tras el bombardeo se barajan los mazos de las máquinas"
+},
+{
+"id": "p12-12",
+"pg": 12,
+"s": "MARKSMEN VOLLEY Marksmen on the walls who are not currently engaged in Melee Combat and Marksmen in the Towers may fire at the Invader Units.",
+"fp": "03a751c04f07",
+"tests": [
+"S12-p12-49",
+"S12-p12-51",
+"S12-p12-52"
+],
+"cls": "MAPEADA",
+"nota": "Arqueros fuera del cuerpo a cuerpo y de las Torres disparan"
+},
+{
+"id": "p12-13",
+"pg": 12,
+"s": "Marksmen on Walls may Fire at the Ramparts connected to their Wall section by Paths.",
+"fp": "f3178d3e9b3f",
+"tests": [
+"S12-p12-49"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-14",
+"pg": 12,
+"s": "Marksmen in a Tower may Fire at any Ramparts opposite the Tower.",
+"fp": "24d6889af0c9",
+"tests": [
+"S12-p12-52"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-15",
+"pg": 12,
+"s": "Every participating Marksman firing adds +1 to the Volley Strength at that Rampart.",
+"fp": "49f1e697285c",
+"tests": [
+"S12-p12-57"
+],
+"cls": "MAPEADA",
+"nota": "cada Arquero suma 1 a la Volea de esa Trinchera"
+},
+{
+"id": "p12-16",
+"pg": 12,
+"s": "The total Strength of the Volley hitting the given Rampart determines the total Strength of the Invader Units killed.",
+"fp": "e891eb28acbf",
+"tests": [
+"S12-p12-55",
+"S12-p12-56"
+],
+"cls": "MAPEADA",
+"nota": "la Fuerza de la Volea determina la Fuerza de las unidades muertas"
+},
+{
+"id": "p12-17",
+"pg": 12,
+"s": "The Defender chooses which Units to kill (e.g. if 2 Strength points must be removed, the Defender can remove 1 Orc or 2 Goblins).",
+"fp": "125c22bee2e4",
+"tests": [
+"S12-p12-56"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-18",
+"pg": 12,
+"s": "The Defender Volley Strength has to be equal to or higher than the Strength of the targeted Invader Units.",
+"fp": "ccee91d7337b",
+"tests": [
+"R-VOLLEY",
+"S12-p12-55"
+],
+"cls": "MAPEADA",
+"nota": "la Volea debe ser igual o mayor que la Fuerza objetivo"
+},
+{
+"id": "p12-19",
+"pg": 12,
+"s": "If there are Invader Units on a given Wall section, the Marksmen on that section are engaged in Melee Combat and cannot shoot.",
+"fp": "7576f0803728",
+"tests": [
+"S12-p12-51"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-20",
+"pg": 12,
+"s": "Marksmen in the Towers are never in Melee Combat.",
+"fp": "86e553dc13a2",
+"tests": [
+"S12-p12-52",
+"S12-p12-53"
+],
+"cls": "MAPEADA",
+"nota": "los Arqueros de Torre no están en cuerpo a cuerpo"
+},
+{
+"id": "p12-21",
+"pg": 12,
+"s": "MELEE COMBAT CAULDRONS The defenders pour the lethal contents of the Cauldrons onto the Invader Units.",
+"fp": "e9f34a347a36",
+"tests": [
+"S12-p12-11",
+"S12-p12-12",
+"S12-p12-13"
+],
+"cls": "MAPEADA",
+"nota": "Calderos"
+},
+{
+"id": "p12-22",
+"pg": 12,
+"s": "The Invader removes Units killed by each Cauldron.",
+"fp": "f74e7da50509",
+"tests": [
+"S12-p12-12"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor retira las unidades muertas por cada Caldero"
+},
+{
+"id": "p12-23",
+"pg": 12,
+"s": "POLES Each Pole may be used to attack one Wall section which is adjacent to the Tower equipped with a Pole.",
+"fp": "44a57697a724",
+"tests": [
+"S12-p12-22"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-24",
+"pg": 12,
+"s": "The Defender declares which Wall section is attacked by each Pole and turns over the top card of the Hit deck for each Pole.",
+"fp": "6ec386d7ca90",
+"tests": [
+"S12-p12-18",
+"S12-p12-22"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor elige la muralla de cada Pica y revela una carta por Pica"
+},
+{
+"id": "p12-25",
+"pg": 12,
+"s": "Consult the Pole section of the card.",
+"fp": "457c9c935634",
+"tests": [
+"S12-p12-18"
+],
+"cls": "MAPEADA",
+"nota": "parte Pica de la carta"
+},
+{
+"id": "p12-26",
+"pg": 12,
+"s": "If a hit is shown, discard the Invader Unit attacking that Wall section with the lowest Strength.",
+"fp": "2ceaa5c13ee7",
+"tests": [
+"S12-p12-18",
+"S12-p12-19"
+],
+"cls": "MAPEADA",
+"nota": "se retira la unidad invasora de menor Fuerza"
+},
+{
+"id": "p12-27",
+"pg": 12,
+"s": "Reshuffle the Hit deck after resolving all Pole attacks.",
+"fp": "583682b88fe1",
+"tests": [
+"S14-p12-27"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p12-28",
+"pg": 12,
+"s": "ORDERS The Invader reveals all Order tokens (if they were face down) and resolves the effect of each Order.",
+"fp": "8b90ef480107",
+"tests": [
+"S12-p12-23",
+"S12-p12-26",
+"S12-p12-29"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor revela las Órdenes y se resuelven"
+},
+{
+"id": "p12-29",
+"pg": 12,
+"s": "RESOLVING STRENGTH The Strength of the remaining fighting forces is compared on each of the Wall sections.",
+"fp": "a7ca511567c2",
+"tests": [
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "se compara la Fuerza en cada muralla"
+},
+{
+"id": "p12-30",
+"pg": 12,
+"s": "Both players sum the total Strength of their respective Units on each Wall section.",
+"fp": "072dcf398728",
+"tests": [
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "ambos suman la Fuerza total por muralla"
+},
+{
+"id": "p12-31",
+"pg": 12,
+"s": "1 Goblin ( ) 1 Strength point (or 3 points if the Goblin Fury Order was issued) 1 Orc ( ) 2 Strength points 1 Troll ( ) 3 Strength points 1 Banner 1 Strength point DEFENDER STRENGTH:",
+"fp": "0d9b021e3eb0",
+"tests": [
+"S12-p12-05",
+"S12-p12-06",
+"S12-p12-09",
+"S12-p12-23"
+],
+"cls": "MAPEADA",
+"nota": "Fuerza de Goblin, Orco, Trol y Estandarte"
+},
+{
+"id": "p12-32",
+"pg": 12,
+"s": "1 Marksman ( ) 1 Strength point 1 Soldier ( ) 2 Strength points 1 Veteran ( ) 3 Strength points 1 Wall component 1 Strength point 1 Bay Window with at least one on it 1 Strength point.",
+"fp": "d396d99e3c35",
+"tests": [
+"S12-p10-25",
+"S12-p12-02",
+"S12-p12-03",
+"S12-p12-04",
+"S12-p12-07",
+"S12-p12-08"
+],
+"cls": "MAPEADA",
+"nota": "Fuerza de Arquero, Soldado, Veterano, pieza de muro, Ventana"
+},
+{
+"id": "p12-33",
+"pg": 12,
+"s": "The Officer ( ) 3 Strength points The Warrior ( ) 2 Strength points STRENGTH ADVANTAGE Melee Combat at each Wall section is won by the player with the highest total Strength.",
+"fp": "865ee8c9a85b",
+"tests": [
+"S11-DAT-FUERZAS",
+"S12-p12-01",
+"S12-p12-10"
+],
+"cls": "MAPEADA",
+"nota": "Oficial 3, Guerrero 2; gana quien tenga más Fuerza"
+},
+{
+"id": "p12-34",
+"pg": 12,
+"s": "Subtract the losing player's Strength from the winning player's total.",
+"fp": "d01ac4062567",
+"tests": [
+"S11-EX13a",
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "ventaja = diferencia"
+},
+{
+"id": "p12-35",
+"pg": 12,
+"s": "The result is called the Advantage.",
+"fp": "241a1ab0bc5b",
+"tests": [
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "la diferencia se llama Ventaja"
+},
+{
+"id": "p12-36",
+"pg": 12,
+"s": "The player who lost the Combat must lose Units (counted in Strength points) equal to the Advantage.",
+"fp": "ba4e72b5c062",
+"tests": [
+"S11-EX14a",
+"S12-p12-01"
+],
+"cls": "MAPEADA",
+"nota": "el perdedor pierde unidades igual a la Ventaja"
+},
+{
+"id": "p12-37",
+"pg": 12,
+"s": "Those Units are killed and removed from the game (in case of the Invader) or placed in the Hospital (in case of the Defender).",
+"fp": "863027df7dee",
+"tests": [
+"S11-EX13a",
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "invasor eliminado, defensor al Hospital"
+},
+{
+"id": "p12-38",
+"pg": 12,
+"s": "Breaching the Stronghold If after Strength resolution the Advantage is higher than the Strength of Defender Units, the Invader has breached the Stronghold.",
+"fp": "fec4baa4fc8b",
+"tests": [
+"RES-10",
+"RES-9",
+"S11-EX13c"
+],
+"cls": "MAPEADA",
+"nota": "brecha si la Ventaja supera la Fuerza de los defensores"
+},
+{
+"id": "p12-39",
+"pg": 12,
+"s": "The game ends immediately, the Invader wins. the assault Golden Rule:",
+"fp": "c601b867e294",
+"tests": [
+"S11-EX13c"
+],
+"cls": "MAPEADA",
+"nota": "la partida acaba y gana el Invasor"
+},
+{
+"id": "p12-40",
+"pg": 12,
+"s": "Any time your Units are killed as a result of combat or action, your opponent chooses which of your units are killed.",
+"fp": "e8be0be824cf",
+"tests": [
+"S12-p13-07"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p13-1",
+"pg": 13,
+"s": "EXAMPLE The Defender has 2 Soldiers and 1 Marksman on the Wall.",
+"fp": "266aacdf3aa4",
+"tests": [
+"S11-EX13a",
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo 1: defensores"
+},
+{
+"id": "p13-2",
+"pg": 13,
+"s": "The Wall has 2 Wall components.",
+"fp": "d80d37071648",
+"tests": [
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "2 piezas de muro"
+},
+{
+"id": "p13-3",
+"pg": 13,
+"s": "The Invader has 2 Trolls and 1 Orc on the wall:",
+"fp": "76cc0e99623f",
+"tests": [
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "2 Trols y 1 Orco"
+},
+{
+"id": "p13-4",
+"pg": 13,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "cálculo de Fuerzas"
+},
+{
+"id": "p13-5",
+"pg": 13,
+"s": "3+3+2=8 The Invader has the Advantage of 1 point.",
+"fp": "ffbdb33b7808",
+"tests": [
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "3+3+2=8 ventaja 1"
+},
+{
+"id": "p13-6",
+"pg": 13,
+"s": "The Defender loses Units equal to 1 point of Strength.",
+"fp": "bc08f3867d66",
+"tests": [
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor pierde 1 punto"
+},
+{
+"id": "p13-7",
+"pg": 13,
+"s": "A Marksman is moved to the Hospital.",
+"fp": "1179d547ed97",
+"tests": [
+"S11-EX13a",
+"S12-p13-01"
+],
+"cls": "MAPEADA",
+"nota": "un Arquero al Hospital"
+},
+{
+"id": "p13-8",
+"pg": 13,
+"s": "EXAMPLE The Defender has 2 Soldiers and 1 Marksman on the Wall.",
+"fp": "266aacdf3aa4",
+"tests": [
+"S11-EX13b",
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo 2: defensores"
+},
+{
+"id": "p13-9",
+"pg": 13,
+"s": "The Wall has 2 Wall components.",
+"fp": "d80d37071648",
+"tests": [
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "2 piezas"
+},
+{
+"id": "p13-10",
+"pg": 13,
+"s": "The Invader has 3 Orcs.",
+"fp": "72ee9fdb2af4",
+"tests": [
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "3 Orcos"
+},
+{
+"id": "p13-11",
+"pg": 13,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p13-12",
+"pg": 13,
+"s": "2+2+2=6 The Defender has the Advantage of 1 point.",
+"fp": "f08034e51791",
+"tests": [
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "2+2+2=6, ventaja del Defensor 1"
+},
+{
+"id": "p13-13",
+"pg": 13,
+"s": "The Invader must lose a number of Units equal to 1 point of Strength.",
+"fp": "10889f169972",
+"tests": [
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor debe perder 1 punto"
+},
+{
+"id": "p13-14",
+"pg": 13,
+"s": "Because Orcs have 2 points of Strength, the Invader does not lose any Units.",
+"fp": "714193075d80",
+"tests": [
+"S11-EX13b",
+"S12-p13-02"
+],
+"cls": "MAPEADA",
+"nota": "los Orcos (2) no pierden unidades"
+},
+{
+"id": "p13-15",
+"pg": 13,
+"s": "BREAKING INTO THE STRONGHOLD If the Invader Advantage is higher than the Strength of the Defending Units at any Wall Section, the Invader breaks into the Stronghold and captures it, winning the game.",
+"fp": "d85d68edefc2",
+"tests": [
+"S11-EX13c",
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "brecha si la Ventaja supera la Fuerza defensora"
+},
+{
+"id": "p13-16",
+"pg": 13,
+"s": "The Defender has 2 Soldiers and the Wall has 2 Wall components.",
+"fp": "a45f433e07ed",
+"tests": [
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo 3: defensores"
+},
+{
+"id": "p13-17",
+"pg": 13,
+"s": "The Invader has 3 Trolls and 2 Orcs.",
+"fp": "181afe0d8583",
+"tests": [
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "3 Trols y 2 Orcos"
+},
+{
+"id": "p13-18",
+"pg": 13,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p13-19",
+"pg": 13,
+"s": "Defender is 2+2+1+1=6, Invader 3+3+3+2+2=13 The Invader Advantage is 7.",
+"fp": "956c4eb591be",
+"tests": [
+"S11-EX13c",
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "6 vs 13 ventaja 7"
+},
+{
+"id": "p13-20",
+"pg": 13,
+"s": "The Defender Units have a total of 4 Strength and are all removed.",
+"fp": "16acace84c23",
+"tests": [
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "los defensores (4) se eliminan"
+},
+{
+"id": "p13-21",
+"pg": 13,
+"s": "With no Defender Units manning the Wall section, the Invader breaks into the Stronghold!",
+"fp": "f83adb8f2b6e",
+"tests": [
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "sin defensores el Invasor irrumpe"
+},
+{
+"id": "p13-22",
+"pg": 13,
+"s": "The game is over, the Invader wins!",
+"fp": "11c6b879ea00",
+"tests": [
+"S11-EX13c",
+"S12-p13-03"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor gana"
+},
+{
+"id": "p13-23",
+"pg": 13,
+"s": "If the Invader fails to break into the Stronghold, the Turn ends and next one begins.",
+"fp": "8bafa3c3717a",
+"tests": [
+"S12-p13-12"
+],
+"cls": "MAPEADA",
+"nota": "si no hay brecha acaba el turno y empieza el siguiente"
+},
+{
+"id": "p13-24",
+"pg": 13,
+"s": "END OF THE TURN Before the next Turn begins:",
+"fp": "63799383f595",
+"tests": [
+"S12-p13-10"
+],
+"cls": "MAPEADA",
+"nota": "fin de turno"
+},
+{
+"id": "p13-25",
+"pg": 13,
+"s": "Remove all Tokens which expire with the end of the Turn.",
+"fp": "b0fe80e1c787",
+"tests": [
+"S12-p13-10"
+],
+"cls": "MAPEADA",
+"nota": "se retiran fichas que caducan"
+},
+{
+"id": "p13-26",
+"pg": 13,
+"s": "The Invader removes all Units and Wood from the Action cards.",
+"fp": "bb6c1d1ab0a3",
+"tests": [
+"S12-p13-10"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor retira unidades y madera de las cartas"
+},
+{
+"id": "p13-27",
+"pg": 13,
+"s": "The Units are removed from the game while the Wood returns to the Wood supply.",
+"fp": "13929e34888d",
+"tests": [
+"S12-p13-10"
+],
+"cls": "MAPEADA",
+"nota": "unidades fuera del juego, madera a la reserva"
+},
+{
+"id": "p13-28",
+"pg": 13,
+"s": "The Defender removes all Hourglasses from the completed Actions.",
+"fp": "5a71f76f9448",
+"tests": [
+"S12-p13-11"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor retira relojes de acciones completadas"
+},
+{
+"id": "p13-29",
+"pg": 13,
+"s": "Hourglasses marking incomplete Actions remain on the board.",
+"fp": "03f85fb28c9f",
+"tests": [
+"S12-p13-11"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p13-30",
+"pg": 13,
+"s": "Move Round token by one space.",
+"fp": "4473617a3fbc",
+"tests": [
+"S12-p13-12"
+],
+"cls": "MAPEADA",
+"nota": "se mueve la ficha de ronda"
+},
+{
+"id": "p13-31",
+"pg": 13,
+"s": "Now the Defender receives 2 Hourglasses to use after the first Invader Action.",
+"fp": "676eea8b3047",
+"tests": [
+"S12-p13-12"
+],
+"cls": "MAPEADA",
+"nota": "2 relojes al inicio del turno"
+},
+{
+"id": "p13-32",
+"pg": 13,
+"s": "The Invader begins a new Turn with Phase 1 – Supplies.",
+"fp": "67fe9d79d351",
+"tests": [
+"S12-p13-12"
+],
+"cls": "MAPEADA",
+"nota": "nuevo turno con la Fase 1"
+},
+{
+"id": "p13-33",
+"pg": 13,
+"s": "EXAMPLES Examples of Ranged Combat Example 2 Marksmen on the Wall section B may fire at Units 3 and 4 on the Rampart.",
+"fp": "cdecc9794b32",
+"tests": [
+"S12-p12-50"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo de fuego a distancia 1"
+},
+{
+"id": "p13-34",
+"pg": 13,
+"s": "Their combined Volley Strength is 2, which is not enough to kill the Troll (4) (they would need 3 points).",
+"fp": "04e275c93d1f",
+"tests": [
+"S12-p12-50"
+],
+"cls": "MAPEADA",
+"nota": "Volea 2 no mata al Trol (4 en el ejemplo)"
+},
+{
+"id": "p13-35",
+"pg": 13,
+"s": "They kill the Goblin (3), however, since they only need 1 point of Strength.",
+"fp": "c1e7ddab8905",
+"tests": [
+"S12-p12-50",
+"S12-p12-55"
+],
+"cls": "MAPEADA",
+"nota": "matan al Goblin con 1 punto"
+},
+{
+"id": "p13-36",
+"pg": 13,
+"s": "They may not shoot at the Orc (2) because this Rampart is not connected to their Wall section by Paths.",
+"fp": "7b4eadc9d1ae",
+"tests": [
+"S12-p12-49"
+],
+"cls": "MAPEADA",
+"nota": "no disparan a una Trinchera sin Camino"
+},
+{
+"id": "p13-37",
+"pg": 13,
+"s": "The Marksmen on the Wall section A may not fire, as they are engaged in Melee Combat with the Orc (1).",
+"fp": "e9b1aae76020",
+"tests": [
+"S12-p12-51"
+],
+"cls": "MAPEADA",
+"nota": "Arqueros en cuerpo a cuerpo no disparan"
+},
+{
+"id": "p13-38",
+"pg": 13,
+"s": "Example 2 Marksmen on the Wall section A cannot shoot at the units on Rampart 1 because of the Mantelet token protecting it.",
+"fp": "547789d72e44",
+"tests": [
+"S12-p12-54"
+],
+"cls": "MAPEADA",
+"nota": "Mantelete protege la Trinchera"
+},
+{
+"id": "p13-39",
+"pg": 13,
+"s": "They fire at the other Rampart along with the 2 Marksmen on the Wall section B, and the Marksmen in the Tower C.",
+"fp": "d992c8adaa00",
+"tests": [
+"S12-p12-57"
+],
+"cls": "MAPEADA",
+"nota": "Arqueros de dos murallas y Torre disparan juntos"
+},
+{
+"id": "p13-40",
+"pg": 13,
+"s": "The combined Strength of all Marksmen firing on this Rampart is 5, which means they kill 1 Orc (2) and 1 Troll (3), Examples of Assault EXAMPLE The Invader storms the Wall section with 1 Orc and 3 Trolls.",
+"fp": "d65faa507b44",
+"tests": [
+"S12-p12-57"
+],
+"cls": "MAPEADA",
+"nota": "Fuerza 5: matan un Orco y un Trol"
+},
+{
+"id": "p13-41",
+"pg": 13,
+"s": "The section is defended by 2 Marksmen assisted by the Officer.",
+"fp": "a5bb0ab2b9bc",
+"tests": [
+"S11-EX13d",
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo de Asalto: 2 Arqueros y el Oficial"
+},
+{
+"id": "p13-42",
+"pg": 13,
+"s": "They are additionally protected by 3 Wall components.",
+"fp": "014a7d1d660f",
+"tests": [
+"S11-EX13d",
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "3 piezas de muro"
+},
+{
+"id": "p13-43",
+"pg": 13,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p13-44",
+"pg": 13,
+"s": "Invader 2+3+3+3=11, Defender 1+1+3+1+1+1=8 To calculate the Advantage:",
+"fp": "d8052d816601",
+"tests": [
+"S11-EX13d",
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "11 vs 8"
+},
+{
+"id": "p13-45",
+"pg": 13,
+"s": "Deduct the Defender Strength from the Invader Strength (11–8=3).",
+"fp": "1b288d13f88e",
+"tests": [
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "ventaja = 11−8"
+},
+{
+"id": "p13-46",
+"pg": 13,
+"s": "The Invader Advantage is 3.",
+"fp": "19f0ac5b6e2d",
+"tests": [
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "ventaja 3"
+},
+{
+"id": "p13-47",
+"pg": 13,
+"s": "The Defender must hold the Wall section and loses units with a total Strength of 3.",
+"fp": "2993d038c20b",
+"tests": [
+"S11-EX13d",
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor pierde 3 puntos"
+},
+{
+"id": "p13-48",
+"pg": 13,
+"s": "In this example only 2 Marksmen are available; their total Strength is 2.",
+"fp": "45eb021d857a",
+"tests": [
+"S11-EX13d",
+"S12-p13-04"
+],
+"cls": "MAPEADA",
+"nota": "solo 2 Arqueros disponibles"
+},
+{
+"id": "p13-49",
+"pg": 13,
+"s": "The Wall components may not be used to absorb casualties.",
+"fp": "ab8889010e65",
+"tests": [
+"S12-p13-04"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p13-50",
+"pg": 13,
+"s": "The Officer is a Hero – he may not be killed nor can his Strength be used to reduce the Advantage.",
+"fp": "6d77c333cf64",
+"tests": [
+"S12-p13-05",
+"S12-p13-06"
+],
+"cls": "MAPEADA",
+"nota": "el Oficial no muere ni reduce la ventaja"
+},
+{
+"id": "p13-51",
+"pg": 13,
+"s": "The Defender is unable to reduce the Advantage to 0.",
+"fp": "8d374a60f8b5",
+"tests": [
+"S11-EX13d"
+],
+"cls": "MAPEADA",
+"nota": "no se puede reducir la ventaja a 0"
+},
+{
+"id": "p13-52",
+"pg": 13,
+"s": "This means that the Invader breaks the defense and enters the Stronghold.",
+"fp": "99859e9b94bf",
+"tests": [
+"S11-EX13d"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor irrumpe"
+},
+{
+"id": "p13-53",
+"pg": 13,
+"s": "The invader wins! examples 13",
+"fp": "31dc00b16456",
+"tests": [
+"S11-EX13d"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor gana"
+},
+{
+"id": "p14-1",
+"pg": 14,
+"s": "EXAMPLE The Invader assaults the Wall section with the same units as in the previous example, but now the Wall section is defended by 2 Marksmen, 1 Veteran, and 3 Stone Wall components.",
+"fp": "a7e2a97b6c61",
+"tests": [
+"S11-EX14a",
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo: mismos invasores, otra defensa"
+},
+{
+"id": "p14-2",
+"pg": 14,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p14-3",
+"pg": 14,
+"s": "Invader 2+3+3+3=11, Defender 1+1+3+1+1+1=8 At first glance the situation seems the same as in the previous Example, but let's examine the results.",
+"fp": "14975c03ecd3",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "11 vs 8"
+},
+{
+"id": "p14-4",
+"pg": 14,
+"s": "Let us calculate the Advantage:",
+"fp": "424542763d4f",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "cálculo de la Ventaja"
+},
+{
+"id": "p14-5",
+"pg": 14,
+"s": "Deduct the Defender Strength from the Invader Strength (11–8=3).",
+"fp": "1b288d13f88e",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "11−8=3"
+},
+{
+"id": "p14-6",
+"pg": 14,
+"s": "The Invader Advantage is 3.",
+"fp": "19f0ac5b6e2d",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "ventaja 3"
+},
+{
+"id": "p14-7",
+"pg": 14,
+"s": "The Defender must lose units with a total Strength of 3.",
+"fp": "f53ff0778b0b",
+"tests": [
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "pérdida de 3 puntos"
+},
+{
+"id": "p14-8",
+"pg": 14,
+"s": "Invader chooses to remove the Veteran (Strength 3), which reduces the Invader Advantage to 0.",
+"fp": "fc5e432a19d5",
+"tests": [
+"S11-EX14a",
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor elige quitar al Veterano"
+},
+{
+"id": "p14-9",
+"pg": 14,
+"s": "The Invader may not choose to remove the two Marksmen instead because this would leave 1 point of Advantage.",
+"fp": "6e11215edbe3",
+"tests": [
+"S12-p14-01"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p14-10",
+"pg": 14,
+"s": "The losing player must always reduce the Advantage to 0 if possible.",
+"fp": "c7c3f039097d",
+"tests": [
+"S11-EX14a",
+"S12-p14-01"
+],
+"cls": "MAPEADA",
+"nota": "siempre hay que reducir la Ventaja a 0 si es posible"
+},
+{
+"id": "p14-11",
+"pg": 14,
+"s": "The Defender has suffered casualties, but holds the Wall with both Marksmen.",
+"fp": "7e562ffb09c1",
+"tests": [
+"S11-EX14a"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor resiste con los dos Arqueros"
+},
+{
+"id": "p14-12",
+"pg": 14,
+"s": "The Invader does not breach the Stronghold this Turn.",
+"fp": "7ef10ac117a4",
+"tests": [
+"S11-EX14a"
+],
+"cls": "MAPEADA",
+"nota": "no hay brecha"
+},
+{
+"id": "p14-13",
+"pg": 14,
+"s": "EXAMPLE The Invader has 2 Orcs and 2 Trolls.",
+"fp": "b3b0b734770f",
+"tests": [
+"S11-EX14b",
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo: 2 Orcos y 2 Trols"
+},
+{
+"id": "p14-14",
+"pg": 14,
+"s": "This time the Wall is defended by 2 Soldiers and the 3 Stone Wall components.",
+"fp": "0608a4d67e38",
+"tests": [
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "2 Soldados y 3 piezas"
+},
+{
+"id": "p14-15",
+"pg": 14,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p14-16",
+"pg": 14,
+"s": "Invader 2+2+3+3=10, Defender 2+2+1+1+1=7 Let us calculate the Advantage:",
+"fp": "87c0de4cc77d",
+"tests": [
+"S11-EX14b",
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "10 vs 7"
+},
+{
+"id": "p14-17",
+"pg": 14,
+"s": "Deduct the Defender Strength from the Invader Strength (10–7=3).",
+"fp": "15a9442f5426",
+"tests": [
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "10−7=3"
+},
+{
+"id": "p14-18",
+"pg": 14,
+"s": "The Invader Advantage is 3.",
+"fp": "19f0ac5b6e2d",
+"tests": [
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "ventaja 3"
+},
+{
+"id": "p14-19",
+"pg": 14,
+"s": "The Defender must lose Units equal to a Strength total of 3 if able.",
+"fp": "4af837c912d8",
+"tests": [
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "pérdida de 3 si es posible"
+},
+{
+"id": "p14-20",
+"pg": 14,
+"s": "One Soldier has 2 points of Strength and the remaining 1 point of Advantage does not kill the second Soldier.",
+"fp": "dcf897bb5d17",
+"tests": [
+"S11-EX14b",
+"S12-p14-03"
+],
+"cls": "MAPEADA",
+"nota": "un Soldado muere y el punto restante no mata al otro"
+},
+{
+"id": "p14-21",
+"pg": 14,
+"s": "The Wall is held by the Defender, but at a high price.",
+"fp": "d32a0953480c",
+"tests": [
+"S12-p14-03"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p14-22",
+"pg": 14,
+"s": "Assault on an undefended Wall section The Invader attacks an unmanned Wall section with 2 Goblins.",
+"fp": "697b09e159fb",
+"tests": [
+"S11-EX14c",
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "muralla sin defensores"
+},
+{
+"id": "p14-23",
+"pg": 14,
+"s": "The Defender has reinforced the Wall section with 4 Stone Wall components.",
+"fp": "e4452477afa3",
+"tests": [
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "4 piezas de piedra"
+},
+{
+"id": "p14-24",
+"pg": 14,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p14-25",
+"pg": 14,
+"s": "Invader 1+1=2, Defender 1+1+1+1=4 Deduct the Defender Strength from the Invader Strength 2–4=-2.",
+"fp": "f816a7510e9c",
+"tests": [
+"S11-EX14c",
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "2−4=−2"
+},
+{
+"id": "p14-26",
+"pg": 14,
+"s": "The Defender has the Advantage of 2 points.",
+"fp": "0f7220e11b6f",
+"tests": [
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "ventaja del Defensor 2"
+},
+{
+"id": "p14-27",
+"pg": 14,
+"s": "The Wall section is defended from the attack.",
+"fp": "212aa689eddf",
+"tests": [
+"S11-EX14c",
+"S12-p14-04"
+],
+"cls": "MAPEADA",
+"nota": "la muralla resiste"
+},
+{
+"id": "p14-28",
+"pg": 14,
+"s": "Goblin Fury Order in action Example There are 2 Orcs, 1 Goblin and the Banner counter on the Invader side of the Wall section.",
+"fp": "afa64daf181a",
+"tests": [
+"S11-EX14d",
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "Furia: 2 Orcos, 1 Goblin y el Estandarte"
+},
+{
+"id": "p14-29",
+"pg": 14,
+"s": "There are 2 Soldiers, 1 Veteran, 2 Wall components on the Defender side.",
+"fp": "6b3b97e74457",
+"tests": [
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "defensores"
+},
+{
+"id": "p14-30",
+"pg": 14,
+"s": "The Invader issues the Goblin Fury Order which increases Goblin's Strength from 1 to 3.",
+"fp": "cf0323385035",
+"tests": [
+"S11-EX14d",
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "Furia sube al Goblin de 1 a 3"
+},
+{
+"id": "p14-31",
+"pg": 14,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p14-32",
+"pg": 14,
+"s": "2+2+3+1+1=9 The Defender wins the combat with 1 point of Advantage.",
+"fp": "d08b2b4edd46",
+"tests": [
+"S11-EX14d",
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor gana con 1 de ventaja"
+},
+{
+"id": "p14-33",
+"pg": 14,
+"s": "Since the Invader loses this combat, the Goblin is removed from the board BEFORE the losses are resolved.",
+"fp": "c4aa1b423189",
+"tests": [
+"RES-5",
+"S11-EX14d",
+"S12-p14-05"
+],
+"cls": "MAPEADA",
+"nota": "el Goblin se retira ANTES de las bajas"
+},
+{
+"id": "p14-34",
+"pg": 14,
+"s": "Example This time there are only 2 Soldiers and 2 Wall components on the Defender side.",
+"fp": "1d923cf52967",
+"tests": [
+"S11-EX14e",
+"S12-p14-06"
+],
+"cls": "MAPEADA",
+"nota": "otro ejemplo de Furia"
+},
+{
+"id": "p14-35",
+"pg": 14,
+"s": "The Strength of both sides at the Wall section is as follows:",
+"fp": "bd456d33b3d0",
+"tests": [
+"S12-p14-06"
+],
+"cls": "MAPEADA",
+"nota": "cálculo"
+},
+{
+"id": "p14-36",
+"pg": 14,
+"s": "2+2+1+1=6 The Invader wins the combat with 2 points of Advantage.",
+"fp": "58ad1567f04c",
+"tests": [
+"S11-EX14e",
+"S12-p14-06"
+],
+"cls": "MAPEADA",
+"nota": "el Invasor gana con 2 de ventaja"
+},
+{
+"id": "p14-37",
+"pg": 14,
+"s": "The Goblin is removed from the board AFTER the Defender losses are resolved.",
+"fp": "e48777fe9e30",
+"tests": [
+"RES-6",
+"S11-EX14e",
+"S12-p14-06"
+],
+"cls": "MAPEADA",
+"nota": "el Goblin se retira DESPUÉS de las bajas"
+},
+{
+"id": "p14-38",
+"pg": 14,
+"s": "Using both Maneuver Actions in one Turn The Invader has just selected a Major Maneuver which allows the movement of 7 units to every space on the board.",
+"fp": "98d4f513fed7",
+"tests": [
+"S12-p15-05",
+"S12-p15-06"
+],
+"cls": "MAPEADA",
+"nota": "ejemplo de las dos Maniobras (Mayor 7 + Menor 5)"
+},
+{
+"id": "p14-39",
+"pg": 14,
+"s": "The Invader moves 5 units from the Rampart 3 to the Rampart 1.",
+"fp": "366ff9b7c6ee",
+"tests": [
+"S12-p8-12b"
+],
+"cls": "MAPEADA",
+"nota": "Mayor: 5 unidades de una Trinchera a otra (máx. 7)"
+},
+{
+"id": "p14-40",
+"pg": 14,
+"s": "He also takes 2 units from Marauders space, so finally there are 7 units on the Rampart 1.",
+"fp": "00d11bcdd800",
+"tests": [
+"S12-p15-02",
+"S12-p9-12"
+],
+"cls": "MAPEADA",
+"nota": "Merodeadores: se suman 2 unidades"
+},
+{
+"id": "p14-41",
+"pg": 14,
+"s": "Now the Invader moves 7 units from the Foreground 5.",
+"fp": "aeda9b8518ae",
+"tests": [
+"S12-p8-14b"
+],
+"cls": "MAPEADA",
+"nota": "Mayor: 7 desde el Asentamiento"
+},
+{
+"id": "p14-42",
+"pg": 14,
+"s": "6 units go to the Rampart 3 and 1 unit goes to the Rampart 4.",
+"fp": "efe4c42c7c75",
+"tests": [
+"S12-p8-14b"
+],
+"cls": "MAPEADA",
+"nota": "reparto 6+1"
+},
+{
+"id": "p14-43",
+"pg": 14,
+"s": "On the Rampart 3 Unit (A) was left from a previous turn and the Invader does not want to move it.",
+"fp": "fc85ee400073",
+"tests": [
+"S12-p15-03",
+"S12-p3-01"
+],
+"cls": "MAPEADA",
+"nota": "unidad que no se mueve ocupa sitio"
+},
+{
+"id": "p14-44",
+"pg": 14,
+"s": "The rampart 3 now has the maximum of 7 units present.",
+"fp": "40d16fd5b45a",
+"tests": [
+"S12-p3-01"
+],
+"cls": "MAPEADA",
+"nota": "Trinchera con el máximo de 7"
+},
+{
+"id": "p14-45",
+"pg": 14,
+"s": "On then Rampart 4 there were 2 units (B) left from a previous round and the Invader does not want to move them.",
+"fp": "fd224d256f07",
+"tests": [
+"S12-p3-01"
+],
+"cls": "MAPEADA",
+"nota": "unidades que se quedan ocupan sitio"
+},
+{
+"id": "p14-46",
+"pg": 14,
+"s": "Right now there are 3 units total.",
+"fp": "12031a2bbd36",
+"tests": [
+"S12-p3-01"
+],
+"cls": "MAPEADA",
+"nota": "recuento de unidades"
+},
+{
+"id": "p14-47",
+"pg": 14,
+"s": "The Invader ends the Major Maneuver by moving 7 new units from his Supply onto the Foreground 5.",
+"fp": "419859ab2ba0",
+"tests": [
+"S12-p8-15b",
+"S12-p8-16b"
+],
+"cls": "MAPEADA",
+"nota": "Mayor: 7 nuevas del Suministro al Asentamiento"
+},
+{
+"id": "p14-48",
+"pg": 14,
+"s": "As part of the same Action, the Invader also elects to use a Minor Maneuver (see next page). examples Check also the FAQ at our website to find more detailed examples - http://portalgames.pl 14",
+"fp": "9a6f2c16d6bf",
+"tests": [
+"S12-p15-06"
+],
+"cls": "PROPIA"
+},
+{
+"id": "p15-1",
+"pg": 15,
+"s": "The Invader performs the Maneuver as follows:",
+"fp": "f1238dfd45e0",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-2",
+"pg": 15,
+"s": "The Invader moves 5 units from the Rampart 2 to the Wall section 1.",
+"fp": "c2435758a58f",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-3",
+"pg": 15,
+"s": "He leaves two units (black framed) on the Rampart 2.",
+"fp": "9dc7f0df406f",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-4",
+"pg": 15,
+"s": "The Invader also moves 5 of 7 units from the Rampart 5.",
+"fp": "b8a813e3d3b4",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-5",
+"pg": 15,
+"s": "He chooses to transfer 3 of them to the Rampart 2, and two others (the orcs) to the Wall section 4.",
+"fp": "99340f2e63c7",
+"tests": [
+"S12-p15-04",
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "reparto desde la Trinchera 5"
+},
+{
+"id": "p15-6",
+"pg": 15,
+"s": "Moving from the Rampart 5 to the Rampart 2 he also gets the two units from Marauders space, having 7 units in total on the Rampart 2 right now.",
+"fp": "73c6f2525bdc",
+"tests": [
+"S12-p15-02",
+"S12-p9-12"
+],
+"cls": "MAPEADA",
+"nota": "Merodeadores al llegar a la última Trinchera (7 en total)"
+},
+{
+"id": "p15-7",
+"pg": 15,
+"s": "The Invader moves 3 units (goblins) from the Rampart 6 to the Wall section 4.",
+"fp": "ce2bc6bd126c",
+"tests": [
+"S12-p8-12a"
+],
+"cls": "MAPEADA",
+"nota": "3 Goblins de la Trinchera 6 a la muralla"
+},
+{
+"id": "p15-8",
+"pg": 15,
+"s": "This way he has this Wall section full of his units.",
+"fp": "f5a760b71442",
+"tests": [
+"S12-p3-01",
+"S12-p7-20"
+],
+"cls": "MAPEADA",
+"nota": "muralla llena de unidades invasoras"
+},
+{
+"id": "p15-9",
+"pg": 15,
+"s": "Next the Invader moves 5 units from the Foreground 7.",
+"fp": "e82709323688",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-10",
+"pg": 15,
+"s": "3 of them go on the Rampart 5 and the other 2 on the Rampart 6.",
+"fp": "f9d3391374ed",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-11",
+"pg": 15,
+"s": "Finally a total of 5 units is moved from the Supply to the Foreground 7.",
+"fp": "660ea1658252",
+"tests": [
+"S12-p8-15a"
+],
+"cls": "MAPEADA",
+"nota": "5 unidades del Suministro al Asentamiento"
+},
+{
+"id": "p15-12",
+"pg": 15,
+"s": "The Invader ends the Minor Maneuver.",
+"fp": "0ab3b499be3b",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-13",
+"pg": 15,
+"s": "Only the right side of the board (Defender's view) allows moving the units from Rampart to Rampart due to the asymmetric distribution of spaces.",
+"fp": "08edf565ce2a",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-14",
+"pg": 15,
+"s": "Now the Defender gets 8 Hourglasses for Invader Maneuvers.",
+"fp": "cb3c5862f0b5",
+"tests": [
+"S12-p9-09"
+],
+"cls": "MAPEADA",
+"nota": "el Defensor recibe 8 relojes por las dos Maniobras"
+},
+{
+"id": "p15-15",
+"pg": 15,
+"s": "This shows only half of the movements initiated by Maneuvers Action card. examples Game Designer:",
+"fp": "0f7afe8f2e44",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-16",
+"pg": 15,
+"s": "Ignacy Trzewiczek, Michał Walczak Game Manual:",
+"fp": "f94be626e0fa",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-17",
+"pg": 15,
+"s": "Tomasz Jędruszek, Mariusz Gandzel, Barbara Trela-Szyma, Roman Kucharski, Rafał Szyma Graphic Design:",
+"fp": "be1c521362ab",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-18",
+"pg": 15,
+"s": "Ignacy Trzewiczek, Rafał Szyma © 2015 Portal Games All Rights Reserved. www.portalgames.pl © 2015 Stronghold Games LLC.",
+"fp": "0bd1e3e2410a",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-19",
+"pg": 15,
+"s": "All Rights Reserved. www.StrongholdGames.com ACKNOWLEDGEMENTS:",
+"fp": "d983069f463f",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-20",
+"pg": 15,
+"s": "Sebastian Szponar, Maciej Janik, Mikołaj Wilczyński, Zbyszek Wilczyński, Tomasz Gala, Marcin Chałubiec, Tomasz Kowalewski, Marcin Kupiec, Marcin Stępniewski, Siman, Wis, Bartek Daciuk, Maja Włodarz, Grzegorz Polewka, Roman Sadownik, Michał Oracz, Rafał Szyma, Neurocide, Mrówka, Tomasz Kołodziejczak, Klema, Piotr Pieńkowski, Artur Jedliński, Sdek, Widłak, Petr Murmak, Merry, Bogas, Adam Kałuża, Alek Pala, Goor, Bors, Jopek, Michał Łodej, Cnidius with the extra help from:",
+"fp": "3bd90c0af2ac",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-21",
+"pg": 15,
+"s": "Squirrel, Ragozd, Edrache and the rest of the Poznań crew, Klema, Mst, Widłak, Pancho, Ja_N, Crystal Viper, Eric W.",
+"fp": "f7abfbf1580c",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-22",
+"pg": 15,
+"s": "Martin, Piotr Kątnik and many, many others.",
+"fp": "470fa3e2286d",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-23",
+"pg": 15,
+"s": "Stronghold has been tested by 44 players.",
+"fp": "8b75eb7ec305",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-24",
+"pg": 15,
+"s": "I give you my most sincere thanks for bringing this enormous project to a happy end.",
+"fp": "e5ffabb79a7d",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-25",
+"pg": 15,
+"s": "Jacek Bugajny, Michał Walczak, Marcin Chałubiec, Andy, Michał Oracz.",
+"fp": "d5a345e3cdd2",
+"tests": [],
+"cls": "NO-NORMATIVA"
+},
+{
+"id": "p15-26",
+"pg": 15,
+"s": "Special thanks to Kathrin (Kitarja) from the  BGG community.",
+"fp": "334c42610bd5",
+"tests": [],
+"cls": "NO-NORMATIVA"
+}
+]

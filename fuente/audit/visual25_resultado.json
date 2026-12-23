@@ -1,0 +1,230 @@
+{
+ "vertical 390x844 2D": {
+  "setup": {
+   "docOverflowX": 0,
+   "bodyOverflowX": 0,
+   "out": [],
+   "drawerClosed": false,
+   "textOut": 0
+  },
+  "stop": {
+   "done": true
+  },
+  "promptTypes": [
+   "setupCards",
+   "pickObjectives",
+   "briefing",
+   "resources",
+   "card",
+   "maneuverChoice",
+   "maneuverMove",
+   "orders",
+   "fireOrder",
+   "detonate",
+   "machineTarget",
+   "callTroll",
+   "pick"
+  ],
+  "problems": [],
+  "overlays": {
+   "guide": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "cardzoom": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "handoff": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "lobby": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   }
+  },
+  "consoleErrors": []
+ },
+ "horizontal 844x390 2D": {
+  "setup": {
+   "docOverflowX": 0,
+   "bodyOverflowX": 0,
+   "out": [],
+   "drawerClosed": true,
+   "textOut": 0
+  },
+  "stop": {
+   "done": true
+  },
+  "promptTypes": [
+   "setupCards",
+   "pickObjectives",
+   "briefing",
+   "resources",
+   "card",
+   "maneuverChoice",
+   "maneuverMove",
+   "orders",
+   "fireOrder",
+   "machineTarget",
+   "detonate",
+   "pick"
+  ],
+  "problems": [],
+  "overlays": {
+   "guide": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "cardzoom": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "handoff": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "lobby": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   }
+  },
+  "consoleErrors": []
+ },
+ "vertical 390x844 3D": {
+  "setup": {
+   "docOverflowX": 0,
+   "bodyOverflowX": 0,
+   "out": [],
+   "drawerClosed": false,
+   "textOut": 0
+  },
+  "stop": {
+   "done": true
+  },
+  "promptTypes": [
+   "setupCards",
+   "pickObjectives",
+   "briefing",
+   "resources",
+   "card",
+   "maneuverChoice",
+   "maneuverMove",
+   "orders",
+   "fireOrder",
+   "detonate",
+   "chooseArea",
+   "machineTarget",
+   "callTroll",
+   "pick"
+  ],
+  "problems": [],
+  "overlays": {
+   "guide": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "cardzoom": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "handoff": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   },
+   "lobby": {
+    "w": 390,
+    "h": 844,
+    "fit": true,
+    "childOut": false
+   }
+  },
+  "consoleErrors": []
+ },
+ "horizontal 844x390 3D": {
+  "setup": {
+   "docOverflowX": 0,
+   "bodyOverflowX": 0,
+   "out": [],
+   "drawerClosed": true,
+   "textOut": 0
+  },
+  "stop": {
+   "done": true
+  },
+  "promptTypes": [
+   "setupCards",
+   "pickObjectives",
+   "briefing",
+   "resources",
+   "card",
+   "maneuverChoice",
+   "maneuverMove",
+   "orders",
+   "fireOrder",
+   "detonate",
+   "machineTarget",
+   "callTroll",
+   "pick"
+  ],
+  "problems": [],
+  "overlays": {
+   "guide": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "cardzoom": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "handoff": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   },
+   "lobby": {
+    "w": 844,
+    "h": 390,
+    "fit": true,
+    "childOut": false
+   }
+  },
+  "consoleErrors": []
+ },
+ "LIMITES": [
+  "No medido: dispositivo real (iPhone 14 Pro/iPad): solo Chromium emulado con tamaño y tacto de móvil",
+  "No medido: gestos táctiles reales (pellizco, arrastre multitáctil, doble toque): solo toques simulados",
+  "No medido: rendimiento ni fluidez (3D en swiftshader sin GPU); sin medir consumo ni batería",
+  "Dados: Stronghold no usa dados (usa relojes de arena y cartas de impacto), no hay tiradas que mostrar",
+  "Ventanas arrastrables: la interfaz no tiene ventanas flotantes; las superposiciones (.ovl) ocupan toda la pantalla y las decisiones van en el panel lateral/cajón, por eso no se prueba el arrastre (no existe)",
+  "Solo se midieron 4 configuraciones (390x844, 844x390, 2D y 3D calidad baja) y los tipos de pantalla que salen en una partida IA de la semilla 4242"
+ ]
+}

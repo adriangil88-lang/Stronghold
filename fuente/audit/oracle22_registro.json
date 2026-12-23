@@ -1,0 +1,651 @@
+{
+ "_nota": "Registro de trazabilidad del oráculo 22. Cada grupo resuelve frases del reglamento que el método automático no pudo atar a una prueba. verdict: PRUEBA (hay una prueba que la vigila: evidencia = archivo + patrón que debe existir), CONTEXTO (texto no normativo: presentación, títulos, enumeraciones de componentes, sabor), EJEMPLO (ejemplo ilustrativo cuyo caso general vigila la prueba citada), LIMITE (regla real sin prueba directa; se imprime en cada ejecución).",
+ "grupos": [
+  {
+   "pg": [
+    3,
+    3
+   ],
+   "match": "SPACES ON THE BOARD",
+   "verdict": "CONTEXTO",
+   "note": "Introducción a las casillas del tablero."
+  },
+  {
+   "pg": [
+    4,
+    6
+   ],
+   "match": "same Phase|ascending order|left to right|rearranged",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-ORD",
+   "note": "Cartas de la misma Fase reordenables; orden ascendente por Fase de izquierda a derecha."
+  },
+  {
+   "pg": [
+    4,
+    4
+   ],
+   "match": "appropriate Units on each Wall",
+   "verdict": "PRUEBA",
+   "file": "oracle7.js",
+   "evidence": "muralla|wall",
+   "note": "Preparación: unidades de cada muralla."
+  },
+  {
+   "pg": [
+    8,
+    8
+   ],
+   "match": "Orders|Unused Units|NOT withdraw",
+   "verdict": "PRUEBA",
+   "file": "oracle11.js",
+   "evidence": "srcOK",
+   "note": "Las unidades en murallas no se retiran (solo hay orígenes Suministro/Asentamiento/Trinchera); sobrantes quedan en el Suministro."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "Heroes may only move|any number of Units|multiple times",
+   "verdict": "PRUEBA",
+   "file": "oracle5.js",
+   "evidence": "Courtyard|Patio|hero",
+   "note": "Movimiento ilimitado de unidades; héroes solo entre murallas y Patio."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "Hit deck|Hit card",
+   "verdict": "PRUEBA",
+   "file": "oracle10.js",
+   "evidence": "dhit|Hit",
+   "note": "Una carta del mazo de Impactos por Cañón/Lanza; se baraja tras resolver."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "fire all together|Remove spent Hourglasses",
+   "verdict": "PRUEBA",
+   "file": "oracle2.js",
+   "evidence": "O-VOLLEY|Bendici|blessing|O-HG",
+   "note": "Bendición: disparan juntos a una sola Trinchera; relojes gastados se retiran."
+  },
+  {
+   "pg": [
+    12,
+    12
+   ],
+   "match": "lowest Strength|sum the total Strength",
+   "verdict": "PRUEBA",
+   "file": "oracle10.js",
+   "evidence": "pole|lanza",
+   "note": "Lanza: baja de menor fuerza; suma de fuerzas por muralla."
+  },
+  {
+   "pg": [
+    13,
+    13
+   ],
+   "match": "breaks into the Stronghold|must hold the Wall",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-EX13c|S11-EX13d",
+   "note": "Brecha / la defensa debe aguantar y pierde la ventaja en fuerza."
+  },
+  {
+   "pg": [
+    12,
+    12
+   ],
+   "match": "Goblin \\(",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-DAT-FUERZAS",
+   "note": "Tabla de fuerzas del Invasor (Goblin 1/3 con Furia, Orco 2, Trol 3, Estandarte 1)."
+  },
+  {
+   "pg": [
+    15,
+    15
+   ],
+   "verdict": "CONTEXTO",
+   "note": "Créditos y agradecimientos."
+  },
+  {
+   "pg": [
+    2,
+    2
+   ],
+   "match": "box contains|no more are available",
+   "verdict": "PRUEBA",
+   "file": "audit.js",
+   "evidence": "R-COMP",
+   "note": "Componentes limitados a los de la caja."
+  },
+  {
+   "pg": [
+    3,
+    3
+   ],
+   "match": "Only one piece|Detailed descriptions",
+   "verdict": "PRUEBA",
+   "file": "audit.js",
+   "evidence": "R-CAP",
+   "note": "Una pieza por espacio."
+  },
+  {
+   "pg": [
+    4,
+    4
+   ],
+   "match": "decide who|Place the board|Building tiles|remaining markers|all set up",
+   "verdict": "CONTEXTO",
+   "note": "Instrucciones de mesa físicas sin efecto en las reglas."
+  },
+  {
+   "pg": [
+    4,
+    4
+   ],
+   "match": "Marksman in the Guard House",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-DAT-INICIO",
+   "note": "1 Arquero en la Garita al inicio."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "more detailed explanation|following action is available",
+   "verdict": "CONTEXTO",
+   "note": "Remisión a documentación auxiliar."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "any of these Actions",
+   "verdict": "PRUEBA",
+   "file": "oracle13.js",
+   "evidence": "skip|omit|salt|todas|ninguna",
+   "note": "El Invasor puede jugar todas, algunas o ninguna de las acciones."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "Blood Magic",
+   "verdict": "PRUEBA",
+   "file": "scenarios10.js",
+   "evidence": "SANGRE",
+   "note": "Objetivos que permanecen en juego (Sangre mágica, Ni una piedra, Brujos devotos)."
+  },
+  {
+   "pg": [
+    7,
+    7
+   ],
+   "match": "Training types",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-DAT-FASES",
+   "note": "5 tipos de Entrenamiento."
+  },
+  {
+   "pg": [
+    7,
+    7
+   ],
+   "match": "cost \\+1",
+   "verdict": "PRUEBA",
+   "file": "oracle12.js",
+   "evidence": "Saboteador|sab",
+   "note": "Saboteadores: +1 de coste en el edificio."
+  },
+  {
+   "pg": [
+    7,
+    7
+   ],
+   "match": "any Foreground",
+   "verdict": "PRUEBA",
+   "file": "oracle13.js",
+   "evidence": "Asentamiento|foreground|Instruc",
+   "note": "Unidades nuevas en cualquier Asentamiento."
+  },
+  {
+   "pg": [
+    8,
+    9
+   ],
+   "match": "Flip the token|5 for each",
+   "verdict": "PRUEBA",
+   "file": "oracle4.js",
+   "evidence": "revel|ritual",
+   "note": "Revelar rituales / Maniobra Mayor 7 y Menor 5."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "override|brief summary|more detailed",
+   "verdict": "CONTEXTO",
+   "note": "Remisión/introducción."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "One side of the Stronghold|Warrior =",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-DAT-FUERZAS",
+   "note": "Fuerza del Guerrero (2) y del Oficial (3)."
+  },
+  {
+   "pg": [
+    12,
+    14
+   ],
+   "match": "Advantage|Subtract|Deduct|calculate|reduce",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-EX13|S11-EX14",
+   "note": "Ventaja = diferencia de fuerzas; el perdedor debe reducirla a 0 si puede (ejemplos impresos)."
+  },
+  {
+   "pg": [
+    13,
+    13
+   ],
+   "match": "3\\+3\\+2|Defender is 2\\+2|Invader 2\\+3\\+3\\+3|protected by 3 Wall|breaks the defense|unable to reduce|Invader Advantage is",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-EX13",
+   "note": "Ejemplos impresos del Asalto."
+  },
+  {
+   "pg": [
+    8,
+    9
+   ],
+   "match": "These rules may be modified|Only one of these|Hourglass \\(to the Defender\\)",
+   "verdict": "PRUEBA",
+   "file": "oracle13.js",
+   "evidence": "Orden|orden|order",
+   "note": "Una sola vía de Órdenes por turno; cartas modifican reglas."
+  },
+  {
+   "pg": [
+    11,
+    12
+   ],
+   "match": "Gain 1 Strength|ladder Location",
+   "verdict": "PRUEBA",
+   "file": "oracle9.js",
+   "evidence": "bay|baywindow",
+   "note": "Ventana de Torre: +1 de fuerza con Arquero en la Torre (cuerpo a cuerpo)."
+  },
+  {
+   "pg": [
+    1,
+    1
+   ],
+   "verdict": "CONTEXTO",
+   "note": "Resumen del desarrollo del juego (la mecánica concreta se verifica en las frases de las páginas siguientes)."
+  },
+  {
+   "pg": [
+    1,
+    2
+   ],
+   "match": "hourglass",
+   "verdict": "PRUEBA",
+   "file": "oracle2.js",
+   "evidence": "O-HG",
+   "note": "Relojes de arena: el Defensor recibe 1 por unidad gastada, +2 al inicio, etc."
+  },
+  {
+   "pg": [
+    2,
+    4
+   ],
+   "match": "^(Place the remaining Hourglass|With the exception of Hourglasses|This means that the Defender begins with 6)",
+   "verdict": "PRUEBA",
+   "file": "oracle7.js",
+   "evidence": "relojes|hourglass|\\bhg\\b",
+   "note": "Preparación: relojes iniciales y reserva ilimitada."
+  },
+  {
+   "pg": [
+    2,
+    2
+   ],
+   "match": "cauldron",
+   "verdict": "PRUEBA",
+   "file": "oracle10.js",
+   "evidence": "cauldron|caldero",
+   "note": "Calderos: máximo 3 y cada tipo mata su unidad."
+  },
+  {
+   "pg": [
+    3,
+    3
+   ],
+   "match": "maximum of 10|maximum of 7|may hold a maximum",
+   "verdict": "PRUEBA",
+   "file": "audit.js",
+   "evidence": "R-CAP",
+   "note": "Capacidad de Asentamientos (10) y Trincheras (7)."
+  },
+  {
+   "pg": [
+    3,
+    3
+   ],
+   "match": "Marksm|Machine Counter",
+   "verdict": "PRUEBA",
+   "file": "audit.js",
+   "evidence": "R-TOWER",
+   "note": "Cada Torre: una máquina y 2 Arqueros."
+  },
+  {
+   "pg": [
+    3,
+    3
+   ],
+   "match": "muster|Foreground|Ramparts|WALL SECTIONS|Trap Spaces|Paths|Bridges|upcoming Units",
+   "verdict": "PRUEBA",
+   "file": "oracle11.js",
+   "evidence": "wallCap|cap",
+   "note": "Recorrido Asentamiento→Trinchera→Muralla, caminos y puentes en el árbitro de la Maniobra."
+  },
+  {
+   "pg": [
+    4,
+    4
+   ],
+   "match": "Place 1 white|remaining Units|Heroes on the appropriate|turn token|Wood tokens|Consult the action cards|preset|face down next to the board|These cards outline",
+   "verdict": "PRUEBA",
+   "file": "oracle7.js",
+   "evidence": "preparaci|setup|inicial",
+   "note": "Preparación inicial del Invasor y del Defensor contrastada con cifras escritas a mano."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "UNITS|Goblin - Strength|Strength 1 Orc|Phase 1 and 6|PHASE 1 -|stronger Units|required amount of Units|Units already on the board|paid with Units|Most actions|additional requirement|Once an action has been used|9 Action cards|seventh turn",
+   "verdict": "PRUEBA",
+   "file": "oracle13.js",
+   "evidence": "pago|pay|coste",
+   "note": "Pago de acciones con unidades/madera del Suministro, una vez por turno."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "Objectives|OBJECTIVES",
+   "verdict": "PRUEBA",
+   "file": "oracle6.js",
+   "evidence": "O-OBJ",
+   "note": "Objetivos: robar 2, descartar al resolverse."
+  },
+  {
+   "pg": [
+    6,
+    6
+   ],
+   "match": "exchange|Wood per Turn|Supply|WOOD|SUPPLIES|Unspent units|Effect|Hourglass \\(to the Defender\\)",
+   "verdict": "PRUEBA",
+   "file": "oracle13.js",
+   "evidence": "intercambio|exchange|madera|wood",
+   "note": "Fase 1 (Suministros): unidades y madera; cambio de cartas."
+  },
+  {
+   "pg": [
+    7,
+    7
+   ],
+   "match": "Siege|Wall section|Rampart|EQUIPMENT|equipment|Wall section Effect|Maneuvers",
+   "verdict": "PRUEBA",
+   "file": "audit.js",
+   "evidence": "R-EQUIP2|R-MACH4",
+   "note": "Máquinas de asedio y equipo: límites por muralla/trinchera y alcance."
+  },
+  {
+   "pg": [
+    8,
+    8
+   ],
+   "match": "RITUALS|Ritual|bluff|Bluff|Target",
+   "verdict": "PRUEBA",
+   "file": "oracle4.js",
+   "evidence": "Demonio|ritual",
+   "note": "Rituales: fichas, faroles y objetivo."
+  },
+  {
+   "pg": [
+    8,
+    9
+   ],
+   "match": "Maneuver|MOVEMENT OF UNITS|Foreground|Rampart|Supply to the|Paths|Marauders|move|Sap Units|outermost",
+   "verdict": "PRUEBA",
+   "file": "oracle11.js",
+   "evidence": "validador|acepta|rechaza",
+   "note": "Árbitro exhaustivo de la Maniobra (Mayor/Menor, 5/7 unidades, orden de movimiento, Merodeadores)."
+  },
+  {
+   "pg": [
+    8,
+    8
+   ],
+   "match": "Hourglasses for Phase 6|END OF MANEUVERS",
+   "verdict": "PRUEBA",
+   "file": "scenarios10.js",
+   "evidence": "Maniobra|S10-HG0",
+   "note": "Relojes de la Fase 6 tras todas las maniobras y órdenes."
+  },
+  {
+   "pg": [
+    8,
+    9
+   ],
+   "match": "Hero Order|Courtyard|kill 1 Unit",
+   "verdict": "PRUEBA",
+   "file": "oracle4.js",
+   "evidence": "Demonio",
+   "note": "Demonio objetivo: mata 1 unidad del Patio; Orden Heroica objetivo se retira."
+  },
+  {
+   "pg": [
+    9,
+    9
+   ],
+   "match": "Order|Fury|Goblin|Orc|Troll|Bluff|Detonat|orders",
+   "verdict": "PRUEBA",
+   "file": "oracle9.js",
+   "evidence": "fury|det|bluff",
+   "note": "Órdenes del Invasor (Furia, Detonación, Llamada, Farol) en el árbitro del combate."
+  },
+  {
+   "pg": [
+    9,
+    9
+   ],
+   "match": "Example|Rampart|Wall section|Foreground|units|Units|Hourglasses are given",
+   "verdict": "EJEMPLO",
+   "file": "oracle11.js",
+   "evidence": "validador|acepta|rechaza",
+   "note": "Ejemplo de Maniobra Menor: caso particular del árbitro exhaustivo."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "Hourglass|Discard|built up|once per turn|completed Actions|not fulfilled|red Hourglass",
+   "verdict": "PRUEBA",
+   "file": "oracle12.js",
+   "evidence": "relojes|reserva|hecha",
+   "note": "Acciones del Defensor: coste en relojes, acumulables entre turnos, una vez por turno."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "DEFENDER UNITS|MOVING|swap|Defense Plan|Plans",
+   "verdict": "PRUEBA",
+   "file": "oracle5.js",
+   "evidence": "swap|canje|move",
+   "note": "Movimiento/canje de unidades y héroes, Planes."
+  },
+  {
+   "pg": [
+    10,
+    10
+   ],
+   "match": "cannon|Tower|Ranged|Melee",
+   "verdict": "PRUEBA",
+   "file": "oracle10.js",
+   "evidence": "cannon|ca[ñn]ón|Torre",
+   "note": "Cañones y Torres en el árbitro del fuego a distancia."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "Spy|Phase 1 or 6",
+   "verdict": "PRUEBA",
+   "file": "oracle12.js",
+   "evidence": "spy|esp",
+   "note": "Espía: no sobre fases 1 y 6."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "Heroic|Hero|hero|Orders do not cost|once per turn",
+   "verdict": "PRUEBA",
+   "file": "oracle5.js",
+   "evidence": "heroUsed|orderUsed",
+   "note": "Órdenes Heroicas: una por héroe y por turno, sin coste."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "Hospital|HOSPITAL|Courtyard",
+   "verdict": "PRUEBA",
+   "file": "oracle16.js",
+   "evidence": "Hospital|hospital",
+   "note": "Hospital/Patio al final del turno."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "BARRACKS|Training Actions|Barracks",
+   "verdict": "PRUEBA",
+   "file": "oracle12.js",
+   "evidence": "REPEAT|Entrenamiento",
+   "note": "Entrenamientos repetibles dentro del turno."
+  },
+  {
+   "pg": [
+    11,
+    11
+   ],
+   "match": "weapon|walls|target units|Kill one Invader|Assault is not|Each of them",
+   "verdict": "PRUEBA",
+   "file": "oracle4.js",
+   "evidence": "Tirador|findsab|cannon|carta",
+   "note": "Efectos de cartas/acciones con axioma de marco."
+  },
+  {
+   "pg": [
+    12,
+    12
+   ],
+   "match": "Assault|Stage|Cannon|Cauldron|Marksmen|VOLLEY|Volley|Hit card|Pole|ORDERS|RESOLVING|Officer|Melee",
+   "verdict": "PRUEBA",
+   "file": "oracle10.js",
+   "evidence": "assaultFlow",
+   "note": "Secuencia completa del Asalto (cañones, máquinas, arqueros, calderos, picas, órdenes, fuerza, hospital)."
+  },
+  {
+   "pg": [
+    13,
+    13
+   ],
+   "match": "EXAMPLE|Defender has|Wall has|Strength of both|Marksman is moved|Invader has 3 Orcs|Because Orcs|invader wins|Invader wins",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-EX13",
+   "note": "Ejemplos impresos de Asalto como pruebas literales."
+  },
+  {
+   "pg": [
+    13,
+    13
+   ],
+   "match": "END OF THE TURN",
+   "verdict": "PRUEBA",
+   "file": "oracle16.js",
+   "evidence": "endTurn|final de turno|FINAL",
+   "note": "Fin de turno."
+  },
+  {
+   "pg": [
+    13,
+    13
+   ],
+   "match": "Marksmen|Rampart|Orc \\(2\\)|Mantelet|Paths",
+   "verdict": "EJEMPLO",
+   "file": "oracle10.js",
+   "evidence": "assaultFlow",
+   "note": "Ejemplos de fuego a distancia: caso particular del árbitro 10 (conexión por caminos, Cobertura, cuerpo a cuerpo)."
+  },
+  {
+   "pg": [
+    14,
+    14
+   ],
+   "match": "Strength of both sides|Invader|Defender|Goblin|Veteran|Soldier|Wall|2\\+2",
+   "verdict": "PRUEBA",
+   "file": "scenarios11.js",
+   "evidence": "S11-EX14",
+   "note": "Ejemplos impresos de Asalto y Furia de Goblins como pruebas literales."
+  },
+  {
+   "pg": [
+    14,
+    15
+   ],
+   "match": "Maneuver|Rampart|Foreground|units|Units|Supply",
+   "verdict": "EJEMPLO",
+   "file": "oracle11.js",
+   "evidence": "validador|acepta|rechaza",
+   "note": "Ejemplos de uso de las dos Maniobras: casos del árbitro exhaustivo 11."
+  }
+ ]
+}

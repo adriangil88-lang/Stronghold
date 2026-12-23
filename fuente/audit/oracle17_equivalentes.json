@@ -1,0 +1,158 @@
+[
+ {
+  "ctx": "const LOCNAME = id => WALLS[id] ? 'muralla '+id : TOWERS[id] ? 'torre ",
+  "from": "1",
+  "to": "2",
+  "razon": "Solo texto del registro (nombre del lugar)."
+ },
+ {
+  "ctx": "for (const w of WALL_IDS) G.walls[w] = { iu:U0(), siege:[], du:D0(), h",
+  "from": "0",
+  "to": "1",
+  "razon": "Valor inicial de la muralla; la preparación lo sobrescribe antes de jugar."
+ },
+ {
+  "ctx": "function ritualLocName(loc){ if (HERO_ORDERS[loc]) return 'Orden \"'+HE",
+  "from": "&&",
+  "to": "||",
+  "razon": "Solo texto del registro (nombre del lugar de un Ritual)."
+ },
+ {
+  "ctx": "const u=locInvUnits(G,loc); n=Math.min(n,u[t]); if(n<=0) return 0;",
+  "from": "0",
+  "to": "1",
+  "razon": "Valor devuelto de killInvAt que ningún llamador usa."
+ },
+ {
+  "ctx": "for (G.cardIdx=0; G.cardIdx<G.line.length; G.cardIdx++){",
+  "from": "<",
+  "to": "<=",
+  "razon": "El bucle de cartas siempre sale por el «break» de la Maniobra, nunca llega a la iteración extra."
+ },
+ {
+  "ctx": "if (A.ritual && objActive(G,'sangre')) return [U0()].filter(()=> G.woo",
+  "from": "0",
+  "to": "1",
+  "razon": "Todos los Rituales tienen Madera > 0: «A.wood||0» no se alcanza con 0."
+ },
+ {
+  "ctx": "function builtCountD(G,k){ return TOWER_IDS.filter(t=>G.towers[t].mach",
+  "from": "===",
+  "to": "!==",
+  "razon": "Función sin ningún uso (código muerto)."
+ },
+ {
+  "ctx": "for (const f of ['WF','EF']){ if ((M.moved[f]||0)>=2) continue; const ",
+  "from": ">=",
+  "to": ">",
+  "razon": "validateMove ya impide mover más de 2 unidades por Asentamiento; la comprobación previa es redundante."
+ },
+ {
+  "ctx": "function qmVias(G,from,to){ const M=G.man; if (!(WALLS[to] && AREAS[fr",
+  "from": "&&",
+  "to": "||",
+  "razon": "Ayuda de la interfaz (vías del Intendente), cubierta por el test de interfaz via_test."
+ },
+ {
+  "ctx": "cannonShots = yield* chooseOrder(G,'D','cannon',cannonShots,Object.fro",
+  "from": "1",
+  "to": "2",
+  "razon": "Etiqueta de la lista de disparos de Cañón; el orden de resolución es el mismo."
+ },
+ {
+  "ctx": "for (const id of G.machOrder){ const m=G.machines[id]; if (!m || !['ba",
+  "from": "||",
+  "to": "&&",
+  "razon": "machOrder sólo contiene máquinas de asedio válidas: el filtro es redundante."
+ },
+ {
+  "ctx": "if (tot(W.du)>0){ const u=yield* pickUnits(G,'I',`Ballesta: elige el d",
+  "from": ">",
+  "to": ">=",
+  "razon": "pickUnits devuelve {} con la reserva vacía: igual con >0 que con >=0."
+ },
+ {
+  "ctx": "else if (W.cauldrons.length){ let c=W.cauldrons[0]; const kinds=[...ne",
+  "from": "0",
+  "to": "1",
+  "razon": "Solo texto del registro: con un único tipo de Caldero el elegido es el mismo."
+ },
+ {
+  "ctx": "else if (h>0){",
+  "from": ">",
+  "to": ">=",
+  "razon": "Solo texto del registro (mensaje «Hospital: 0 se recuperan»)."
+ },
+ {
+  "ctx": "if (bad(r,0)){ G.lastError='Respuesta no válida.'; return G.lastError;",
+  "from": "0",
+  "to": "1",
+  "razon": "Profundidad máxima de anidamiento de la respuesta (6 ó 7): sin diferencia observable."
+ },
+ {
+  "ctx": "const u=r.units; for(const k of Object.keys(u)) if(u[k]<0 || u[k]>(poo",
+  "from": "0",
+  "to": "1",
+  "razon": "LÍMITE (no equivalente): el validador de selección de bajas rechaza ya los 0 (más estricto que el texto); sin consecuencia para respuestas legales."
+ },
+ {
+  "ctx": "const changed = r.swaps.length>0 || mid.join()!==before;",
+  "from": "0",
+  "to": "1",
+  "razon": "Sólo decide si se anota «sin cambios» en el registro del Briefing."
+ },
+ {
+  "ctx": "const have=G.progress[k]||0; if (have<=0 || have<dcost(G,k)) continue;",
+  "from": "<=",
+  "to": "<",
+  "razon": "dcost ≥ 1: «have<=0» ya lo cubre «have<dcost»."
+ },
+ {
+  "ctx": "const c=moveCost(G,r.from,r.to); if (G.hg<c){ G.hg=Math.max(0,G.hg-1);",
+  "from": "Math.max",
+  "to": "Math.min",
+  "razon": "Con hg<c el resultado de max/min coincide (hg ≥ 0)."
+ },
+ {
+  "ctx": "const card=drawDHit(G); G.lastCard={kind:'d', card, who:'Cañón torre '",
+  "from": "1",
+  "to": "2",
+  "razon": "Solo la etiqueta de la carta mostrada («Cañón torre N»)."
+ },
+ {
+  "ctx": "if (tot(W.iu)>0){ const u=yield* pickUnits(G,'D',`Ballesta: elige el i",
+  "from": ">",
+  "to": ">=",
+  "razon": "pickUnits devuelve {} con la reserva vacía: igual con >0 que con >=0."
+ },
+ {
+  "ctx": "if (ts.length){ let t=ts[0]; if (ts.length>1){ const rr=yield* ask(G,{",
+  "from": "&&",
+  "to": "||",
+  "razon": "LÍMITE (no equivalente): validador de la torre elegida tras un impacto de Catapulta/Trabuquete con varias torres equipadas; no hay prueba dirigida."
+ },
+ {
+  "ctx": "G.poleOrder = yield* chooseOrder(G,'D','pole',poles,Object.fromEntries",
+  "from": "1",
+  "to": "2",
+  "razon": "Etiqueta de la lista de Lanzas; mismo orden de resolución."
+ },
+ {
+  "ctx": "} else if (D>I){",
+  "from": ">",
+  "to": ">=",
+  "razon": "Empate: mismo resultado; sólo cambia el mensaje del registro."
+ },
+ {
+  "ctx": "if (key==='trebuchet') G.areas[t].mach.push(id); else G.areas[t].mach.",
+  "from": "===",
+  "to": "!==",
+  "razon": "Ramas idénticas (Trabuquete/otras máquinas apilan igual)"
+ },
+ {
+  "ctx": "if (ritualAt(G,'possession',r.order) && revealRitual(G,'possession',r.",
+  "from": "&&",
+  "to": "||",
+  "razon": "revealRitual ya devuelve falso si no hay Ritual en esa Orden: «&&» y «||» coinciden"
+ }
+]

@@ -1,0 +1,2089 @@
+{
+"p1-15": {
+"n": "el Defensor debe gastar todos los relojes tras cada Acción",
+"t": [
+"S12-p10-16"
+]
+},
+"p1-5": {
+"n": "brecha: el Invasor gana y la partida termina al instante",
+"t": [
+"S11-EX13c",
+"RES-10"
+]
+},
+"p1-6": {
+"n": "tras el turno 7 sin brecha gana el Defensor",
+"t": [
+"S12-p6-01"
+]
+},
+"p1-8": {
+"d": "narrativa («cada Acción representa una etapa de preparación»): sin efecto en las reglas"
+},
+"p10-1": {
+"n": "objetivo del Defensor: evitar la brecha 7 turnos",
+"t": [
+"S12-p6-01"
+]
+},
+"p10-10": {
+"n": "el último reloj activa la acción",
+"t": [
+"S12-p10-19",
+"S12-p10-18"
+]
+},
+"p10-11": {
+"n": "al gastar todos, sigue el Invasor",
+"t": [
+"S12-p10-16",
+"S12-p10-17"
+]
+},
+"p10-13": {
+"n": "mover unidades y héroes",
+"t": [
+"S12-p10-13"
+]
+},
+"p10-14": {
+"n": "1 reloj por movimiento",
+"t": [
+"S12-p10-13"
+]
+},
+"p10-19": {
+"n": "cualquier número de movimientos por turno",
+"t": [
+"S12-p10-11"
+]
+},
+"p10-2": {
+"n": "unidades del Defensor",
+"t": [
+"S12-p10-01"
+]
+},
+"p10-21": {
+"n": "los relojes de movimiento se gastan",
+"t": [
+"S12-p10-12",
+"S12-p10-13"
+]
+},
+"p10-22": {
+"n": "1 reloj por intercambio",
+"t": [
+"S12-p11-06"
+]
+},
+"p10-25": {
+"n": "cualquier número de intercambios",
+"t": [
+"S12-p10-11",
+"S12-p10-14"
+]
+},
+"p10-26": {
+"n": "los relojes de intercambio se gastan",
+"t": [
+"S12-p11-06"
+]
+},
+"p10-28": {
+"n": "usar los Planes en cualquier momento",
+"t": [
+"S10-PLAN"
+]
+},
+"p10-3": {
+"n": "Fuerza Arquero 1, Soldado 2, Veterano 3",
+"t": [
+"S12-p10-01"
+]
+},
+"p10-31": {
+"n": "los relojes se acumulan entre turnos",
+"t": [
+"S12-p10-19"
+]
+},
+"p10-32": {
+"n": "una vez por turno cada acción",
+"t": [
+"S12-p10-18"
+]
+},
+"p10-35": {
+"n": "Saboteador +1 reloj",
+"t": [
+"S12-p10-20"
+]
+},
+"p10-36": {
+"n": "reloj adicional en la acción",
+"t": [
+"S12-p10-20"
+]
+},
+"p10-39": {
+"d": "descripción de ambientación de la Herrería (las acciones se prueban en p10-40..45)"
+},
+"p10-4": {
+"n": "2 relojes al inicio de cada turno",
+"t": [
+"S12-p4-20"
+]
+},
+"p10-40": {
+"n": "Cañón: elige Asentamiento de su lado o Trinchera opuesta/adyacente",
+"t": [
+"S12-p12-32"
+]
+},
+"p10-41": {
+"n": "se revela la carta superior del mazo de impactos",
+"t": [
+"S12-p12-33"
+]
+},
+"p10-42": {
+"n": "mata una de las unidades indicadas",
+"t": [
+"S12-p12-33",
+"S12-p12-35"
+]
+},
+"p10-45": {
+"n": "Caldero: mata una unidad del tipo",
+"t": [
+"S12-p12-12",
+"S12-p12-13"
+]
+},
+"p10-47": {
+"d": "descripción de ambientación del Taller"
+},
+"p10-48": {
+"n": "Pica: una muralla adyacente a la Torre",
+"t": [
+"S12-p12-22"
+]
+},
+"p10-49": {
+"n": "una carta por Pica",
+"t": [
+"S12-p12-18"
+]
+},
+"p10-5": {
+"n": "las acciones del Invasor dan relojes",
+"t": [
+"S12-p6-10"
+]
+},
+"p10-50": {
+"n": "mata al más débil de los indicados",
+"t": [
+"S12-p12-18",
+"S12-p12-19"
+]
+},
+"p10-6": {
+"n": "las acciones del Defensor cuestan relojes",
+"t": [
+"S12-p11-10"
+]
+},
+"p10-7": {
+"n": "los relojes mueven unidades y pagan acciones",
+"t": [
+"S12-p10-13",
+"S12-p11-10"
+]
+},
+"p10-9": {
+"n": "relojes invertidos junto a la acción",
+"t": [
+"S12-p10-19"
+]
+},
+"p11-1": {
+"n": "Ventana voladiza: +1 con un Arquero en la Torre",
+"t": [
+"S12-p10-25",
+"S12-p10-26"
+]
+},
+"p11-10": {
+"n": "efecto sobre las unidades objetivo",
+"t": [
+"R-TRAP-G",
+"R-TRAP-T"
+]
+},
+"p11-11": {
+"n": "Trol: muere 1; Goblin: todos",
+"t": [
+"R-TRAP-G",
+"R-TRAP-T"
+]
+},
+"p11-14": {
+"n": "Espía sobre carta de Fase 2-5",
+"t": [
+"S12-p11-14"
+]
+},
+"p11-17": {
+"n": "Bendición: un lado de la fortaleza",
+"t": [
+"S12-p11-16"
+]
+},
+"p11-18": {
+"n": "Arqueros del lado disparan juntos a una sola Trinchera",
+"t": [
+"S12-p12-57"
+]
+},
+"p11-21": {
+"d": "texto de ambientación del Cuartel"
+},
+"p11-23": {
+"n": "seguimiento de Saboteadores",
+"t": [
+"S12-p11-21"
+]
+},
+"p11-25": {
+"n": "las bajas defensoras van al Hospital",
+"t": [
+"S11-EX13a",
+"S12-p13-01"
+]
+},
+"p11-26": {
+"n": "recuperan 2 al final del turno (elige el Defensor)",
+"t": [
+"S12-p13-09",
+"S12-p13-13",
+"S12-p13-14"
+]
+},
+"p11-28": {
+"d": "el Patio no tiene acciones (no hay nada que probar salvo ser ilimitado: p10-27)"
+},
+"p11-29": {
+"n": "dos Héroes: Oficial y Guerrero",
+"t": [
+"S11-DAT-HEROES"
+]
+},
+"p11-31": {
+"n": "una Orden Heroica por Héroe y turno",
+"t": [
+"S12-p11-26"
+]
+},
+"p11-32": {
+"n": "las Órdenes Heroicas no cuestan relojes y se usan en cualquier fase del Defensor",
+"t": [
+"S12-p11-24",
+"S10-HG0b"
+]
+},
+"p11-34": {
+"n": "Guerrero 2, Oficial 3",
+"t": [
+"S12-p11-07"
+]
+},
+"p11-4": {
+"d": "texto de ambientación de los Exploradores"
+},
+"p11-40": {
+"n": "Entrenar: sustituir una unidad del Cuartel",
+"t": [
+"S12-p11-19",
+"S12-p11-20"
+]
+},
+"p11-41": {
+"n": "Arquero→Soldado y Soldado→Veterano",
+"t": [
+"S12-p11-19"
+]
+},
+"p11-5": {
+"d": "texto de ambientación de la Catedral"
+},
+"p11-6": {
+"d": "texto de ambientación de la Catedral"
+},
+"p11-7": {
+"n": "Garita: retira Saboteadores invasores",
+"t": [
+"S12-p11-22",
+"S12-p11-23"
+]
+},
+"p11-8": {
+"n": "Trampa en un Camino boca abajo",
+"t": [
+"S12-p11-13"
+]
+},
+"p11-9": {
+"n": "la Trampa se revela cuando el Invasor pasa",
+"t": [
+"R-TRAP-G",
+"R-TRAP-T"
+]
+},
+"p12-11": {
+"n": "tras el bombardeo se barajan los mazos de las máquinas",
+"t": [
+"S12-p12-44",
+"S12-p12-40"
+]
+},
+"p12-12": {
+"n": "Arqueros fuera del cuerpo a cuerpo y de las Torres disparan",
+"t": [
+"S12-p12-49",
+"S12-p12-51",
+"S12-p12-52"
+]
+},
+"p12-15": {
+"n": "cada Arquero suma 1 a la Volea de esa Trinchera",
+"t": [
+"S12-p12-57"
+]
+},
+"p12-16": {
+"n": "la Fuerza de la Volea determina la Fuerza de las unidades muertas",
+"t": [
+"S12-p12-55",
+"S12-p12-56"
+]
+},
+"p12-18": {
+"n": "la Volea debe ser igual o mayor que la Fuerza objetivo",
+"t": [
+"S12-p12-55",
+"R-VOLLEY"
+]
+},
+"p12-20": {
+"n": "los Arqueros de Torre no están en cuerpo a cuerpo",
+"t": [
+"S12-p12-52",
+"S12-p12-53"
+]
+},
+"p12-21": {
+"n": "Calderos",
+"t": [
+"S12-p12-11",
+"S12-p12-12",
+"S12-p12-13"
+]
+},
+"p12-22": {
+"n": "el Invasor retira las unidades muertas por cada Caldero",
+"t": [
+"S12-p12-12"
+]
+},
+"p12-24": {
+"n": "el Defensor elige la muralla de cada Pica y revela una carta por Pica",
+"t": [
+"S12-p12-22",
+"S12-p12-18"
+]
+},
+"p12-25": {
+"n": "parte Pica de la carta",
+"t": [
+"S12-p12-18"
+]
+},
+"p12-26": {
+"n": "se retira la unidad invasora de menor Fuerza",
+"t": [
+"S12-p12-18",
+"S12-p12-19"
+]
+},
+"p12-28": {
+"n": "el Invasor revela las Órdenes y se resuelven",
+"t": [
+"S12-p12-23",
+"S12-p12-26",
+"S12-p12-29"
+]
+},
+"p12-29": {
+"n": "se compara la Fuerza en cada muralla",
+"t": [
+"S12-p12-01"
+]
+},
+"p12-30": {
+"n": "ambos suman la Fuerza total por muralla",
+"t": [
+"S12-p12-01"
+]
+},
+"p12-31": {
+"n": "Fuerza de Goblin, Orco, Trol y Estandarte",
+"t": [
+"S12-p12-05",
+"S12-p12-06",
+"S12-p12-09",
+"S12-p12-23"
+]
+},
+"p12-32": {
+"n": "Fuerza de Arquero, Soldado, Veterano, pieza de muro, Ventana",
+"t": [
+"S12-p12-02",
+"S12-p12-03",
+"S12-p12-04",
+"S12-p12-07",
+"S12-p12-08",
+"S12-p10-25"
+]
+},
+"p12-33": {
+"n": "Oficial 3, Guerrero 2; gana quien tenga más Fuerza",
+"t": [
+"S12-p12-10",
+"S11-DAT-FUERZAS",
+"S12-p12-01"
+]
+},
+"p12-34": {
+"n": "ventaja = diferencia",
+"t": [
+"S12-p12-01",
+"S11-EX13a"
+]
+},
+"p12-35": {
+"n": "la diferencia se llama Ventaja",
+"t": [
+"S12-p12-01"
+]
+},
+"p12-36": {
+"n": "el perdedor pierde unidades igual a la Ventaja",
+"t": [
+"S12-p12-01",
+"S11-EX14a"
+]
+},
+"p12-37": {
+"n": "invasor eliminado, defensor al Hospital",
+"t": [
+"S11-EX13a",
+"S12-p13-01"
+]
+},
+"p12-38": {
+"n": "brecha si la Ventaja supera la Fuerza de los defensores",
+"t": [
+"S11-EX13c",
+"RES-10",
+"RES-9"
+]
+},
+"p12-39": {
+"n": "la partida acaba y gana el Invasor",
+"t": [
+"S11-EX13c"
+]
+},
+"p12-5": {
+"n": "parte del Cañón de la carta",
+"t": [
+"S12-p12-33"
+]
+},
+"p12-8": {
+"n": "el Invasor elige muralla para cada máquina",
+"t": [
+"S12-p12-45",
+"S12-p12-46",
+"R-MACH-FIRE"
+]
+},
+"p12-9": {
+"n": "se revela la carta de cada máquina y se resuelven los impactos",
+"t": [
+"S12-p12-38",
+"S12-p12-39"
+]
+},
+"p13-1": {
+"n": "ejemplo 1: defensores",
+"t": [
+"S12-p13-01",
+"S11-EX13a"
+]
+},
+"p13-10": {
+"n": "3 Orcos",
+"t": [
+"S12-p13-02"
+]
+},
+"p13-11": {
+"n": "cálculo",
+"t": [
+"S12-p13-02"
+]
+},
+"p13-12": {
+"n": "2+2+2=6, ventaja del Defensor 1",
+"t": [
+"S12-p13-02"
+]
+},
+"p13-13": {
+"n": "el Invasor debe perder 1 punto",
+"t": [
+"S12-p13-02"
+]
+},
+"p13-14": {
+"n": "los Orcos (2) no pierden unidades",
+"t": [
+"S12-p13-02",
+"S11-EX13b"
+]
+},
+"p13-15": {
+"n": "brecha si la Ventaja supera la Fuerza defensora",
+"t": [
+"S12-p13-03",
+"S11-EX13c"
+]
+},
+"p13-16": {
+"n": "ejemplo 3: defensores",
+"t": [
+"S12-p13-03"
+]
+},
+"p13-17": {
+"n": "3 Trols y 2 Orcos",
+"t": [
+"S12-p13-03"
+]
+},
+"p13-18": {
+"n": "cálculo",
+"t": [
+"S12-p13-03"
+]
+},
+"p13-19": {
+"n": "6 vs 13 ventaja 7",
+"t": [
+"S12-p13-03",
+"S11-EX13c"
+]
+},
+"p13-2": {
+"n": "2 piezas de muro",
+"t": [
+"S12-p13-01"
+]
+},
+"p13-20": {
+"n": "los defensores (4) se eliminan",
+"t": [
+"S12-p13-03"
+]
+},
+"p13-21": {
+"n": "sin defensores el Invasor irrumpe",
+"t": [
+"S12-p13-03"
+]
+},
+"p13-22": {
+"n": "el Invasor gana",
+"t": [
+"S12-p13-03",
+"S11-EX13c"
+]
+},
+"p13-23": {
+"n": "si no hay brecha acaba el turno y empieza el siguiente",
+"t": [
+"S12-p13-12"
+]
+},
+"p13-24": {
+"n": "fin de turno",
+"t": [
+"S12-p13-10"
+]
+},
+"p13-25": {
+"n": "se retiran fichas que caducan",
+"t": [
+"S12-p13-10"
+]
+},
+"p13-26": {
+"n": "el Invasor retira unidades y madera de las cartas",
+"t": [
+"S12-p13-10"
+]
+},
+"p13-27": {
+"n": "unidades fuera del juego, madera a la reserva",
+"t": [
+"S12-p13-10"
+]
+},
+"p13-28": {
+"n": "el Defensor retira relojes de acciones completadas",
+"t": [
+"S12-p13-11"
+]
+},
+"p13-3": {
+"n": "2 Trols y 1 Orco",
+"t": [
+"S12-p13-01"
+]
+},
+"p13-30": {
+"n": "se mueve la ficha de ronda",
+"t": [
+"S12-p13-12"
+]
+},
+"p13-31": {
+"n": "2 relojes al inicio del turno",
+"t": [
+"S12-p13-12"
+]
+},
+"p13-32": {
+"n": "nuevo turno con la Fase 1",
+"t": [
+"S12-p13-12"
+]
+},
+"p13-33": {
+"n": "ejemplo de fuego a distancia 1",
+"t": [
+"S12-p12-50"
+]
+},
+"p13-34": {
+"n": "Volea 2 no mata al Trol (4 en el ejemplo)",
+"t": [
+"S12-p12-50"
+]
+},
+"p13-35": {
+"n": "matan al Goblin con 1 punto",
+"t": [
+"S12-p12-50",
+"S12-p12-55"
+]
+},
+"p13-36": {
+"n": "no disparan a una Trinchera sin Camino",
+"t": [
+"S12-p12-49"
+]
+},
+"p13-37": {
+"n": "Arqueros en cuerpo a cuerpo no disparan",
+"t": [
+"S12-p12-51"
+]
+},
+"p13-38": {
+"n": "Mantelete protege la Trinchera",
+"t": [
+"S12-p12-54"
+]
+},
+"p13-39": {
+"n": "Arqueros de dos murallas y Torre disparan juntos",
+"t": [
+"S12-p12-57"
+]
+},
+"p13-4": {
+"n": "cálculo de Fuerzas",
+"t": [
+"S12-p13-01"
+]
+},
+"p13-40": {
+"n": "Fuerza 5: matan un Orco y un Trol",
+"t": [
+"S12-p12-57"
+]
+},
+"p13-41": {
+"n": "ejemplo de Asalto: 2 Arqueros y el Oficial",
+"t": [
+"S12-p13-04",
+"S11-EX13d"
+]
+},
+"p13-42": {
+"n": "3 piezas de muro",
+"t": [
+"S12-p13-04",
+"S11-EX13d"
+]
+},
+"p13-43": {
+"n": "cálculo",
+"t": [
+"S12-p13-04"
+]
+},
+"p13-44": {
+"n": "11 vs 8",
+"t": [
+"S12-p13-04",
+"S11-EX13d"
+]
+},
+"p13-45": {
+"n": "ventaja = 11−8",
+"t": [
+"S12-p13-04"
+]
+},
+"p13-46": {
+"n": "ventaja 3",
+"t": [
+"S12-p13-04"
+]
+},
+"p13-47": {
+"n": "el Defensor pierde 3 puntos",
+"t": [
+"S12-p13-04",
+"S11-EX13d"
+]
+},
+"p13-48": {
+"n": "solo 2 Arqueros disponibles",
+"t": [
+"S12-p13-04",
+"S11-EX13d"
+]
+},
+"p13-5": {
+"n": "3+3+2=8 ventaja 1",
+"t": [
+"S12-p13-01"
+]
+},
+"p13-50": {
+"n": "el Oficial no muere ni reduce la ventaja",
+"t": [
+"S12-p13-05",
+"S12-p13-06"
+]
+},
+"p13-51": {
+"n": "no se puede reducir la ventaja a 0",
+"t": [
+"S11-EX13d"
+]
+},
+"p13-52": {
+"n": "el Invasor irrumpe",
+"t": [
+"S11-EX13d"
+]
+},
+"p13-53": {
+"n": "el Invasor gana",
+"t": [
+"S11-EX13d"
+]
+},
+"p13-6": {
+"n": "el Defensor pierde 1 punto",
+"t": [
+"S12-p13-01"
+]
+},
+"p13-7": {
+"n": "un Arquero al Hospital",
+"t": [
+"S12-p13-01",
+"S11-EX13a"
+]
+},
+"p13-8": {
+"n": "ejemplo 2: defensores",
+"t": [
+"S12-p13-02",
+"S11-EX13b"
+]
+},
+"p13-9": {
+"n": "2 piezas",
+"t": [
+"S12-p13-02"
+]
+},
+"p14-1": {
+"n": "ejemplo: mismos invasores, otra defensa",
+"t": [
+"S12-p14-01",
+"S11-EX14a"
+]
+},
+"p14-10": {
+"n": "siempre hay que reducir la Ventaja a 0 si es posible",
+"t": [
+"S11-EX14a",
+"S12-p14-01"
+]
+},
+"p14-11": {
+"n": "el Defensor resiste con los dos Arqueros",
+"t": [
+"S11-EX14a"
+]
+},
+"p14-12": {
+"n": "no hay brecha",
+"t": [
+"S11-EX14a"
+]
+},
+"p14-13": {
+"n": "ejemplo: 2 Orcos y 2 Trols",
+"t": [
+"S12-p14-03",
+"S11-EX14b"
+]
+},
+"p14-14": {
+"n": "2 Soldados y 3 piezas",
+"t": [
+"S12-p14-03"
+]
+},
+"p14-15": {
+"n": "cálculo",
+"t": [
+"S12-p14-03"
+]
+},
+"p14-16": {
+"n": "10 vs 7",
+"t": [
+"S12-p14-03",
+"S11-EX14b"
+]
+},
+"p14-17": {
+"n": "10−7=3",
+"t": [
+"S12-p14-03"
+]
+},
+"p14-18": {
+"n": "ventaja 3",
+"t": [
+"S12-p14-03"
+]
+},
+"p14-19": {
+"n": "pérdida de 3 si es posible",
+"t": [
+"S12-p14-03"
+]
+},
+"p14-2": {
+"n": "cálculo",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-20": {
+"n": "un Soldado muere y el punto restante no mata al otro",
+"t": [
+"S12-p14-03",
+"S11-EX14b"
+]
+},
+"p14-22": {
+"n": "muralla sin defensores",
+"t": [
+"S12-p14-04",
+"S11-EX14c"
+]
+},
+"p14-23": {
+"n": "4 piezas de piedra",
+"t": [
+"S12-p14-04"
+]
+},
+"p14-24": {
+"n": "cálculo",
+"t": [
+"S12-p14-04"
+]
+},
+"p14-25": {
+"n": "2−4=−2",
+"t": [
+"S12-p14-04",
+"S11-EX14c"
+]
+},
+"p14-26": {
+"n": "ventaja del Defensor 2",
+"t": [
+"S12-p14-04"
+]
+},
+"p14-27": {
+"n": "la muralla resiste",
+"t": [
+"S12-p14-04",
+"S11-EX14c"
+]
+},
+"p14-28": {
+"n": "Furia: 2 Orcos, 1 Goblin y el Estandarte",
+"t": [
+"S12-p14-05",
+"S11-EX14d"
+]
+},
+"p14-29": {
+"n": "defensores",
+"t": [
+"S12-p14-05"
+]
+},
+"p14-3": {
+"n": "11 vs 8",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-30": {
+"n": "Furia sube al Goblin de 1 a 3",
+"t": [
+"S12-p14-05",
+"S11-EX14d"
+]
+},
+"p14-31": {
+"n": "cálculo",
+"t": [
+"S12-p14-05"
+]
+},
+"p14-32": {
+"n": "el Defensor gana con 1 de ventaja",
+"t": [
+"S12-p14-05",
+"S11-EX14d"
+]
+},
+"p14-33": {
+"n": "el Goblin se retira ANTES de las bajas",
+"t": [
+"S12-p14-05",
+"S11-EX14d",
+"RES-5"
+]
+},
+"p14-34": {
+"n": "otro ejemplo de Furia",
+"t": [
+"S12-p14-06",
+"S11-EX14e"
+]
+},
+"p14-35": {
+"n": "cálculo",
+"t": [
+"S12-p14-06"
+]
+},
+"p14-36": {
+"n": "el Invasor gana con 2 de ventaja",
+"t": [
+"S12-p14-06",
+"S11-EX14e"
+]
+},
+"p14-37": {
+"n": "el Goblin se retira DESPUÉS de las bajas",
+"t": [
+"S12-p14-06",
+"S11-EX14e",
+"RES-6"
+]
+},
+"p14-38": {
+"n": "ejemplo de las dos Maniobras (Mayor 7 + Menor 5)",
+"t": [
+"S12-p15-05",
+"S12-p15-06"
+]
+},
+"p14-39": {
+"n": "Mayor: 5 unidades de una Trinchera a otra (máx. 7)",
+"t": [
+"S12-p8-12b"
+]
+},
+"p14-4": {
+"n": "cálculo de la Ventaja",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-40": {
+"n": "Merodeadores: se suman 2 unidades",
+"t": [
+"S12-p9-12",
+"S12-p15-02"
+]
+},
+"p14-41": {
+"n": "Mayor: 7 desde el Asentamiento",
+"t": [
+"S12-p8-14b"
+]
+},
+"p14-42": {
+"n": "reparto 6+1",
+"t": [
+"S12-p8-14b"
+]
+},
+"p14-43": {
+"n": "unidad que no se mueve ocupa sitio",
+"t": [
+"S12-p3-01",
+"S12-p15-03"
+]
+},
+"p14-44": {
+"n": "Trinchera con el máximo de 7",
+"t": [
+"S12-p3-01"
+]
+},
+"p14-45": {
+"n": "unidades que se quedan ocupan sitio",
+"t": [
+"S12-p3-01"
+]
+},
+"p14-46": {
+"n": "recuento de unidades",
+"t": [
+"S12-p3-01"
+]
+},
+"p14-47": {
+"n": "Mayor: 7 nuevas del Suministro al Asentamiento",
+"t": [
+"S12-p8-15b",
+"S12-p8-16b"
+]
+},
+"p14-5": {
+"n": "11−8=3",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-6": {
+"n": "ventaja 3",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-7": {
+"n": "pérdida de 3 puntos",
+"t": [
+"S12-p14-01"
+]
+},
+"p14-8": {
+"n": "el Invasor elige quitar al Veterano",
+"t": [
+"S12-p14-01",
+"S11-EX14a"
+]
+},
+"p15-11": {
+"n": "5 unidades del Suministro al Asentamiento",
+"t": [
+"S12-p8-15a"
+]
+},
+"p15-14": {
+"n": "el Defensor recibe 8 relojes por las dos Maniobras",
+"t": [
+"S12-p9-09"
+]
+},
+"p15-5": {
+"n": "reparto desde la Trinchera 5",
+"t": [
+"S12-p15-04",
+"S12-p8-12a"
+]
+},
+"p15-6": {
+"n": "Merodeadores al llegar a la última Trinchera (7 en total)",
+"t": [
+"S12-p15-02",
+"S12-p9-12"
+]
+},
+"p15-7": {
+"n": "3 Goblins de la Trinchera 6 a la muralla",
+"t": [
+"S12-p8-12a"
+]
+},
+"p15-8": {
+"n": "muralla llena de unidades invasoras",
+"t": [
+"S12-p7-20",
+"S12-p3-01"
+]
+},
+"p2-1": {
+"n": "encabezado de la lista de piezas: las cifras se comprueban pieza a pieza (p2-01..15)",
+"t": [
+"S12-p2-02",
+"S12-p2-14"
+]
+},
+"p2-3": {
+"n": "componentes limitados salvo relojes",
+"t": [
+"S12-p2-14",
+"S12-p2-16"
+]
+},
+"p2-5": {
+"n": "tres Calderos de Trols, no hay cuarto",
+"t": [
+"S12-p2-16"
+]
+},
+"p3-1": {
+"d": "introducción descriptiva del tablero (no impone ninguna regla)"
+},
+"p3-10": {
+"n": "no se entra en Trinchera/Asentamiento lleno",
+"t": [
+"S12-p3-01",
+"S12-p3-02",
+"S12-p3-03"
+]
+},
+"p3-11": {
+"n": "orden de movimiento que libera sitio (primero las exteriores)",
+"t": [
+"S12-p15-04"
+]
+},
+"p3-12": {
+"n": "los Caminos unen Asentamientos, Trincheras y murallas",
+"t": [
+"S12-p3-05"
+]
+},
+"p3-15": {
+"n": "Trampas del Defensor y Puentes del Invasor en los Caminos",
+"t": [
+"S12-p3-07",
+"S12-p3-08"
+]
+},
+"p3-16": {
+"n": "una máquina por Torre (Cañón, Pica o Ventana)",
+"t": [
+"S12-p3-11"
+]
+},
+"p3-21": {
+"d": "remisión a la página 10 (sin regla)"
+},
+"p3-3": {
+"n": "Asentamientos y Trincheras son etapas intermedias hacia las murallas",
+"t": [
+"S12-p3-04",
+"S12-p3-05"
+]
+},
+"p3-4": {
+"n": "Asentamiento → Trinchera → Muralla",
+"t": [
+"S12-p3-05"
+]
+},
+"p3-5": {
+"n": "máquinas y entrenamientos en las Trincheras",
+"t": [
+"S12-p7-02",
+"S12-p7-10"
+]
+},
+"p3-7": {
+"d": "descripción de las secciones de muralla (sin regla propia)"
+},
+"p3-8": {
+"n": "el combate entre unidades ocurre en las secciones de muralla",
+"t": [
+"S12-p12-01"
+]
+},
+"p3-9": {
+"n": "Trinchera con máximo 7",
+"t": [
+"S12-p3-01"
+]
+},
+"p4-10": {
+"n": "fases 4 y 5 apartadas como Suministro de acciones",
+"t": [
+"S12-p4-02",
+"S12-p6-14"
+]
+},
+"p4-11": {
+"d": "guardar cartas en la caja: no afecta a la partida (S12-p4-02 prueba que son 12 distintas)"
+},
+"p4-15": {
+"d": "guardar cartas en la caja: no afecta a la partida"
+},
+"p4-16": {
+"n": "fichas necesarias junto al tablero (reservas limitadas)",
+"t": [
+"S12-p4-16",
+"S12-p2-14"
+]
+},
+"p4-19": {
+"n": "unidades iniciales de cada muralla",
+"t": [
+"S12-p4-10"
+]
+},
+"p4-20": {
+"n": "una unidad por casilla marcada",
+"t": [
+"S12-p4-10"
+]
+},
+"p4-21": {
+"n": "2 piezas de piedra por muralla",
+"t": [
+"S12-p4-10"
+]
+},
+"p4-22": {
+"d": "comentario de diseño sobre la variedad de la selección al azar"
+},
+"p4-24": {
+"n": "cartas preestablecidas",
+"t": [
+"S12-p4-04"
+]
+},
+"p4-26": {
+"d": "consejo de colocación física de fichas"
+},
+"p4-3": {
+"n": "las 200 unidades salen de la bolsa (conservación: bolsa + tablero + suministro = 200)",
+"t": [
+"S12-p2-02",
+"S12-p4-05"
+]
+},
+"p4-31": {
+"n": "losetas de Órdenes Heroicas",
+"t": [
+"S12-p2-13"
+]
+},
+"p4-33": {
+"n": "Planes elegidos boca abajo",
+"t": [
+"S12-p4-19"
+]
+},
+"p4-34": {
+"d": "guardar cartas en la caja: no afecta a la partida"
+},
+"p4-35": {
+"n": "mazo de cartas de impacto del Defensor",
+"t": [
+"S12-p2-11"
+]
+},
+"p4-37": {
+"d": "reserva física de relojes ilimitada: el motor no limita los relojes"
+},
+"p4-5": {
+"n": "3 cartas al azar de cada fase 2-5",
+"t": [
+"S12-p4-02"
+]
+},
+"p4-6": {
+"d": "explicación del propósito de las cartas"
+},
+"p4-7": {
+"n": "fases 2 y 3 entran en juego junto a las de fase 1 y 6",
+"t": [
+"S12-p4-02",
+"S12-p4-01"
+]
+},
+"p6-1": {
+"n": "objetivo del Invasor: brecha antes del final del turno 7",
+"t": [
+"S12-p6-01"
+]
+},
+"p6-13": {
+"n": "pagar con unidades más fuertes o más débiles",
+"t": [
+"S12-p6-09"
+]
+},
+"p6-14": {
+"n": "Catapulta con 1 Trol o 2 Goblins",
+"t": [
+"S12-p6-09"
+]
+},
+"p6-15": {
+"n": "el Defensor recibe 1 reloj por unidad gastada",
+"t": [
+"S12-p6-10"
+]
+},
+"p6-16": {
+"n": "acciones con reloj en el coste",
+"t": [
+"S12-p6-10"
+]
+},
+"p6-17": {
+"n": "reloj adicional además de los de las unidades",
+"t": [
+"S12-p6-10"
+]
+},
+"p6-18": {
+"n": "tras cada acción el Defensor gasta todos sus relojes",
+"t": [
+"S12-p10-16"
+]
+},
+"p6-19": {
+"n": "tras gastarlos el Invasor sigue con la siguiente acción",
+"t": [
+"S12-p10-17"
+]
+},
+"p6-2": {
+"n": "tipos de unidades del Invasor",
+"t": [
+"S12-p10-01"
+]
+},
+"p6-21": {
+"n": "tras el séptimo turno acaba la partida",
+"t": [
+"S12-p6-01"
+]
+},
+"p6-22": {
+"n": "acciones pagadas con unidades y madera del Suministro",
+"t": [
+"S12-p6-06",
+"S12-p6-07"
+]
+},
+"p6-23": {
+"n": "sin recursos suficientes la acción no se puede tomar",
+"t": [
+"S12-p6-06",
+"S12-p6-07"
+]
+},
+"p6-25": {
+"n": "2 Objetivos al inicio",
+"t": [
+"S12-p4-07"
+]
+},
+"p6-26": {
+"n": "cada Objetivo tiene meta y beneficio",
+"t": [
+"S12-p6-18"
+]
+},
+"p6-29": {
+"n": "Magia de sangre, Ni una piedra y Brujos permanecen",
+"t": [
+"S12-p6-17"
+]
+},
+"p6-3": {
+"n": "Fuerza Goblin 1, Orco 2, Trol 3",
+"t": [
+"S12-p10-01"
+]
+},
+"p6-30": {
+"n": "los demás se descartan",
+"t": [
+"S12-p6-18"
+]
+},
+"p6-31": {
+"d": "introducción del resumen de acciones"
+},
+"p6-33": {
+"n": "Fase 1: unidades y madera forman el Suministro",
+"t": [
+"S12-p6-24",
+"S12-p6-26"
+]
+},
+"p6-34": {
+"n": "el Suministro del Invasor",
+"t": [
+"S12-p6-24",
+"S12-p6-25"
+]
+},
+"p6-35": {
+"d": "encabezado de «Reunión» (el contenido se prueba en p6-37..41)"
+},
+"p6-37": {
+"n": "unidades nuevas al Suministro",
+"t": [
+"S12-p6-24"
+]
+},
+"p6-38": {
+"n": "las unidades no gastadas pueden moverse en la Fase 6",
+"t": [
+"S12-p6-25"
+]
+},
+"p6-39": {
+"n": "5 de Madera",
+"t": [
+"S12-p6-26"
+]
+},
+"p6-40": {
+"n": "recibir recursos no cuesta relojes (solo el cambio de cartas cuesta 1)",
+"t": [
+"S12-p6-12"
+]
+},
+"p6-41": {
+"n": "5 de Madera adicionales el primer turno",
+"t": [
+"S12-p6-23"
+]
+},
+"p6-43": {
+"n": "cambiar cartas cuesta 1 reloj",
+"t": [
+"S12-p6-12"
+]
+},
+"p6-45": {
+"n": "las cartas de Fase 1 y 6 no se cambian",
+"t": [
+"S12-p6-13"
+]
+},
+"p6-47": {
+"n": "primer turno: cambio solo con las de Fase 4 y 5 apartadas",
+"t": [
+"S12-p6-14"
+]
+},
+"p6-48": {
+"n": "esas cartas forman el Suministro de acciones",
+"t": [
+"S12-p6-14"
+]
+},
+"p6-49": {
+"n": "las cartas cambiadas pasan al Suministro",
+"t": [
+"S12-p6-11"
+]
+},
+"p6-5": {
+"n": "seis Fases de acción",
+"t": [
+"S12-p4-01"
+]
+},
+"p6-50": {
+"n": "descartar 1 unidad para ganar Madera adicional",
+"t": [
+"S12-p6-19"
+]
+},
+"p6-51": {
+"n": "hasta 8 de Madera por turno",
+"t": [
+"S12-p6-26"
+]
+},
+"p6-9": {
+"n": "cada carta se usa una vez por turno",
+"t": [
+"S12-p6-04"
+]
+},
+"p7-1": {
+"n": "construir máquinas con unidades y madera",
+"t": [
+"S12-p7-06",
+"S12-p6-07"
+]
+},
+"p7-10": {
+"n": "Catapulta: destruye 1 pieza de muro",
+"t": [
+"S12-p12-39"
+]
+},
+"p7-2": {
+"n": "la ficha de máquina va a su espacio (Trinchera o Asentamiento)",
+"t": [
+"S12-p7-02",
+"S12-p7-03"
+]
+},
+"p7-20": {
+"n": "Malfunción (Exploradores) y Trampas detienen máquinas",
+"t": [
+"S12-p11-15",
+"S12-p11-13"
+]
+},
+"p7-21": {
+"n": "Equipo en las murallas",
+"t": [
+"S12-p7-07"
+]
+},
+"p7-23": {
+"n": "5 tipos de equipo",
+"t": [
+"S12-p2-06"
+]
+},
+"p7-24": {
+"n": "Estandarte +1 de Fuerza",
+"t": [
+"S12-p7-18"
+]
+},
+"p7-26": {
+"n": "Zapa: 1 Goblin u Orco desde el Suministro",
+"t": [
+"S12-p9-03"
+]
+},
+"p7-27": {
+"n": "Puente en un Camino sin Trampa",
+"t": [
+"S12-p3-08"
+]
+},
+"p7-28": {
+"n": "el Defensor no puede poner Trampas en un Camino con Puente",
+"t": [
+"S12-p3-08"
+]
+},
+"p7-3": {
+"n": "5 tipos de máquinas de asedio",
+"t": [
+"S12-p2-06"
+]
+},
+"p7-30": {
+"n": "Entrenamientos tras el equipo (2 por Trinchera)",
+"t": [
+"S12-p7-10"
+]
+},
+"p7-32": {
+"n": "5 tipos de Entrenamiento",
+"t": [
+"S11-DAT-FASES"
+]
+},
+"p7-34": {
+"n": "Intendente: una unidad se salta la Trinchera",
+"t": [
+"R-QM"
+]
+},
+"p7-4": {
+"n": "Ballesta, Catapulta y Trabuquete: armas de bombardeo con mazo de 2 impactos y 4 fallos",
+"t": [
+"S12-p7-05",
+"S12-p7-01"
+]
+},
+"p7-8": {
+"n": "Ballesta: mata 1 defensor y 1 invasor",
+"t": [
+"S12-p12-37"
+]
+},
+"p8-1": {
+"n": "Rituales de la Fase 5",
+"t": [
+"S12-p8-11"
+]
+},
+"p8-10": {
+"n": "se da la vuelta a la ficha y se mira el resultado",
+"t": [
+"S12-p8-07",
+"S12-p8-08"
+]
+},
+"p8-11": {
+"n": "el Farol no hace nada y se descarta",
+"t": [
+"S12-p8-07"
+]
+},
+"p8-12": {
+"n": "el Objetivo resuelve el ritual y queda hasta el final del turno",
+"t": [
+"S12-p8-08",
+"S12-p8-09"
+]
+},
+"p8-13": {
+"n": "5 Rituales",
+"t": [
+"S12-p8-11"
+]
+},
+"p8-16": {
+"n": "Demonio mata 1 unidad del Patio al completar una acción en el edificio",
+"t": [
+"S13-D07b"
+]
+},
+"p8-17": {
+"n": "Espectro: unidad invasora de igual Fuerza en un Asentamiento",
+"t": [
+"S10-SPEC4",
+"S10-SPEC1"
+]
+},
+"p8-18": {
+"n": "Vendaval: +1 reloj al enviar a o desde la muralla Objetivo",
+"t": [
+"S10-GALE2",
+"S13-D02"
+]
+},
+"p8-19": {
+"n": "unidades restantes se pueden enviar al ataque",
+"t": [
+"S12-p8-15a"
+]
+},
+"p8-2": {
+"n": "los efectos de Ritual son temporales",
+"t": [
+"S12-p8-10"
+]
+},
+"p8-21": {
+"n": "las unidades no usadas siguen en el Suministro",
+"t": [
+"S12-p6-25"
+]
+},
+"p8-22": {
+"n": "dos acciones de maniobra: Menor y Mayor",
+"t": [
+"S12-p9-05",
+"S12-p9-07"
+]
+},
+"p8-23": {
+"n": "ambas envían unidades del Suministro a los Asentamientos y mueven las del tablero",
+"t": [
+"S12-p8-15a",
+"S12-p8-12a"
+]
+},
+"p8-24": {
+"n": "solo por los Caminos del tablero",
+"t": [
+"S12-p3-04"
+]
+},
+"p8-25": {
+"n": "solo si hay espacio",
+"t": [
+"S12-p3-01",
+"S12-p3-03"
+]
+},
+"p8-26": {
+"n": "relojes de la Fase 6 tras todas las maniobras y órdenes",
+"t": [
+"S12-p9-08",
+"S12-p9-09"
+]
+},
+"p8-28": {
+"n": "Menor: 5 desde cada Trinchera y cada Asentamiento",
+"t": [
+"S12-p8-12a",
+"S12-p8-14a"
+]
+},
+"p8-29": {
+"n": "Menor: 5 por Asentamiento, 10 nuevas en total",
+"t": [
+"S12-p8-15a",
+"S12-p8-16a"
+]
+},
+"p8-3": {
+"n": "al acabar el turno las fichas de Ritual se retiran",
+"t": [
+"S12-p8-10"
+]
+},
+"p8-30": {
+"n": "Mayor: 7 desde cada Trinchera y cada Asentamiento",
+"t": [
+"S12-p8-12b",
+"S12-p8-14b"
+]
+},
+"p8-31": {
+"n": "Mayor: 7 por Asentamiento, 14 nuevas en total",
+"t": [
+"S12-p8-15b",
+"S12-p8-16b"
+]
+},
+"p8-33": {
+"n": "una maniobra completa y después la otra",
+"t": [
+"S12-p9-06",
+"S12-p9-07"
+]
+},
+"p8-34": {
+"n": "orden de movimiento de las unidades",
+"t": [
+"S12-p9-01"
+]
+},
+"p8-35": {
+"n": "1.º Zapa a las murallas",
+"t": [
+"S12-p9-02"
+]
+},
+"p8-36": {
+"n": "2.º Trincheras a murallas",
+"t": [
+"S12-p9-01"
+]
+},
+"p8-37": {
+"n": "3.º Asentamientos a Trincheras",
+"t": [
+"S12-p9-01"
+]
+},
+"p8-38": {
+"n": "4.º Suministro a Asentamientos",
+"t": [
+"S12-p9-01"
+]
+},
+"p8-39": {
+"n": "Caminos de la derecha: salir primero de la Trinchera exterior",
+"t": [
+"S12-p15-03",
+"S12-p15-04"
+]
+},
+"p8-41": {
+"d": "remisión a los ejemplos (sin regla)"
+},
+"p8-42": {
+"n": "Merodeadores entre las dos últimas Trincheras",
+"t": [
+"S12-p9-12"
+]
+},
+"p8-45": {
+"n": "cualquier mezcla de unidades de Asentamientos, Trincheras y Suministro",
+"t": [
+"S12-p8-14a",
+"S12-p8-17"
+]
+},
+"p8-46": {
+"n": "no se retiran unidades de las murallas",
+"t": [
+"S12-p3-06"
+]
+},
+"p8-47": {
+"n": "las cartas modifican estas reglas (Intendente, Zapa)",
+"t": [
+"R-QM",
+"S12-p9-03"
+]
+},
+"p8-5": {
+"n": "3 fichas por Ritual",
+"t": [
+"S12-p8-05"
+]
+},
+"p8-6": {
+"n": "1 Objetivo y 2 Faroles",
+"t": [
+"S12-p8-05"
+]
+},
+"p8-7": {
+"n": "hasta tres fichas boca abajo en tres espacios distintos",
+"t": [
+"S12-p8-05",
+"S12-p8-06"
+]
+},
+"p8-9": {
+"n": "el Ritual se activa al usar su espacio",
+"t": [
+"S12-p8-07",
+"S12-p8-08"
+]
+},
+"p9-11": {
+"n": "una sola Orden por muralla",
+"t": [
+"S12-p9-15"
+]
+},
+"p9-13": {
+"n": "Furia Goblin: Fuerza 3",
+"t": [
+"S11-EX14d",
+"RES-5"
+]
+},
+"p9-15": {
+"n": "ejemplo de Furia (pág. 12)",
+"t": [
+"S11-EX14d",
+"S11-EX14e"
+]
+},
+"p9-19": {
+"n": "Detonación: el Invasor retira Orcos",
+"t": [
+"S10-DET2"
+]
+},
+"p9-2": {
+"n": "al menos una unidad debe poder cumplir la Orden",
+"t": [
+"S12-p9-17"
+]
+},
+"p9-21": {
+"n": "los Orcos detonados se retiran antes del Asalto",
+"t": [
+"S10-DET2"
+]
+},
+"p9-22": {
+"n": "Llamada de los Trols",
+"t": [
+"S10-CALL"
+]
+},
+"p9-23": {
+"n": "requiere un Trol en esa muralla",
+"t": [
+"S10-CALL"
+]
+},
+"p9-26": {
+"n": "el Farol no modifica nada",
+"t": [
+"S12-p12-29"
+]
+},
+"p9-28": {
+"n": "ejemplo gráfico de Maniobra Menor (numeración de la figura no reproducible: se prueba la regla que ilustra)",
+"t": [
+"S12-p9-10"
+]
+},
+"p9-29": {
+"n": "Menor = 3 relojes",
+"t": [
+"S12-p9-10"
+]
+},
+"p9-30": {
+"n": "5 unidades desde una Trinchera (regla del ejemplo)",
+"t": [
+"S12-p8-12a"
+]
+},
+"p9-31": {
+"n": "reparto entre murallas (regla del ejemplo)",
+"t": [
+"S12-p8-12a"
+]
+},
+"p9-32": {
+"n": "5 desde la Trinchera 2",
+"t": [
+"S12-p8-12a"
+]
+},
+"p9-33": {
+"n": "reparto 4+1",
+"t": [
+"S12-p8-12a"
+]
+},
+"p9-34": {
+"n": "unidades de otra Trinchera a la misma muralla",
+"t": [
+"S12-p8-12a",
+"S12-p15-04"
+]
+},
+"p9-35": {
+"n": "no entran más unidades si la muralla está llena",
+"t": [
+"S12-p7-20",
+"S12-p3-01"
+]
+},
+"p9-36": {
+"n": "cuenta del máximo de 5 por Trinchera",
+"t": [
+"S12-p8-12a"
+]
+},
+"p9-37": {
+"n": "5 desde un Asentamiento (máximo de la Menor)",
+"t": [
+"S12-p8-14a"
+]
+},
+"p9-38": {
+"n": "reparto entre Trincheras",
+"t": [
+"S12-p8-14a"
+]
+},
+"p9-39": {
+"n": "5 desde otro Asentamiento",
+"t": [
+"S12-p8-14a"
+]
+},
+"p9-4": {
+"d": "colocación física de las fichas de Orden junto a la muralla"
+},
+"p9-40": {
+"n": "reparto 2+3",
+"t": [
+"S12-p8-14a"
+]
+},
+"p9-41": {
+"n": "5 del Suministro a cada Asentamiento",
+"t": [
+"S12-p8-15a",
+"S12-p8-16a"
+]
+},
+"p9-42": {
+"n": "5 para cada uno",
+"t": [
+"S12-p8-15a",
+"S12-p8-16a"
+]
+},
+"p9-5": {
+"n": "dos formas de dar Órdenes",
+"t": [
+"S12-p9-20"
+]
+},
+"p9-7": {
+"n": "Orden abierta",
+"t": [
+"S12-p9-14"
+]
+},
+"p9-9": {
+"n": "Órdenes secretas: el tipo y la cantidad de fichas se prueban en S12-p9-15 y S12-p9-18",
+"t": [
+"S12-p9-15"
+]
+}
+}

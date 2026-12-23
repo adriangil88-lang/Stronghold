@@ -1,0 +1,196 @@
+[
+ {
+  "id": "D01",
+  "pagina": 7,
+  "frase": "Destroy 1 Wall component on the chosen Wall section.",
+  "motor": "Al destruir una pieza (Catapulta/Trabuquete/Detonación) se quita primero la de madera y después la de piedra.",
+  "alternativa": "Quitar primero la de piedra, o que elija el Defensor/Invasor.",
+  "razon": "Las piezas de madera son las más débiles/baratas; el libro no distingue, ambas valen 1 de Fuerza.",
+  "pruebas": [
+   "S12-p12-07",
+   "S12-p12-08",
+   "S13-D01"
+  ],
+  "pregunta": "Cuando una Catapulta destruye 1 pieza de una muralla con piezas de madera y de piedra, ¿quién elige cuál se destruye?",
+  "estado": "SIN EFECTO EN EL JUEGO",
+  "lectura_del_texto": "El texto llama «Wall component» a ambas piezas (piedra y madera); las dos valen 1 de Fuerza (p.12) y se devuelven a la misma reserva de 23. El orden en que se retiran no cambia ninguna cifra de la partida."
+ },
+ {
+  "id": "D02",
+  "pagina": 8,
+  "frase": "Sending Defender Units to or from the Target Wall section costs +1",
+  "motor": "El coste es 1 + 1 por cada muralla del movimiento que tenga el Vendaval (Objetivo): entre dos murallas con Vendaval cuesta 3.",
+  "alternativa": "+1 en total (2) aunque ambas murallas sean Objetivo.",
+  "razon": "Cada ficha encarece los envíos «a o desde» su muralla.",
+  "pruebas": [
+   "S13-D02"
+  ],
+  "pregunta": "Si el Vendaval está en las dos murallas de un mismo movimiento, ¿el coste extra es +1 o +2?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "«Sending Defender Units to or from the Target Wall section costs +1»: cada ficha Objetivo encarece los envíos «a o desde» SU muralla; en un movimiento entre dos murallas Objetivo se cumplen las dos condiciones a la vez (1+1+1=3). Lectura literal sin interpretación adicional."
+ },
+ {
+  "id": "D03",
+  "pagina": 10,
+  "frase": "from a Wall section or Tower to a connected Wall section or Tower",
+  "motor": "Solo se mueve Torre ↔ muralla conectada (nunca Torre ↔ Torre directa).",
+  "alternativa": "Dos Torres contiguas podrían estar «conectadas».",
+  "razon": "En el tablero las Torres se unen a las murallas, no entre sí.",
+  "pruebas": [
+   "S13-D03",
+   "S12-p10-04"
+  ],
+  "pregunta": "¿Hay algún camino directo entre dos Torres en el tablero que permita mover un Arquero de una a otra por 1 reloj?",
+  "estado": "DEPENDE DEL TABLERO",
+  "lectura_del_texto": "El texto dice «from a Wall section or Tower to a connected Wall section or Tower»: «connected» lo define el dibujo del tablero físico (que no está en el texto del libro). El motor solo conecta Torre↔muralla."
+ },
+ {
+  "id": "D04",
+  "pagina": 4,
+  "frase": "Place the Heroes on the appropriate Wall sections.",
+  "motor": "Oficial en la muralla C y Guerrero en la F.",
+  "alternativa": "Otra asignación según las marcas impresas del tablero.",
+  "razon": "El texto remite a una marca gráfica que no está en el .txt.",
+  "pruebas": [
+   "S13-D04"
+  ],
+  "pregunta": "¿En qué secciones de muralla del tablero físico están impresas las marcas del Oficial y del Guerrero?",
+  "estado": "DEPENDE DEL TABLERO",
+  "lectura_del_texto": "«Place the Heroes on the appropriate Wall sections»: «appropriate» remite a una marca impresa que el texto no describe."
+ },
+ {
+  "id": "D05",
+  "pagina": 4,
+  "frase": "Place three Marksmen, one Soldier and one Veteran in the Barracks.",
+  "motor": "Capacidad del Cuartel 3 Arqueros / 2 Soldados / 2 Veteranos; Garita 1 Arquero.",
+  "alternativa": "Otras capacidades según los espacios del tablero.",
+  "razon": "Las cifras salen del tablero, no del texto.",
+  "pruebas": [
+   "S13-D05",
+   "S12-p4-12"
+  ],
+  "pregunta": "¿Cuántos espacios de cada tipo tiene el Cuartel y cuántos tiene la Garita en el tablero físico?",
+  "estado": "DEPENDE DEL TABLERO",
+  "lectura_del_texto": "Las capacidades del Cuartel y la Garita son los espacios dibujados en el tablero; el texto solo fija las unidades iniciales (3 Arqueros, 1 Soldado, 1 Veterano; 1 Arquero)."
+ },
+ {
+  "id": "D06",
+  "pagina": 8,
+  "frase": "Defender Units killed at the Target Wall section are placed on the Foregrounds as Invader Units of equal strength.",
+  "motor": "El cubo sale de la bolsa (no vuelve de los muertos); el Invasor elige el Asentamiento; se coloca al terminar la baja.",
+  "alternativa": "Tomarlo de las bajas invasoras, o colocarlo al final del Asalto.",
+  "razon": "Las bajas invasoras «salen del juego», así que el cubo sale de la bolsa como los Merodeadores.",
+  "pruebas": [
+   "S10-SPEC1",
+   "S10-SPEC2",
+   "S10-SPEC3",
+   "S10-SPEC4"
+  ],
+  "pregunta": "¿De dónde sale el cubo invasor del Espectro y cuándo se coloca (al instante o tras resolver el combate)?",
+  "estado": "ABIERTA (texto silencioso)",
+  "lectura_del_texto": "El texto fija la Fuerza («of equal strength») y el destino («on the Foregrounds») pero no de dónde sale el cubo ni si se coloca al instante o al final. El motor lo toma de la bolsa y lo coloca al caer la baja; el Invasor elige Asentamiento."
+ },
+ {
+  "id": "D07",
+  "pagina": 8,
+  "frase": "When the Defender performs an action in the Target building, kill 1 Unit in the Courtyard.",
+  "motor": "Se dispara al COMPLETAR una acción del edificio (no al gastar relojes sueltos); la unidad la elige el Invasor y va al Hospital.",
+  "alternativa": "Disparar con cada reloj gastado en el edificio.",
+  "razon": "«Performs an action» = realizarla (completarla). El usuario pidió no tocar el Demonio.",
+  "pruebas": [
+   "S13-D07a",
+   "S13-D07b"
+  ],
+  "pregunta": "¿El Demonio mata cuando se completa la acción o ya al invertir el primer reloj en ella?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "p.10: «Placing the Hourglass on the last free space activates the Action» y el Demonio dice «When the Defender performs an action»: la acción se realiza al completarse, no al invertir cada reloj."
+ },
+ {
+  "id": "D08",
+  "pagina": 6,
+  "frase": "Each Objective has a goal and a benefit.",
+  "motor": "Una muralla está «llena» al ocupar todos sus espacios, contando el espacio de la Escalera si la tiene.",
+  "alternativa": "Contar solo los espacios impresos.",
+  "razon": "La Escalera añade «+1 Unit space».",
+  "pruebas": [
+   "S13-D08"
+  ],
+  "pregunta": "Para los objetivos «llenar una muralla», ¿cuenta el espacio extra de la Escalera?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "La Escalera dice «+1 Unit space at this Wall section» y la muralla llena se mide por sus espacios de unidad: el espacio extra cuenta."
+ },
+ {
+  "id": "D09",
+  "pagina": 11,
+  "frase": "All Defender Units which die this Turn are placed in the Hospital.",
+  "motor": "Los relojes del Taller (Muebles) no gastados caducan al terminar la fase del Defensor (no pasan al siguiente turno).",
+  "alternativa": "Conservarlos para turnos posteriores.",
+  "razon": "Texto de la carta: relojes «para el Taller» de ese turno.",
+  "pruebas": [
+   "S10-DONE"
+  ],
+  "pregunta": "¿Los relojes extra de «Muebles» para el Taller pueden guardarse entre turnos?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "p.10: «After each Invader Action, the Defender must spend all Hourglasses in his supply»: los relojes sin gastar no se conservan; solo los colocados en acciones no completadas permanecen («remain for later Turns»)."
+ },
+ {
+  "id": "D10",
+  "pagina": 9,
+  "frase": "After the Assault all goblins here are killed.",
+  "motor": "Con la Furia, los Goblins mueren también si el combate termina en EMPATE.",
+  "alternativa": "Solo mueren si hay ganador.",
+  "razon": "El texto dice «after the Assault» sin condición.",
+  "pruebas": [
+   "S13-D10",
+   "S12-p14-05",
+   "S12-p14-06"
+  ],
+  "pregunta": "Si con Furia Goblin el combate empata, ¿los Goblins mueren igualmente?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "«After the Assault all goblins here are killed» es incondicional; las notas añaden el momento (antes de las bajas si gana el Defensor). Con empate no hay bajas, así que el momento no cambia ningún resultado."
+ },
+ {
+  "id": "D11",
+  "pagina": 8,
+  "frase": "The Invader draws 1 Green and 1 White cube from the pouch and adds them to the last Rampart.",
+  "motor": "Si la última Trinchera no tiene sitio para ambos, entra solo el que cabe (primero el Orco verde).",
+  "alternativa": "No llegan si no caben los dos, o se pierde el exceso.",
+  "razon": "«Units may only move to a location if there is a space available».",
+  "pruebas": [
+   "S13-D11"
+  ],
+  "pregunta": "Si la última Trinchera solo tiene espacio para 1 de los 2 Merodeadores, ¿cuál entra?",
+  "estado": "ABIERTA (texto silencioso)",
+  "lectura_del_texto": "El texto manda sacar 1 cubo verde y 1 blanco, pero también «Units may only move to a location if there is a space available»; no dice qué pasa si solo cabe uno ni cuál entra. El motor mete primero el Orco."
+ },
+ {
+  "id": "D12",
+  "pagina": 12,
+  "frase": "The Defender Volley Strength has to be equal to or higher than the Strength of the targeted Invader Units.",
+  "motor": "La Descarga debe matar la mayor Fuerza posible sin pasarse (no se puede matar menos a propósito).",
+  "alternativa": "El Defensor podría matar menos que la Fuerza de la Descarga.",
+  "razon": "Regla general «must always reduce … if possible».",
+  "pruebas": [
+   "S13-D12",
+   "S12-p12-55",
+   "S12-p12-56"
+  ],
+  "pregunta": "¿Puede el Defensor, con Fuerza de Descarga 2, matar solo 1 Goblin de 3 en vez de 2?",
+  "estado": "RESUELTA POR EL TEXTO",
+  "lectura_del_texto": "p.12: «The total Strength of the Volley hitting the given Rampart determines the total Strength of the Invader Units killed» y el ejemplo de p.13 (matan el Goblin porque «only need 1 point»): se mata la Fuerza total de la Volea cuando es posible."
+ },
+ {
+  "id": "D13",
+  "pagina": 12,
+  "frase": "The Invader selects a Wall section each Siege Machine will fire upon.",
+  "motor": "Una máquina de asedio debe disparar; la Ballesta puede abstenerse solo si ninguna muralla objetivo tiene defensores (consenso BGG).",
+  "alternativa": "Poder abstenerse siempre.",
+  "razon": "El libro no dice que sea obligatorio; el foro sí.",
+  "pruebas": [
+   "S13-D14"
+  ],
+  "pregunta": "¿Puede el Invasor elegir no disparar una máquina de asedio?",
+  "estado": "ABIERTA (texto silencioso)",
+  "lectura_del_texto": "p.12: «The Invader selects a Wall section each Siege Machine will fire upon» (todas disparan). El libro no prevé una máquina sin objetivo útil; la excepción de la Ballesta sin defensores en ninguna muralla objetivo viene de consenso de foros, no del texto."
+ }
+]
