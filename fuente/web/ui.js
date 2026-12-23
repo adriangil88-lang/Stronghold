@@ -98,20 +98,29 @@ function zoomAt(f,cx,cy){ const [x,y,w,h]=UI.vb; const nw=w*f, nh=h*f; UI.vb=[cx
 function clientToBoard(ev){ const svg=$('#map'); const r=svg.getBoundingClientRect(); const [x,y,w,h]=UI.vb; const s=Math.max(w/r.width,h/r.height);
   const ox=x+(w-r.width*s)/2, oy=y+(h-r.height*s)/2; return [ox+(ev.clientX-r.left)*s, oy+(ev.clientY-r.top)*s]; }
 function initPanZoom(){
-  const svg=$('#map'); const pts=new Map(); let start=null, moved=false, pinch=null;
-  svg.addEventListener('pointerdown',e=>{ svg.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY}); moved=false;
-    if (pts.size===1) start={x:e.clientX,y:e.clientY,vb:UI.vb.slice()};
-    if (pts.size===2){ const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y), vb:UI.vb.slice(), c:clientToBoard({clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2})}; } });
+  const svg=$('#map'); const pts=new Map(); let start=null, moved=false, pinch=null, hold=null;
+  const holdCancel=()=>{ if (hold){ clearTimeout(hold); hold=null; } };
+  const rebase=()=>{ // un solo dedo que sigue en pantalla: su arrastre parte de donde está ahora (evita el salto del mapa al soltar un dedo del pellizco)
+    const q=[...pts.values()][0]; start=q?{x:q.x,y:q.y,vb:UI.vb.slice()}:null; };
+  svg.addEventListener('pointerdown',e=>{ try{ svg.setPointerCapture(e.pointerId); }catch(_){} pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if (pts.size===1){ moved=false; start={x:e.clientX,y:e.clientY,vb:UI.vb.slice()}; holdCancel();
+      const hx=e.clientX, hy=e.clientY; hold=setTimeout(()=>{ hold=null; if (moved||pts.size!==1) return; moved=true; uxHold2D(hx,hy); },UX_HOLD_MS); }
+    if (pts.size===2){ holdCancel(); moved=true; const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y), vb:UI.vb.slice(), c:clientToBoard({clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2})}; } });
   svg.addEventListener('pointermove',e=>{ if(!pts.has(e.pointerId)) return; pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
     if (pts.size===2 && pinch){ const [a,b]=[...pts.values()]; const d=Math.hypot(a.x-b.x,a.y-b.y); const f=pinch.d/Math.max(d,1);
-      UI.vb=pinch.vb.slice(); zoomAt(f,pinch.c[0],pinch.c[1]); moved=true; return; }
-    if (pts.size===1 && start){ const dx=e.clientX-start.x, dy=e.clientY-start.y; if (Math.hypot(dx,dy)>8) moved=true; if(!moved) return;
+      UI.vb=pinch.vb.slice(); zoomAt(f,pinch.c[0],pinch.c[1]);
+      // el punto del mapa que había entre los dedos al empezar sigue entre los dedos (el pellizco también arrastra, sin saltos)
+      const cur=clientToBoard({clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2}); UI.vb=[UI.vb[0]+pinch.c[0]-cur[0], UI.vb[1]+pinch.c[1]-cur[1], UI.vb[2], UI.vb[3]]; clampVB(); applyVB(); moved=true; return; }
+    if (pts.size===1 && start){ const dx=e.clientX-start.x, dy=e.clientY-start.y; if (Math.hypot(dx,dy)>8){ moved=true; holdCancel(); } if(!moved) return;
       const r=svg.getBoundingClientRect(); const s=Math.max(start.vb[2]/r.width,start.vb[3]/r.height);
       UI.vb=[start.vb[0]-dx*s,start.vb[1]-dy*s,start.vb[2],start.vb[3]]; clampVB(); applyVB(); } });
-  const end=e=>{ const wasMoved=moved; pts.delete(e.pointerId); if (pts.size<2) pinch=null;
+  const end=e=>{ const wasMoved=moved; holdCancel(); pts.delete(e.pointerId); if (pts.size<2) pinch=null;
+    if (pts.size===1) rebase();
     if (pts.size===0){ start=null; if (!wasMoved && e.type==='pointerup'){ const hit=document.elementFromPoint(e.clientX,e.clientY); const z=hit&&hit.closest&&hit.closest('[data-z]'); if (z){ if (!uxDoubleZone(z.dataset.z)) onZone(z.dataset.z); } else { UI.inspect=null; renderPanel(); } } } };
   svg.addEventListener('pointerup',end); svg.addEventListener('pointercancel',end);
   svg.addEventListener('wheel',e=>{ e.preventDefault(); const [bx,by]=clientToBoard(e); zoomAt(e.deltaY>0?1.15:1/1.15,bx,by); },{passive:false});
+  // iOS Safari: el pellizco no debe hacer zoom ni desplazar la página
+  for (const ev of ['gesturestart','gesturechange','gestureend']) $('#mapwrap').addEventListener(ev,e=>e.preventDefault(),{passive:false});
   window.addEventListener('resize',()=>{ clampVB(); applyVB(); });
 }
 

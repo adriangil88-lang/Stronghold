@@ -58,7 +58,8 @@ body.tabport #prompt{max-height:none;overflow:visible}body.tabport #tabbody{over
 body.tabport #top{padding-top:10px;padding-bottom:10px}body.tabport .st .ph{max-width:60vw}
 body.tablet #main{grid-template-columns:1fr minmax(320px,380px)}
 body.tablet.tabport #main{grid-template-columns:1fr}
-body.touch .tb,body.touch .mapctl button,body.touch .chip,body.touch .btn{min-height:44px}
+body.touch .tb,body.touch .chip,body.touch .btn{min-height:44px}
+body.touch .mapctl button,body.touch .mapctl select{min-height:38px;min-width:38px;height:38px}
 body.touch button,body.touch .mc,body.touch .objc{touch-action:manipulation}
 body.desktop{--wide:1}
 @media (min-width:1500px){body.desktop #main{grid-template-columns:1fr minmax(420px,480px)}}
@@ -286,3 +287,26 @@ function uxActSync(){
 }
 function uxAfterRender(){ uxTrailBar(); uxActSync(); }
 window.addEventListener('resize',()=>uxLayout()); window.addEventListener('orientationchange',()=>setTimeout(uxLayout,150));
+
+
+// =============== 5. mantener pulsado: carta / ficha ampliada ===============
+const UX_HOLD_MS=420;
+const UX_GENERIC_ICON=new Set(['G','O','T','M','S','V','hg','wood','comp']);   // cubos, figuras y fichas sueltas: se amplía el desglose de la ubicación
+function uxHoldShow(src, zone){
+  try{ if (navigator.vibrate) navigator.vibrate(12); }catch(e){}
+  if (src){ uxZoomSrc(src); return true; }
+  if (zone){ uxBreakdown(zone); return true; }
+  return false;
+}
+function uxHold2D(cx,cy){
+  let zone=null; for (const el of document.elementsFromPoint(cx,cy)){ const g=el.closest&&el.closest('[data-z]'); if (g){ zone=g.dataset.z; break; } }
+  // piezas e imágenes del mapa: se buscan por su rectángulo en pantalla (no reciben toques); gana la más pequeña y la de más arriba
+  let best=null, bestA=1e12;
+  for (const el of document.querySelectorAll('#dyn use, #dyn image')){
+    const q=el.getBoundingClientRect(); if (cx<q.left||cx>q.right||cy<q.top||cy>q.bottom||q.width<3) continue;
+    let src=null;
+    if (el.tagName==='use'){ const h=(el.getAttribute('href')||'').replace('#i-',''); if (ASSETS[h] && !UX_GENERIC_ICON.has(h)) src=ASSETS[h]; }
+    else { const h=el.getAttribute('href'); if (h && h.startsWith('data:')) src=h; }
+    if (!src) continue; const a=q.width*q.height; if (a<=bestA){ bestA=a; best=src; } }
+  uxHoldShow(best,zone);
+}

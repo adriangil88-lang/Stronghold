@@ -175,6 +175,7 @@ function v3Piece(name, x, y, size, el){
   if (mesh.rotation.z){ const gb=mesh.geometry.boundingBox; mesh.position.y=(gb.max.y-gb.min.y)*mesh.scale.y; }
   const grp=new THREE.Group(); grp.add(mesh); grp.position.copy(v3w(x,y,0));
   mesh.castShadow=true; mesh.receiveShadow=true;
+  grp.userData.pname=name;
   if (sp.m==='archer') mesh.rotation.y = Math.PI/2;  // todas las figuras de frente al jugador defensor (sur)
   return grp;
 }
@@ -318,8 +319,9 @@ function v3ApplyCam(){
   cam.lookAt(c.target); V3.dirty=true; V3.labelsDirty=true;
 }
 function v3View(v, instant){
-  const goal={ all:{t:[0,0,3],d:96,th:0,ph:0.62}, W:{t:[-24,0,4],d:40,th:-0.35,ph:0.85}, C:{t:[0,0,8],d:38,th:0,ph:0.8}, E:{t:[24,0,2],d:40,th:0.35,ph:0.85},
-    top:{t:[0,0,0],d:92,th:0,ph:0.13}, inv:{t:[0,0,-3],d:96,th:Math.PI,ph:0.62} }[v]; if (!goal) return;
+  const ph0=Math.min(window.innerWidth,window.innerHeight)<600;   // móvil: vista más cenital para que se lean las fichas
+  const goal={ all:{t:[0,0,ph0?2:3],d:ph0?98:96,th:0,ph:ph0?0.34:0.62}, W:{t:[-24,0,4],d:40,th:-0.35,ph:0.85}, C:{t:[0,0,8],d:38,th:0,ph:0.8}, E:{t:[24,0,2],d:40,th:0.35,ph:0.85},
+    top:{t:[0,0,0],d:92,th:0,ph:0.13}, inv:{t:[0,0,-3],d:96,th:Math.PI,ph:ph0?0.34:0.62} }[v]; if (!goal) return;
   const c=V3.cam; const from={t:c.target.clone(),d:c.dist,th:c.theta,ph:c.phi};
   const to={t:new THREE.Vector3(...goal.t),d:goal.d,th:goal.th,ph:goal.ph};
   // gira por el camino más corto
@@ -329,21 +331,25 @@ function v3View(v, instant){
 }
 function v3Rotate180(){ const c=V3.cam; V3.anim={from:{t:c.target.clone(),d:c.dist,th:c.theta,ph:c.phi}, to:{t:c.target.clone(),d:c.dist,th:c.theta+Math.PI,ph:c.phi}, t0:performance.now(), dur:700}; }
 function v3Controls(){
-  const cv=V3.canvas; const pts=new Map(); let start=null, moved=false, pinch=null, btn=0;
+  const cv=V3.canvas; const pts=new Map(); let start=null, moved=false, pinch=null, btn=0, hold=null;
+  const holdCancel=()=>{ if (hold){ clearTimeout(hold); hold=null; } };
+  for (const ev of ['gesturestart','gesturechange','gestureend']) cv.addEventListener(ev,e=>e.preventDefault(),{passive:false});
   cv.addEventListener('contextmenu',e=>e.preventDefault());
-  cv.addEventListener('pointerdown',e=>{ cv.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY}); moved=false; V3.anim=null; btn=e.button;
-    if (pts.size===1) start={x:e.clientX,y:e.clientY,th:V3.cam.theta,ph:V3.cam.phi,t:V3.cam.target.clone(),pan:e.button===2||e.shiftKey||e.ctrlKey};
-    if (pts.size===2){ const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y), ang:Math.atan2(b.y-a.y,b.x-a.x), mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}, dist:V3.cam.dist, th:V3.cam.theta, t:V3.cam.target.clone()}; } });
+  cv.addEventListener('pointerdown',e=>{ try{ cv.setPointerCapture(e.pointerId); }catch(_){} pts.set(e.pointerId,{x:e.clientX,y:e.clientY}); moved=false; V3.anim=null; btn=e.button;
+    if (pts.size===1){ start={x:e.clientX,y:e.clientY,th:V3.cam.theta,ph:V3.cam.phi,t:V3.cam.target.clone(),pan:e.button===2||e.shiftKey||e.ctrlKey};
+      holdCancel(); const hx=e.clientX, hy=e.clientY; hold=setTimeout(()=>{ hold=null; if (moved||pts.size!==1) return; moved=true; v3Hold(hx,hy); },UX_HOLD_MS); }
+    if (pts.size===2){ holdCancel(); const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y), ang:Math.atan2(b.y-a.y,b.x-a.x), mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}, dist:V3.cam.dist, th:V3.cam.theta, t:V3.cam.target.clone()}; } });
   cv.addEventListener('pointermove',e=>{ if(!pts.has(e.pointerId)) return; pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
     const c=V3.cam;
     if (pts.size===2 && pinch){ const [a,b]=[...pts.values()]; const d=Math.hypot(a.x-b.x,a.y-b.y); const ang=Math.atan2(b.y-a.y,b.x-a.x);
       c.dist=pinch.dist*pinch.d/Math.max(d,1); c.theta=pinch.th-(ang-pinch.ang);
       const mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2}; v3PanBy(mid.x-pinch.mid.x, mid.y-pinch.mid.y, pinch.t); moved=true; v3ApplyCam(); return; }
-    if (pts.size===1 && start){ const dx=e.clientX-start.x, dy=e.clientY-start.y; if (Math.hypot(dx,dy)>7) moved=true; if (!moved) return;
+    if (pts.size===1 && start){ const dx=e.clientX-start.x, dy=e.clientY-start.y; if (Math.hypot(dx,dy)>7){ moved=true; holdCancel(); } if (!moved) return;
       if (start.pan){ v3PanBy(dx,dy,start.t); }
       else { c.theta=start.th-dx*0.006; c.phi=start.ph-dy*0.005; }
       v3ApplyCam(); } });
-  const end=e=>{ const was=moved; pts.delete(e.pointerId); if (pts.size<2) pinch=null;
+  const end=e=>{ const was=moved; holdCancel(); pts.delete(e.pointerId); if (pts.size<2) pinch=null;
+    if (pts.size===1){ const q=[...pts.values()][0]; start={x:q.x,y:q.y,th:V3.cam.theta,ph:V3.cam.phi,t:V3.cam.target.clone(),pan:false}; }   // el dedo que queda sigue desde donde está, sin saltos
     if (pts.size===0){ start=null; if (!was && e.type==='pointerup') v3Tap(e); } };
   cv.addEventListener('pointerup',end); cv.addEventListener('pointercancel',end);
   cv.addEventListener('wheel',e=>{ e.preventDefault(); V3.anim=null; V3.cam.dist*=e.deltaY>0?1.1:1/1.1; v3ApplyCam(); },{passive:false});
@@ -354,6 +360,18 @@ function v3Controls(){
       case 'q': c.theta+=0.08; break; case 'e': c.theta-=0.08; break; case 'r': c.phi-=0.05; break; case 'f': c.phi+=0.05; break;
       case '+': case '=': c.dist/=1.12; break; case '-': c.dist*=1.12; break; default: used=false; }
     if (used){ e.preventDefault(); V3.anim=null; v3ApplyCam(); } });
+}
+function v3Hold(cx,cy){
+  const r=V3.canvas.getBoundingClientRect(); const ndc=new THREE.Vector2(((cx-r.left)/r.width)*2-1, -((cy-r.top)/r.height)*2+1);
+  V3_RAY.setFromCamera(ndc,V3.camera);
+  const hits=V3_RAY.intersectObjects(V3.dyn.children,true); let src=null;
+  for (const h of hits){ let o=h.object;
+    if (o.userData.card){ src=ASSETS['card_'+o.userData.card]; break; }
+    while (o && !o.userData.pname) o=o.parent;
+    if (o){ const sp=V3_SPEC[o.userData.pname]; if (sp && sp.tex && A3D.tex['t_'+sp.tex]) { src=A3D.tex['t_'+sp.tex]; break; } if (sp && sp.hero){ src=ASSETS[o.userData.pname]; break; } if (sp && sp.rit && A3D.tex['t_'+o.userData.pname+'1']){ src=A3D.tex['t_'+o.userData.pname+'1']; break; } } }
+  let z=null; const p=new THREE.Vector3();
+  if (V3_RAY.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0,1,0),-0.05),p)) z=v3ZoneAt(p.x/V3S+2063,p.z/V3S+1400);
+  uxHoldShow(src,z);
 }
 function v3PanBy(dx,dy,t0){ const c=V3.cam; const k=c.dist*0.0016; const sx=Math.cos(c.theta), sz=Math.sin(c.theta);
   c.target.x=t0.x-(dx*sx+dy*sz/Math.max(Math.cos(c.phi),0.35))*k; c.target.z=t0.z-(-dx*sz+dy*sx/Math.max(Math.cos(c.phi),0.35))*k; }
