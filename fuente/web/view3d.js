@@ -82,15 +82,15 @@ function v3Init(){
   V3.canvas=cv; V3.labelBox=lab;
   try { V3.renderer=new THREE.WebGLRenderer({canvas:cv, antialias:true, powerPreference:'high-performance'}); }
   catch(e){ toast('Este dispositivo no admite WebGL: se mantiene la vista 2D.'); V3.failed=true; return; }
-  const R=V3.renderer; R.outputEncoding=THREE.sRGBEncoding; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=0.8;
+  const R=V3.renderer; R.outputEncoding=THREE.sRGBEncoding; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=0.72;
   R.shadowMap.type=THREE.PCFSoftShadowMap;
   V3.scene=new THREE.Scene(); V3.scene.background=new THREE.Color(0x1b1d20); V3.scene.fog=new THREE.Fog(0x1b1d20,180,320);
   V3.camera=new THREE.PerspectiveCamera(38,1,0.5,600);
-  V3.hemi=new THREE.HemisphereLight(0xfff4e0,0x3a3026,0.5); V3.scene.add(V3.hemi);
-  const sun=new THREE.DirectionalLight(0xfff1d6,0.95); sun.position.set(-38,70,46); sun.target.position.set(0,0,0);
+  V3.hemi=new THREE.HemisphereLight(0xfff4e0,0x3a3026,0.36); V3.scene.add(V3.hemi);
+  const sun=new THREE.DirectionalLight(0xfff1d6,0.62); sun.position.set(-38,70,46); sun.target.position.set(0,0,0);
   sun.shadow.camera.left=-48; sun.shadow.camera.right=48; sun.shadow.camera.top=34; sun.shadow.camera.bottom=-34; sun.shadow.camera.near=10; sun.shadow.camera.far=170; sun.shadow.bias=-0.0004; sun.shadow.normalBias=0.02;
   V3.scene.add(sun); V3.scene.add(sun.target); V3.sun=sun;
-  const fill=new THREE.DirectionalLight(0xc8d8ff,0.22); fill.position.set(40,35,-40); V3.scene.add(fill);
+  const fill=new THREE.DirectionalLight(0xc8d8ff,0.14); fill.position.set(40,35,-40); V3.scene.add(fill);
   V3.static=new THREE.Group(); V3.scene.add(V3.static);
   V3.dyn=new THREE.Group(); V3.scene.add(V3.dyn);
   V3.hl=new THREE.Group(); V3.scene.add(V3.hl);
@@ -372,7 +372,7 @@ function v3Closeup(obj){
     const sc=new THREE.Scene();
     const hemi=V3.hemi.clone(); sc.add(hemi);
     const sun=new THREE.DirectionalLight(V3.sun.color.getHex(),V3.sun.intensity); sun.position.set(-38,70,46); sc.add(sun);
-    const fill=new THREE.DirectionalLight(0xc8d8ff,0.22); fill.position.set(40,35,-40); sc.add(fill);
+    const fill=new THREE.DirectionalLight(0xc8d8ff,0.14); fill.position.set(40,35,-40); sc.add(fill);
     const c=obj.clone(true); c.position.set(0,0,0); c.rotation.set(0,0,0); c.updateMatrixWorld(true); sc.add(c);
     const bb=new THREE.Box3().setFromObject(c); const ctr=bb.getCenter(new THREE.Vector3()); const sz=bb.getSize(new THREE.Vector3());
     const flat=sz.y<0.35*Math.max(sz.x,sz.z);          // cartas y losetas: de frente; figuras y máquinas: en perspectiva
